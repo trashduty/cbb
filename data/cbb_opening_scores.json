@@ -23717,7 +23717,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-11-28T19:51:17Z"
+    "last_update": "2026-11-28T20:22:43Z"
   },
   "116e2b16a8e37b44d9c399492ba4ec7c": {
     "id": "116e2b16a8e37b44d9c399492ba4ec7c",
@@ -23737,7 +23737,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-11-28T19:51:17Z"
+    "last_update": "2026-11-28T20:22:43Z"
   },
   "5776ea69234899f887fb70d43c382fb8": {
     "id": "5776ea69234899f887fb70d43c382fb8",
@@ -23757,7 +23757,7 @@
         "score": "89"
       }
     ],
-    "last_update": "2026-11-28T19:51:17Z"
+    "last_update": "2026-11-28T20:22:43Z"
   },
   "d8d91df758dd1233efdc1abe92137305": {
     "id": "d8d91df758dd1233efdc1abe92137305",
@@ -23777,6 +23777,86 @@
         "score": "58"
       }
     ],
-    "last_update": "2026-11-28T19:51:17Z"
+    "last_update": "2026-11-28T20:22:43Z"
+  },
+  "6b7546051f151f75d04c67037d323b96": {
+    "id": "6b7546051f151f75d04c67037d323b96",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-28T18:00:00Z",
+    "completed": true,
+    "home_team": "Georgia Tech Yellow Jackets",
+    "away_team": "Alcorn St Braves",
+    "scores": [
+      {
+        "name": "Georgia Tech Yellow Jackets",
+        "score": "97"
+      },
+      {
+        "name": "Alcorn St Braves",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-11-28T20:22:43Z"
+  },
+  "c4a6554a12974505dde21dd18cb52f76": {
+    "id": "c4a6554a12974505dde21dd18cb52f76",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-28T18:00:00Z",
+    "completed": true,
+    "home_team": "Fort Wayne Mastodons",
+    "away_team": "Wofford Terriers",
+    "scores": [
+      {
+        "name": "Fort Wayne Mastodons",
+        "score": "92"
+      },
+      {
+        "name": "Wofford Terriers",
+        "score": "87"
+      }
+    ],
+    "last_update": "2026-11-28T20:22:43Z"
+  },
+  "429fc7a3909cd917f75ee782fa44e6b8": {
+    "id": "429fc7a3909cd917f75ee782fa44e6b8",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-28T18:00:00Z",
+    "completed": true,
+    "home_team": "Radford Highlanders",
+    "away_team": "Hampton Pirates",
+    "scores": [
+      {
+        "name": "Radford Highlanders",
+        "score": "74"
+      },
+      {
+        "name": "Hampton Pirates",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-11-28T20:22:43Z"
+  },
+  "f7a82d866e5aacd1b4042706457ac50c": {
+    "id": "f7a82d866e5aacd1b4042706457ac50c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-28T18:02:12Z",
+    "completed": true,
+    "home_team": "Northern Iowa Panthers",
+    "away_team": "Robert Morris Colonials",
+    "scores": [
+      {
+        "name": "Northern Iowa Panthers",
+        "score": "71"
+      },
+      {
+        "name": "Robert Morris Colonials",
+        "score": "60"
+      }
+    ],
+    "last_update": "2026-11-28T20:22:43Z"
   }
 }
