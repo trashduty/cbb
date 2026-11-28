@@ -23717,7 +23717,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-11-28T19:22:26Z"
+    "last_update": "2026-11-28T19:51:17Z"
   },
   "116e2b16a8e37b44d9c399492ba4ec7c": {
     "id": "116e2b16a8e37b44d9c399492ba4ec7c",
@@ -23737,7 +23737,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-11-28T19:22:26Z"
+    "last_update": "2026-11-28T19:51:17Z"
   },
   "5776ea69234899f887fb70d43c382fb8": {
     "id": "5776ea69234899f887fb70d43c382fb8",
@@ -23757,6 +23757,26 @@
         "score": "89"
       }
     ],
-    "last_update": "2026-11-28T19:22:26Z"
+    "last_update": "2026-11-28T19:51:17Z"
+  },
+  "d8d91df758dd1233efdc1abe92137305": {
+    "id": "d8d91df758dd1233efdc1abe92137305",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-28T18:00:00Z",
+    "completed": true,
+    "home_team": "Vermont Catamounts",
+    "away_team": "Colgate Raiders",
+    "scores": [
+      {
+        "name": "Colgate Raiders",
+        "score": "63"
+      },
+      {
+        "name": "Vermont Catamounts",
+        "score": "58"
+      }
+    ],
+    "last_update": "2026-11-28T19:51:17Z"
   }
 }
