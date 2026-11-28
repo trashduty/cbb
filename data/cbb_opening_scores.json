@@ -23698,5 +23698,65 @@
       }
     ],
     "last_update": "2026-11-28T12:12:01Z"
+  },
+  "02d699351ee4c99e27b125d21578ec95": {
+    "id": "02d699351ee4c99e27b125d21578ec95",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-28T17:00:00Z",
+    "completed": true,
+    "home_team": "St. Thomas (MN) Tommies",
+    "away_team": "Princeton Tigers",
+    "scores": [
+      {
+        "name": "Princeton Tigers",
+        "score": "77"
+      },
+      {
+        "name": "St. Thomas (MN) Tommies",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-11-28T19:22:26Z"
+  },
+  "116e2b16a8e37b44d9c399492ba4ec7c": {
+    "id": "116e2b16a8e37b44d9c399492ba4ec7c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-28T17:01:00Z",
+    "completed": true,
+    "home_team": "NC State Wolfpack",
+    "away_team": "Elon Phoenix",
+    "scores": [
+      {
+        "name": "NC State Wolfpack",
+        "score": "96"
+      },
+      {
+        "name": "Elon Phoenix",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-11-28T19:22:26Z"
+  },
+  "5776ea69234899f887fb70d43c382fb8": {
+    "id": "5776ea69234899f887fb70d43c382fb8",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-28T17:02:00Z",
+    "completed": true,
+    "home_team": "Seton Hall Pirates",
+    "away_team": "Siena Saints",
+    "scores": [
+      {
+        "name": "Seton Hall Pirates",
+        "score": "92"
+      },
+      {
+        "name": "Siena Saints",
+        "score": "89"
+      }
+    ],
+    "last_update": "2026-11-28T19:22:26Z"
   }
 }
