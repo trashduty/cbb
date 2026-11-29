@@ -24977,7 +24977,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-11-29T19:52:05Z"
+    "last_update": "2026-11-29T20:22:59Z"
   },
   "60fe9691991c32d81c4d45707e723701": {
     "id": "60fe9691991c32d81c4d45707e723701",
@@ -24997,6 +24997,66 @@
         "score": "89"
       }
     ],
-    "last_update": "2026-11-29T19:52:05Z"
+    "last_update": "2026-11-29T20:22:59Z"
+  },
+  "44c302a7e1d52172cd67f507935fd583": {
+    "id": "44c302a7e1d52172cd67f507935fd583",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T18:02:17Z",
+    "completed": true,
+    "home_team": "Massachusetts Minutemen",
+    "away_team": "Loyola (Chi) Ramblers",
+    "scores": [
+      {
+        "name": "Massachusetts Minutemen",
+        "score": "66"
+      },
+      {
+        "name": "Loyola (Chi) Ramblers",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-11-29T20:22:59Z"
+  },
+  "56b433db7a6487f4c917073e0c29b8f7": {
+    "id": "56b433db7a6487f4c917073e0c29b8f7",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T18:02:20Z",
+    "completed": true,
+    "home_team": "Appalachian St Mountaineers",
+    "away_team": "Dartmouth Big Green",
+    "scores": [
+      {
+        "name": "Appalachian St Mountaineers",
+        "score": "85"
+      },
+      {
+        "name": "Dartmouth Big Green",
+        "score": "84"
+      }
+    ],
+    "last_update": "2026-11-29T20:22:59Z"
+  },
+  "b46825da5e84e527b98f5141b915763a": {
+    "id": "b46825da5e84e527b98f5141b915763a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T18:03:43Z",
+    "completed": true,
+    "home_team": "UMass Lowell River Hawks",
+    "away_team": "Radford Highlanders",
+    "scores": [
+      {
+        "name": "UMass Lowell River Hawks",
+        "score": "69"
+      },
+      {
+        "name": "Radford Highlanders",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-11-29T20:22:59Z"
   }
 }
