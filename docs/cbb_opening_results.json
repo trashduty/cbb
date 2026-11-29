@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T18:24:54.400234+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-11-29T18:33:37.342196+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 234,
       "losses": 459,
       "pushes": 0,
-      "pending": 79,
+      "pending": 80,
       "win_rate": 0.33766233766233766,
       "profit_units": -179.00191637135674
     },
@@ -124,7 +124,7 @@
       "wins": 70,
       "losses": 187,
       "pushes": 0,
-      "pending": 19,
+      "pending": 20,
       "win_rate": 0.2723735408560311,
       "profit_units": -129.16342743744997
     },
@@ -159,7 +159,7 @@
       "profit_units": -9.738839618227155
     }
   ],
-  "snapshots": 7736,
+  "snapshots": 7738,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -72004,6 +72004,36 @@
       "spread_consensus": "",
       "total_consensus": "Yes",
       "total_consensus_source": "capture",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "618a35d7daefda2e744ecc32",
+      "event_id": "48f42ed200daf1ebace7f90ee82b55a0",
+      "game": "UConn Huskies vs. Rider Broncs",
+      "home_team": "UConn Huskies",
+      "away_team": "Rider Broncs",
+      "commence_time": "2026-11-30T23:30:00+00:00",
+      "game_date_et": "2026-11-30",
+      "captured_at": "2026-11-29T18:33:37.342196+00:00",
+      "book": "Fanatics",
+      "bet_type": "Moneyline",
+      "selection": "UConn Huskies",
+      "line": null,
+      "odds": -100000.0,
+      "model_prediction": 0.9995888172306011,
+      "probability": 0.9995888172306011,
+      "implied_probability": 0.999000999000999,
+      "edge": 0.0005878182296020773,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
