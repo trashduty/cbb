@@ -24977,7 +24977,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-11-29T20:51:42Z"
+    "last_update": "2026-11-29T21:22:43Z"
   },
   "60fe9691991c32d81c4d45707e723701": {
     "id": "60fe9691991c32d81c4d45707e723701",
@@ -24997,7 +24997,7 @@
         "score": "89"
       }
     ],
-    "last_update": "2026-11-29T20:51:42Z"
+    "last_update": "2026-11-29T21:22:43Z"
   },
   "44c302a7e1d52172cd67f507935fd583": {
     "id": "44c302a7e1d52172cd67f507935fd583",
@@ -25017,7 +25017,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-11-29T20:51:42Z"
+    "last_update": "2026-11-29T21:22:43Z"
   },
   "56b433db7a6487f4c917073e0c29b8f7": {
     "id": "56b433db7a6487f4c917073e0c29b8f7",
@@ -25037,7 +25037,7 @@
         "score": "84"
       }
     ],
-    "last_update": "2026-11-29T20:51:42Z"
+    "last_update": "2026-11-29T21:22:43Z"
   },
   "b46825da5e84e527b98f5141b915763a": {
     "id": "b46825da5e84e527b98f5141b915763a",
@@ -25057,7 +25057,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-11-29T20:51:42Z"
+    "last_update": "2026-11-29T21:22:43Z"
   },
   "5acf62e5e9eebcb6ac0156a08a866933": {
     "id": "5acf62e5e9eebcb6ac0156a08a866933",
@@ -25077,7 +25077,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-11-29T20:51:42Z"
+    "last_update": "2026-11-29T21:22:43Z"
   },
   "4569596013a2a881d7eea9f7fc92783c": {
     "id": "4569596013a2a881d7eea9f7fc92783c",
@@ -25097,7 +25097,7 @@
         "score": "66"
       }
     ],
-    "last_update": "2026-11-29T20:51:42Z"
+    "last_update": "2026-11-29T21:22:43Z"
   },
   "f4e648bfb8162b115001d455207c89c2": {
     "id": "f4e648bfb8162b115001d455207c89c2",
@@ -25117,6 +25117,206 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-11-29T20:51:42Z"
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "1e8c2a27e68b2f6a13c4c4e835db0c96": {
+    "id": "1e8c2a27e68b2f6a13c4c4e835db0c96",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:00:00Z",
+    "completed": true,
+    "home_team": "Fairfield Stags",
+    "away_team": "Central Connecticut St Blue Devils",
+    "scores": [
+      {
+        "name": "Fairfield Stags",
+        "score": "71"
+      },
+      {
+        "name": "Central Connecticut St Blue Devils",
+        "score": "46"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "deef3786f2abac69866f66a985112e21": {
+    "id": "deef3786f2abac69866f66a985112e21",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:00:00Z",
+    "completed": true,
+    "home_team": "Charleston Cougars",
+    "away_team": "Howard Bison",
+    "scores": [
+      {
+        "name": "Charleston Cougars",
+        "score": "86"
+      },
+      {
+        "name": "Howard Bison",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "9978124919a8b654fac6b9a68f496e2b": {
+    "id": "9978124919a8b654fac6b9a68f496e2b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:00:00Z",
+    "completed": true,
+    "home_team": "Florida Atlantic Owls",
+    "away_team": "Davidson Wildcats",
+    "scores": [
+      {
+        "name": "Florida Atlantic Owls",
+        "score": "72"
+      },
+      {
+        "name": "Davidson Wildcats",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "91f432a44181d0d106b6f6abf6037b94": {
+    "id": "91f432a44181d0d106b6f6abf6037b94",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:00:00Z",
+    "completed": true,
+    "home_team": "Sacred Heart Pioneers",
+    "away_team": "NJIT Highlanders",
+    "scores": [
+      {
+        "name": "Sacred Heart Pioneers",
+        "score": "108"
+      },
+      {
+        "name": "NJIT Highlanders",
+        "score": "103"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "80408e77ca89916ab5ef55f35855750f": {
+    "id": "80408e77ca89916ab5ef55f35855750f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:00:00Z",
+    "completed": true,
+    "home_team": "New Mexico Lobos",
+    "away_team": "Utah State Aggies",
+    "scores": [
+      {
+        "name": "New Mexico Lobos",
+        "score": "77"
+      },
+      {
+        "name": "Utah State Aggies",
+        "score": "71"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "cba436501adcfda33c4c6e9b1339b914": {
+    "id": "cba436501adcfda33c4c6e9b1339b914",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:00:00Z",
+    "completed": true,
+    "home_team": "South Carolina Upstate Spartans",
+    "away_team": "West Georgia Wolves",
+    "scores": [
+      {
+        "name": "South Carolina Upstate Spartans",
+        "score": "82"
+      },
+      {
+        "name": "West Georgia Wolves",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "bd343dceed9452762724af245793d0d5": {
+    "id": "bd343dceed9452762724af245793d0d5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:01:26Z",
+    "completed": true,
+    "home_team": "Tulane Green Wave",
+    "away_team": "UL Monroe Warhawks",
+    "scores": [
+      {
+        "name": "Tulane Green Wave",
+        "score": "88"
+      },
+      {
+        "name": "UL Monroe Warhawks",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "d8b29737cf79d52c109999aa4c38b7ef": {
+    "id": "d8b29737cf79d52c109999aa4c38b7ef",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:02:18Z",
+    "completed": true,
+    "home_team": "Green Bay Phoenix",
+    "away_team": "North Dakota Fighting Hawks",
+    "scores": [
+      {
+        "name": "Green Bay Phoenix",
+        "score": "67"
+      },
+      {
+        "name": "North Dakota Fighting Hawks",
+        "score": "75"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "5476e4e7231b422fb650fdff973114ed": {
+    "id": "5476e4e7231b422fb650fdff973114ed",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:02:44Z",
+    "completed": true,
+    "home_team": "Tulsa Golden Hurricane",
+    "away_team": "IUPUI Jaguars",
+    "scores": [
+      {
+        "name": "Tulsa Golden Hurricane",
+        "score": "93"
+      },
+      {
+        "name": "IUPUI Jaguars",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
+  },
+  "b6748de5dfda41a60f48b74199808e2d": {
+    "id": "b6748de5dfda41a60f48b74199808e2d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T19:04:03Z",
+    "completed": true,
+    "home_team": "Yale Bulldogs",
+    "away_team": "Quinnipiac Bobcats",
+    "scores": [
+      {
+        "name": "Yale Bulldogs",
+        "score": "63"
+      },
+      {
+        "name": "Quinnipiac Bobcats",
+        "score": "56"
+      }
+    ],
+    "last_update": "2026-11-29T21:22:43Z"
   }
 }
