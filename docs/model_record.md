@@ -1,10 +1,10 @@
 # CBB Model Record
 
-**Last Updated:** November 29, 2026 at 12:04 AM ET
+**Last Updated:** November 29, 2026 at 12:33 AM ET
 
 **Season Record Period:** 2025-11-04 to 2026-11-29
 
-**Total Games Graded:** 5171 games (10342 team-rows)
+**Total Games Graded:** 5172 games (10344 team-rows)
 
 ---
 
@@ -111,9 +111,9 @@ Performance of each individual predictive model, calculated across all games reg
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 6564-2948 | 69.0% | +3018.68 |
-| Bart Torvik | 5140-2222 | 69.8% | +2450.26 |
-| Evan Miya | 7082-3258 | 68.5% | +3179.54 |
+| KenPom | 6566-2948 | 69.0% | +3020.49 |
+| Bart Torvik | 5140-2224 | 69.8% | +2448.26 |
+| Evan Miya | 7084-3258 | 68.5% | +3181.36 |
 
 ### Individual Model Performance - Over Bets
 
