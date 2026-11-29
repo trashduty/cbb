@@ -24958,5 +24958,45 @@
       }
     ],
     "last_update": "2026-11-29T11:08:47Z"
+  },
+  "bb502e0e547e35d840d2acffd8e4f7dd": {
+    "id": "bb502e0e547e35d840d2acffd8e4f7dd",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T17:00:00Z",
+    "completed": true,
+    "home_team": "Colgate Raiders",
+    "away_team": "Merrimack Warriors",
+    "scores": [
+      {
+        "name": "Colgate Raiders",
+        "score": "61"
+      },
+      {
+        "name": "Merrimack Warriors",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-11-29T19:22:10Z"
+  },
+  "60fe9691991c32d81c4d45707e723701": {
+    "id": "60fe9691991c32d81c4d45707e723701",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-29T17:00:00Z",
+    "completed": true,
+    "home_team": "Maine Black Bears",
+    "away_team": "Niagara Purple Eagles",
+    "scores": [
+      {
+        "name": "Maine Black Bears",
+        "score": "80"
+      },
+      {
+        "name": "Niagara Purple Eagles",
+        "score": "89"
+      }
+    ],
+    "last_update": "2026-11-29T19:22:10Z"
   }
 }
