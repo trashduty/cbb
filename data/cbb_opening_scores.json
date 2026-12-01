@@ -25858,5 +25858,25 @@
       }
     ],
     "last_update": "2026-11-30T08:29:04Z"
+  },
+  "48f42ed200daf1ebace7f90ee82b55a0": {
+    "id": "48f42ed200daf1ebace7f90ee82b55a0",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-11-30T23:31:26Z",
+    "completed": true,
+    "home_team": "UConn Huskies",
+    "away_team": "Rider Broncs",
+    "scores": [
+      {
+        "name": "UConn Huskies",
+        "score": "103"
+      },
+      {
+        "name": "Rider Broncs",
+        "score": "49"
+      }
+    ],
+    "last_update": "2026-12-01T01:36:52Z"
   }
 }
