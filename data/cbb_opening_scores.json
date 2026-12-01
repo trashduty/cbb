@@ -26058,5 +26058,25 @@
       }
     ],
     "last_update": "2026-12-01T16:09:27Z"
+  },
+  "0a6251bbd1c02694ce071d2784338bbb": {
+    "id": "0a6251bbd1c02694ce071d2784338bbb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T16:01:31Z",
+    "completed": true,
+    "home_team": "West Georgia Wolves",
+    "away_team": "Southern Indiana Screaming Eagles",
+    "scores": [
+      {
+        "name": "West Georgia Wolves",
+        "score": "84"
+      },
+      {
+        "name": "Southern Indiana Screaming Eagles",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-01T18:34:55Z"
   }
 }
