@@ -25877,7 +25877,7 @@
         "score": "49"
       }
     ],
-    "last_update": "2026-12-01T02:36:27Z"
+    "last_update": "2026-12-01T02:56:05Z"
   },
   "40d6c871fd811dc0ad6c45f92ecb9fc1": {
     "id": "40d6c871fd811dc0ad6c45f92ecb9fc1",
@@ -25897,7 +25897,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-01T02:36:27Z"
+    "last_update": "2026-12-01T02:56:05Z"
   },
   "df75043872cd9d20f56e20cacfd59e74": {
     "id": "df75043872cd9d20f56e20cacfd59e74",
@@ -25917,7 +25917,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-01T02:36:27Z"
+    "last_update": "2026-12-01T02:56:05Z"
   },
   "788e2ba6b5ef53f7a297b920428aaca6": {
     "id": "788e2ba6b5ef53f7a297b920428aaca6",
@@ -25937,6 +25937,26 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-01T02:36:27Z"
+    "last_update": "2026-12-01T02:56:05Z"
+  },
+  "9aba0e174f8844bf2de031a45bf452cf": {
+    "id": "9aba0e174f8844bf2de031a45bf452cf",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T01:03:16Z",
+    "completed": true,
+    "home_team": "Houston Christian Huskies",
+    "away_team": "Western Illinois Leathernecks",
+    "scores": [
+      {
+        "name": "Houston Christian Huskies",
+        "score": "80"
+      },
+      {
+        "name": "Western Illinois Leathernecks",
+        "score": "65"
+      }
+    ],
+    "last_update": "2026-12-01T02:56:05Z"
   }
 }
