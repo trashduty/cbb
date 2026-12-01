@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T20:30:18.253794+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-01T20:39:07.198489+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -64,7 +64,7 @@
       "wins": 346,
       "losses": 319,
       "pushes": 1,
-      "pending": 76,
+      "pending": 77,
       "win_rate": 0.5203007518796993,
       "profit_units": -1.2134017586165085
     },
@@ -94,7 +94,7 @@
       "wins": 106,
       "losses": 77,
       "pushes": 0,
-      "pending": 16,
+      "pending": 17,
       "win_rate": 0.5792349726775956,
       "profit_units": 20.747462260027834
     },
@@ -159,7 +159,7 @@
       "profit_units": -10.738839618227155
     }
   ],
-  "snapshots": 8110,
+  "snapshots": 8116,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -75690,6 +75690,36 @@
       "implied_probability": 0.5238095238095238,
       "edge": 0.02123467721927741,
       "edge_tier": "1\u20132.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "Yes",
+      "total_consensus_source": "capture",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "c018e1d457a3f68b3900b9b0",
+      "event_id": "749305b68ed1c25245131da31a6544c1",
+      "game": "Fort Wayne Mastodons vs. Detroit Mercy Titans",
+      "home_team": "Fort Wayne Mastodons",
+      "away_team": "Detroit Mercy Titans",
+      "commence_time": "2026-12-03T00:00:00+00:00",
+      "game_date_et": "2026-12-02",
+      "captured_at": "2026-12-01T20:39:07.198489+00:00",
+      "book": "theScore Bet",
+      "bet_type": "Total",
+      "selection": "Over",
+      "line": 155.5,
+      "odds": -105.0,
+      "model_prediction": 159.5,
+      "probability": 0.5599595769202858,
+      "implied_probability": 0.5121951219512195,
+      "edge": 0.04776445496906623,
+      "edge_tier": "3\u20135.9%",
       "eligible": "yes",
       "spread_consensus": "",
       "total_consensus": "Yes",
