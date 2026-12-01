@@ -25877,7 +25877,7 @@
         "score": "49"
       }
     ],
-    "last_update": "2026-12-01T02:56:05Z"
+    "last_update": "2026-12-01T03:36:25Z"
   },
   "40d6c871fd811dc0ad6c45f92ecb9fc1": {
     "id": "40d6c871fd811dc0ad6c45f92ecb9fc1",
@@ -25897,7 +25897,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-01T02:56:05Z"
+    "last_update": "2026-12-01T03:36:25Z"
   },
   "df75043872cd9d20f56e20cacfd59e74": {
     "id": "df75043872cd9d20f56e20cacfd59e74",
@@ -25917,7 +25917,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-01T02:56:05Z"
+    "last_update": "2026-12-01T03:36:25Z"
   },
   "788e2ba6b5ef53f7a297b920428aaca6": {
     "id": "788e2ba6b5ef53f7a297b920428aaca6",
@@ -25937,7 +25937,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-01T02:56:05Z"
+    "last_update": "2026-12-01T03:36:25Z"
   },
   "9aba0e174f8844bf2de031a45bf452cf": {
     "id": "9aba0e174f8844bf2de031a45bf452cf",
@@ -25957,6 +25957,86 @@
         "score": "65"
       }
     ],
-    "last_update": "2026-12-01T02:56:05Z"
+    "last_update": "2026-12-01T03:36:25Z"
+  },
+  "449e6258a29d67b2e63f36cf07a15cd9": {
+    "id": "449e6258a29d67b2e63f36cf07a15cd9",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T01:00:00Z",
+    "completed": true,
+    "home_team": "Evansville Purple Aces",
+    "away_team": "Chicago St Cougars",
+    "scores": [
+      {
+        "name": "Evansville Purple Aces",
+        "score": "85"
+      },
+      {
+        "name": "Chicago St Cougars",
+        "score": "81"
+      }
+    ],
+    "last_update": "2026-12-01T03:36:25Z"
+  },
+  "d8b63220581133b0c2e5100de69a08dd": {
+    "id": "d8b63220581133b0c2e5100de69a08dd",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T01:00:00Z",
+    "completed": true,
+    "home_team": "Missouri St Bears",
+    "away_team": "Lindenwood Lions",
+    "scores": [
+      {
+        "name": "Missouri St Bears",
+        "score": "61"
+      },
+      {
+        "name": "Lindenwood Lions",
+        "score": "84"
+      }
+    ],
+    "last_update": "2026-12-01T03:36:25Z"
+  },
+  "fe77401df2610da2136c5e1a837dc2ab": {
+    "id": "fe77401df2610da2136c5e1a837dc2ab",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T01:00:00Z",
+    "completed": true,
+    "home_team": "South Dakota Coyotes",
+    "away_team": "Montana St Bobcats",
+    "scores": [
+      {
+        "name": "South Dakota Coyotes",
+        "score": "72"
+      },
+      {
+        "name": "Montana St Bobcats",
+        "score": "84"
+      }
+    ],
+    "last_update": "2026-12-01T03:36:25Z"
+  },
+  "256b28f7784c208baa4c72a2106bd28b": {
+    "id": "256b28f7784c208baa4c72a2106bd28b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T01:00:00Z",
+    "completed": true,
+    "home_team": "Murray St Racers",
+    "away_team": "Washington St Cougars",
+    "scores": [
+      {
+        "name": "Murray St Racers",
+        "score": "76"
+      },
+      {
+        "name": "Washington St Cougars",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-12-01T03:36:25Z"
   }
 }
