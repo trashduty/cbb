@@ -25877,7 +25877,7 @@
         "score": "49"
       }
     ],
-    "last_update": "2026-12-01T01:58:45Z"
+    "last_update": "2026-12-01T02:36:27Z"
   },
   "40d6c871fd811dc0ad6c45f92ecb9fc1": {
     "id": "40d6c871fd811dc0ad6c45f92ecb9fc1",
@@ -25897,7 +25897,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-01T01:58:45Z"
+    "last_update": "2026-12-01T02:36:27Z"
   },
   "df75043872cd9d20f56e20cacfd59e74": {
     "id": "df75043872cd9d20f56e20cacfd59e74",
@@ -25917,6 +25917,26 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-01T01:58:45Z"
+    "last_update": "2026-12-01T02:36:27Z"
+  },
+  "788e2ba6b5ef53f7a297b920428aaca6": {
+    "id": "788e2ba6b5ef53f7a297b920428aaca6",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T00:32:19Z",
+    "completed": true,
+    "home_team": "Wichita St Shockers",
+    "away_team": "SE Missouri St Redhawks",
+    "scores": [
+      {
+        "name": "Wichita St Shockers",
+        "score": "97"
+      },
+      {
+        "name": "SE Missouri St Redhawks",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-01T02:36:27Z"
   }
 }
