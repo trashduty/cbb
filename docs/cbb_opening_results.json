@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T03:36:42.491049+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-01T03:44:39.769572+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 247,
       "losses": 477,
       "pushes": 0,
-      "pending": 87,
+      "pending": 88,
       "win_rate": 0.3411602209944751,
       "profit_units": -182.61841453382473
     },
@@ -124,7 +124,7 @@
       "wins": 76,
       "losses": 193,
       "pushes": 0,
-      "pending": 27,
+      "pending": 28,
       "win_rate": 0.2825278810408922,
       "profit_units": -127.7939163710516
     },
@@ -159,7 +159,7 @@
       "profit_units": -10.738839618227155
     }
   ],
-  "snapshots": 8060,
+  "snapshots": 8062,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -75299,6 +75299,36 @@
       "probability": 0.9996266484155827,
       "implied_probability": 0.9900990099009901,
       "edge": 0.009527638514592596,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "211979f2cf5da95766583fae",
+      "event_id": "e8fff6ebc817246d6079747978928388",
+      "game": "SMU Mustangs vs. Stephen F. Austin Lumberjacks",
+      "home_team": "SMU Mustangs",
+      "away_team": "Stephen F. Austin Lumberjacks",
+      "commence_time": "2026-12-02T01:00:00+00:00",
+      "game_date_et": "2026-12-01",
+      "captured_at": "2026-12-01T03:44:39.769572+00:00",
+      "book": "DraftKings",
+      "bet_type": "Moneyline",
+      "selection": "Stephen F. Austin Lumberjacks",
+      "line": null,
+      "odds": 575.0,
+      "model_prediction": 0.1575680396336018,
+      "probability": 0.1575680396336018,
+      "implied_probability": 0.14814814814814814,
+      "edge": 0.009419891485453663,
       "edge_tier": "0\u20130.9%",
       "eligible": "yes",
       "spread_consensus": "",
