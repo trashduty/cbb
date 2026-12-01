@@ -25877,6 +25877,46 @@
         "score": "49"
       }
     ],
-    "last_update": "2026-12-01T01:36:52Z"
+    "last_update": "2026-12-01T01:58:45Z"
+  },
+  "40d6c871fd811dc0ad6c45f92ecb9fc1": {
+    "id": "40d6c871fd811dc0ad6c45f92ecb9fc1",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T00:00:00Z",
+    "completed": true,
+    "home_team": "Fairleigh Dickinson Knights",
+    "away_team": "Binghamton Bearcats",
+    "scores": [
+      {
+        "name": "Fairleigh Dickinson Knights",
+        "score": "76"
+      },
+      {
+        "name": "Binghamton Bearcats",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-01T01:58:45Z"
+  },
+  "df75043872cd9d20f56e20cacfd59e74": {
+    "id": "df75043872cd9d20f56e20cacfd59e74",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T00:00:00Z",
+    "completed": true,
+    "home_team": "Kennesaw St Owls",
+    "away_team": "Florida A&M Rattlers",
+    "scores": [
+      {
+        "name": "Kennesaw St Owls",
+        "score": "70"
+      },
+      {
+        "name": "Florida A&M Rattlers",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-01T01:58:45Z"
   }
 }
