@@ -26077,7 +26077,7 @@
         "score": "68"
       }
     ],
-    "last_update": "2026-12-02T01:36:52Z"
+    "last_update": "2026-12-02T01:59:24Z"
   },
   "51d22203600b070da50c4e4e3eb46d2c": {
     "id": "51d22203600b070da50c4e4e3eb46d2c",
@@ -26097,7 +26097,7 @@
         "score": "61"
       }
     ],
-    "last_update": "2026-12-02T01:36:52Z"
+    "last_update": "2026-12-02T01:59:24Z"
   },
   "061b766259ea84d85e1d2c1363399d25": {
     "id": "061b766259ea84d85e1d2c1363399d25",
@@ -26117,7 +26117,7 @@
         "score": "80"
       }
     ],
-    "last_update": "2026-12-02T01:36:52Z"
+    "last_update": "2026-12-02T01:59:24Z"
   },
   "13fd77bc8944f944f2195a3c98442bfa": {
     "id": "13fd77bc8944f944f2195a3c98442bfa",
@@ -26137,6 +26137,186 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-02T01:36:52Z"
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "bd0a8ca48eca30910c28857cb55b484a": {
+    "id": "bd0a8ca48eca30910c28857cb55b484a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T23:30:00Z",
+    "completed": true,
+    "home_team": "Temple Owls",
+    "away_team": "Villanova Wildcats",
+    "scores": [
+      {
+        "name": "Temple Owls",
+        "score": "76"
+      },
+      {
+        "name": "Villanova Wildcats",
+        "score": "82"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "c6bdb938cad2673ad6b7259f2b775cc4": {
+    "id": "c6bdb938cad2673ad6b7259f2b775cc4",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T00:00:00Z",
+    "completed": true,
+    "home_team": "Clemson Tigers",
+    "away_team": "Auburn Tigers",
+    "scores": [
+      {
+        "name": "Clemson Tigers",
+        "score": "51"
+      },
+      {
+        "name": "Auburn Tigers",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "62757b550754233583d0b4ee5070aeec": {
+    "id": "62757b550754233583d0b4ee5070aeec",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T00:00:00Z",
+    "completed": true,
+    "home_team": "East Carolina Pirates",
+    "away_team": "Richmond Spiders",
+    "scores": [
+      {
+        "name": "East Carolina Pirates",
+        "score": "79"
+      },
+      {
+        "name": "Richmond Spiders",
+        "score": "87"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "78673a1c273e111fe058187b81c95201": {
+    "id": "78673a1c273e111fe058187b81c95201",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T00:00:00Z",
+    "completed": true,
+    "home_team": "Purdue Boilermakers",
+    "away_team": "Iowa Hawkeyes",
+    "scores": [
+      {
+        "name": "Purdue Boilermakers",
+        "score": "66"
+      },
+      {
+        "name": "Iowa Hawkeyes",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "f6e78da5e4040da7af412274d1eb3792": {
+    "id": "f6e78da5e4040da7af412274d1eb3792",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T00:00:00Z",
+    "completed": true,
+    "home_team": "UCF Knights",
+    "away_team": "Jacksonville Dolphins",
+    "scores": [
+      {
+        "name": "UCF Knights",
+        "score": "97"
+      },
+      {
+        "name": "Jacksonville Dolphins",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "653323096c9c830aceaab69a8544a210": {
+    "id": "653323096c9c830aceaab69a8544a210",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T00:01:26Z",
+    "completed": true,
+    "home_team": "Michigan Wolverines",
+    "away_team": "Miss Valley St Delta Devils",
+    "scores": [
+      {
+        "name": "Michigan Wolverines",
+        "score": "90"
+      },
+      {
+        "name": "Miss Valley St Delta Devils",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "45bccbfc691a16662d89655443e9980a": {
+    "id": "45bccbfc691a16662d89655443e9980a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T00:01:51Z",
+    "completed": true,
+    "home_team": "GW Revolutionaries",
+    "away_team": "SE Louisiana Lions",
+    "scores": [
+      {
+        "name": "GW Revolutionaries",
+        "score": "78"
+      },
+      {
+        "name": "SE Louisiana Lions",
+        "score": "61"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "cdcd33d08f6e250c73b3b7250b031a0f": {
+    "id": "cdcd33d08f6e250c73b3b7250b031a0f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T00:02:40Z",
+    "completed": true,
+    "home_team": "Charleston Southern Buccaneers",
+    "away_team": "The Citadel Bulldogs",
+    "scores": [
+      {
+        "name": "Charleston Southern Buccaneers",
+        "score": "83"
+      },
+      {
+        "name": "The Citadel Bulldogs",
+        "score": "75"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
+  },
+  "e7c2bb99add7e05e7c2e8cf67f12490f": {
+    "id": "e7c2bb99add7e05e7c2e8cf67f12490f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T00:02:51Z",
+    "completed": true,
+    "home_team": "Chattanooga Mocs",
+    "away_team": "Alabama A&M Bulldogs",
+    "scores": [
+      {
+        "name": "Chattanooga Mocs",
+        "score": "74"
+      },
+      {
+        "name": "Alabama A&M Bulldogs",
+        "score": "85"
+      }
+    ],
+    "last_update": "2026-12-02T01:59:24Z"
   }
 }
