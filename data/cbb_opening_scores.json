@@ -26077,6 +26077,26 @@
         "score": "68"
       }
     ],
-    "last_update": "2026-12-01T23:52:18Z"
+    "last_update": "2026-12-02T00:55:19Z"
+  },
+  "51d22203600b070da50c4e4e3eb46d2c": {
+    "id": "51d22203600b070da50c4e4e3eb46d2c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T22:01:21Z",
+    "completed": true,
+    "home_team": "Georgia Bulldogs",
+    "away_team": "Boston College Eagles",
+    "scores": [
+      {
+        "name": "Georgia Bulldogs",
+        "score": "68"
+      },
+      {
+        "name": "Boston College Eagles",
+        "score": "61"
+      }
+    ],
+    "last_update": "2026-12-02T00:55:19Z"
   }
 }
