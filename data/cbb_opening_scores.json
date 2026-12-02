@@ -27098,5 +27098,25 @@
       }
     ],
     "last_update": "2026-12-02T16:01:27Z"
+  },
+  "d88a1f306442f3c0cc642cf7f277786a": {
+    "id": "d88a1f306442f3c0cc642cf7f277786a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T16:03:21Z",
+    "completed": true,
+    "home_team": "Army Knights",
+    "away_team": "UMBC Retrievers",
+    "scores": [
+      {
+        "name": "Army Knights",
+        "score": "58"
+      },
+      {
+        "name": "UMBC Retrievers",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-12-02T17:52:15Z"
   }
 }
