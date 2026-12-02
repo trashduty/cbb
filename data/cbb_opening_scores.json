@@ -26077,7 +26077,7 @@
         "score": "68"
       }
     ],
-    "last_update": "2026-12-02T00:55:19Z"
+    "last_update": "2026-12-02T01:36:52Z"
   },
   "51d22203600b070da50c4e4e3eb46d2c": {
     "id": "51d22203600b070da50c4e4e3eb46d2c",
@@ -26097,6 +26097,46 @@
         "score": "61"
       }
     ],
-    "last_update": "2026-12-02T00:55:19Z"
+    "last_update": "2026-12-02T01:36:52Z"
+  },
+  "061b766259ea84d85e1d2c1363399d25": {
+    "id": "061b766259ea84d85e1d2c1363399d25",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T23:05:11Z",
+    "completed": true,
+    "home_team": "VMI Keydets",
+    "away_team": "UNC Greensboro Spartans",
+    "scores": [
+      {
+        "name": "VMI Keydets",
+        "score": "83"
+      },
+      {
+        "name": "UNC Greensboro Spartans",
+        "score": "80"
+      }
+    ],
+    "last_update": "2026-12-02T01:36:52Z"
+  },
+  "13fd77bc8944f944f2195a3c98442bfa": {
+    "id": "13fd77bc8944f944f2195a3c98442bfa",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-01T23:30:00Z",
+    "completed": true,
+    "home_team": "St. John's Red Storm",
+    "away_team": "Columbia Lions",
+    "scores": [
+      {
+        "name": "St. John's Red Storm",
+        "score": "92"
+      },
+      {
+        "name": "Columbia Lions",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-02T01:36:52Z"
   }
 }
