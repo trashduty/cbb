@@ -27117,6 +27117,26 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-12-02T18:57:43Z"
+    "last_update": "2026-12-02T19:27:16Z"
+  },
+  "df3ea97ab4f665f8877cebb37e057e9e": {
+    "id": "df3ea97ab4f665f8877cebb37e057e9e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T17:02:19Z",
+    "completed": true,
+    "home_team": "Memphis Tigers",
+    "away_team": "Jackson St Tigers",
+    "scores": [
+      {
+        "name": "Memphis Tigers",
+        "score": "83"
+      },
+      {
+        "name": "Jackson St Tigers",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-02T19:27:16Z"
   }
 }
