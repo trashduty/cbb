@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T02:56:23.997659+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-02T03:09:48.679575+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -159,7 +159,7 @@
       "profit_units": -10.738839618227155
     }
   ],
-  "snapshots": 8432,
+  "snapshots": 8434,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
