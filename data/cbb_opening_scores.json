@@ -27117,7 +27117,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-12-02T23:52:21Z"
+    "last_update": "2026-12-03T00:57:23Z"
   },
   "df3ea97ab4f665f8877cebb37e057e9e": {
     "id": "df3ea97ab4f665f8877cebb37e057e9e",
@@ -27137,6 +27137,26 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-02T23:52:21Z"
+    "last_update": "2026-12-03T00:57:23Z"
+  },
+  "dff2d965dcd6eaf286ec34a1be7bb4ec": {
+    "id": "dff2d965dcd6eaf286ec34a1be7bb4ec",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T23:00:00Z",
+    "completed": true,
+    "home_team": "New Hampshire Wildcats",
+    "away_team": "Harvard Crimson",
+    "scores": [
+      {
+        "name": "New Hampshire Wildcats",
+        "score": "55"
+      },
+      {
+        "name": "Harvard Crimson",
+        "score": "48"
+      }
+    ],
+    "last_update": "2026-12-03T00:57:23Z"
   }
 }
