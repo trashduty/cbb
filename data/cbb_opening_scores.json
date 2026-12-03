@@ -27117,7 +27117,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-12-03T01:38:51Z"
+    "last_update": "2026-12-03T02:01:43Z"
   },
   "df3ea97ab4f665f8877cebb37e057e9e": {
     "id": "df3ea97ab4f665f8877cebb37e057e9e",
@@ -27137,7 +27137,7 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-03T01:38:51Z"
+    "last_update": "2026-12-03T02:01:43Z"
   },
   "dff2d965dcd6eaf286ec34a1be7bb4ec": {
     "id": "dff2d965dcd6eaf286ec34a1be7bb4ec",
@@ -27157,7 +27157,7 @@
         "score": "48"
       }
     ],
-    "last_update": "2026-12-03T01:38:51Z"
+    "last_update": "2026-12-03T02:01:43Z"
   },
   "f5438bb89413a7003f18396e7b62179d": {
     "id": "f5438bb89413a7003f18396e7b62179d",
@@ -27177,7 +27177,7 @@
         "score": "82"
       }
     ],
-    "last_update": "2026-12-03T01:38:51Z"
+    "last_update": "2026-12-03T02:01:43Z"
   },
   "8bc9422a52aff7c8b1c861e4132f98bb": {
     "id": "8bc9422a52aff7c8b1c861e4132f98bb",
@@ -27197,7 +27197,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-03T01:38:51Z"
+    "last_update": "2026-12-03T02:01:43Z"
   },
   "69a0e178740a6c0a9a4eddaed77ed36e": {
     "id": "69a0e178740a6c0a9a4eddaed77ed36e",
@@ -27217,7 +27217,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-03T01:38:51Z"
+    "last_update": "2026-12-03T02:01:43Z"
   },
   "bd9b3a82467c5f4d4ad71f10c55f788c": {
     "id": "bd9b3a82467c5f4d4ad71f10c55f788c",
@@ -27237,6 +27237,266 @@
         "score": "47"
       }
     ],
-    "last_update": "2026-12-03T01:38:51Z"
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "9f136a9fcf18819aeff46dcb5b9e7f70": {
+    "id": "9f136a9fcf18819aeff46dcb5b9e7f70",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T23:32:26Z",
+    "completed": true,
+    "home_team": "Eastern Michigan Eagles",
+    "away_team": "Massachusetts Minutemen",
+    "scores": [
+      {
+        "name": "Eastern Michigan Eagles",
+        "score": "68"
+      },
+      {
+        "name": "Massachusetts Minutemen",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "a88adc4133d4b970a3f4204dd388a8e7": {
+    "id": "a88adc4133d4b970a3f4204dd388a8e7",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Delaware Blue Hens",
+    "away_team": "Bucknell Bison",
+    "scores": [
+      {
+        "name": "Delaware Blue Hens",
+        "score": "79"
+      },
+      {
+        "name": "Bucknell Bison",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "934842dfca07f15d9f8561414cb25e93": {
+    "id": "934842dfca07f15d9f8561414cb25e93",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Miami (OH) RedHawks",
+    "away_team": "Central Michigan Chippewas",
+    "scores": [
+      {
+        "name": "Miami (OH) RedHawks",
+        "score": "93"
+      },
+      {
+        "name": "Central Michigan Chippewas",
+        "score": "83"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "b3b2791fca30b2e6a6a69b33b530e35f": {
+    "id": "b3b2791fca30b2e6a6a69b33b530e35f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Cincinnati Bearcats",
+    "away_team": "Monmouth Hawks",
+    "scores": [
+      {
+        "name": "Cincinnati Bearcats",
+        "score": "75"
+      },
+      {
+        "name": "Monmouth Hawks",
+        "score": "53"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "31c1e98a02f489f37ce6a70685e5e085": {
+    "id": "31c1e98a02f489f37ce6a70685e5e085",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Queens University Royals",
+    "away_team": "Coastal Carolina Chanticleers",
+    "scores": [
+      {
+        "name": "Queens University Royals",
+        "score": "86"
+      },
+      {
+        "name": "Coastal Carolina Chanticleers",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "f13f259e5da189c34f3cce02c303fdc2": {
+    "id": "f13f259e5da189c34f3cce02c303fdc2",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "LIU Sharks",
+    "away_team": "Cornell Big Red",
+    "scores": [
+      {
+        "name": "LIU Sharks",
+        "score": "81"
+      },
+      {
+        "name": "Cornell Big Red",
+        "score": "92"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "61b5939257ad361b67d57a8cdb49c231": {
+    "id": "61b5939257ad361b67d57a8cdb49c231",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Dayton Flyers",
+    "away_team": "Loyola (MD) Greyhounds",
+    "scores": [
+      {
+        "name": "Dayton Flyers",
+        "score": "87"
+      },
+      {
+        "name": "Loyola (MD) Greyhounds",
+        "score": "43"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "bd94fd24280497ffbe8a2915cfefbf97": {
+    "id": "bd94fd24280497ffbe8a2915cfefbf97",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Eastern Kentucky Colonels",
+    "away_team": "Tenn-Martin Skyhawks",
+    "scores": [
+      {
+        "name": "Eastern Kentucky Colonels",
+        "score": "67"
+      },
+      {
+        "name": "Tenn-Martin Skyhawks",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "5846bfa8bdc8537f95d434dece96e9db": {
+    "id": "5846bfa8bdc8537f95d434dece96e9db",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "High Point Panthers",
+    "away_team": "George Mason Patriots",
+    "scores": [
+      {
+        "name": "High Point Panthers",
+        "score": "72"
+      },
+      {
+        "name": "George Mason Patriots",
+        "score": "49"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "fdb89ea5bfff1603e946a37a0b78e10d": {
+    "id": "fdb89ea5bfff1603e946a37a0b78e10d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Northeastern Huskies",
+    "away_team": "Holy Cross Crusaders",
+    "scores": [
+      {
+        "name": "Northeastern Huskies",
+        "score": "89"
+      },
+      {
+        "name": "Holy Cross Crusaders",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "cfc0f1d190a30be50c8e16e61194e395": {
+    "id": "cfc0f1d190a30be50c8e16e61194e395",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Indiana St Sycamores",
+    "away_team": "SIU-Edwardsville Cougars",
+    "scores": [
+      {
+        "name": "Indiana St Sycamores",
+        "score": "69"
+      },
+      {
+        "name": "SIU-Edwardsville Cougars",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "4971ffdbb67c046fdc7350b3d25a2b6d": {
+    "id": "4971ffdbb67c046fdc7350b3d25a2b6d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:00:00Z",
+    "completed": true,
+    "home_team": "Xavier Musketeers",
+    "away_team": "Texas Southern Tigers",
+    "scores": [
+      {
+        "name": "Xavier Musketeers",
+        "score": "96"
+      },
+      {
+        "name": "Texas Southern Tigers",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
+  },
+  "9296e15dcfe98d3cb7d3e894564d45fc": {
+    "id": "9296e15dcfe98d3cb7d3e894564d45fc",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-03T00:03:44Z",
+    "completed": true,
+    "home_team": "Oakland Golden Grizzlies",
+    "away_team": "Northern Kentucky Norse",
+    "scores": [
+      {
+        "name": "Oakland Golden Grizzlies",
+        "score": "75"
+      },
+      {
+        "name": "Northern Kentucky Norse",
+        "score": "84"
+      }
+    ],
+    "last_update": "2026-12-03T02:01:43Z"
   }
 }
