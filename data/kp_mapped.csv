@@ -10895,305 +10895,567 @@ Xavier Musketeers,Texas Southern Tigers,Texas Southern Tigers,20261202,27,0.01,1
 Xavier Musketeers,Texas Southern Tigers,Xavier Musketeers,20261202,-27,0.99,157
 Saint Louis Billikens,Arkansas-Pine Bluff Golden Lions,Arkansas-Pine Bluff Golden Lions,20261202,34,0.0009999999999999,160
 Saint Louis Billikens,Arkansas-Pine Bluff Golden Lions,Saint Louis Billikens,20261202,-34,0.999,160
-Southern Illinois Salukis,Washington St Cougars,Washington St Cougars,20261203,-2,0.59,156
-Southern Illinois Salukis,Washington St Cougars,Southern Illinois Salukis,20261203,2,0.41,156
-Elon Phoenix,James Madison Dukes,James Madison Dukes,20261203,-4,0.63,148
-Elon Phoenix,James Madison Dukes,Elon Phoenix,20261203,4,0.37,148
-Portland St Vikings,Eastern Washington Eagles,Eastern Washington Eagles,20261203,1,0.44,155
-Portland St Vikings,Eastern Washington Eagles,Portland St Vikings,20261203,-1,0.56,155
-CSU Northridge Matadors,Cal Poly Mustangs,Cal Poly Mustangs,20261203,3,0.4,169
-CSU Northridge Matadors,Cal Poly Mustangs,CSU Northridge Matadors,20261203,-3,0.6,169
-Vermont Catamounts,Princeton Tigers,Princeton Tigers,20261203,-2,0.56,140
-Vermont Catamounts,Princeton Tigers,Vermont Catamounts,20261203,2,0.44,140
-Green Bay Phoenix,Northern Illinois Huskies,Northern Illinois Huskies,20261203,1,0.5,151
-Green Bay Phoenix,Northern Illinois Huskies,Green Bay Phoenix,20261203,-1,0.5,151
-Milwaukee Panthers,Wright St Raiders,Wright St Raiders,20261203,-7,0.73,149
-Milwaukee Panthers,Wright St Raiders,Milwaukee Panthers,20261203,7,0.27,149
-North Dakota St Bison,UC Davis Aggies,UC Davis Aggies,20261203,2,0.44,146
-North Dakota St Bison,UC Davis Aggies,North Dakota St Bison,20261203,-2,0.56,146
-North Florida Ospreys,South Dakota Coyotes,South Dakota Coyotes,20261203,2,0.43,168
-North Florida Ospreys,South Dakota Coyotes,North Florida Ospreys,20261203,-2,0.57,168
-Long Beach St 49ers,Utah Valley Wolverines,Utah Valley Wolverines,20261203,-6,0.69,150
-Long Beach St 49ers,Utah Valley Wolverines,Long Beach St 49ers,20261203,6,0.31,150
+Southern Illinois Salukis,Washington St Cougars,Washington St Cougars,20261203,-4,0.61,154
+Southern Illinois Salukis,Washington St Cougars,Southern Illinois Salukis,20261203,4,0.39,154
+Elon Phoenix,James Madison Dukes,James Madison Dukes,20261203,-4,0.64,148
+Elon Phoenix,James Madison Dukes,Elon Phoenix,20261203,4,0.36,148
+CSU Northridge Matadors,Cal Poly Mustangs,Cal Poly Mustangs,20261203,3,0.39,167
+CSU Northridge Matadors,Cal Poly Mustangs,CSU Northridge Matadors,20261203,-3,0.61,167
+Milwaukee Panthers,Wright St Raiders,Wright St Raiders,20261203,-6,0.71,146
+Milwaukee Panthers,Wright St Raiders,Milwaukee Panthers,20261203,6,0.29,146
+Portland St Vikings,Eastern Washington Eagles,Eastern Washington Eagles,20261203,3,0.39,153
+Portland St Vikings,Eastern Washington Eagles,Portland St Vikings,20261203,-3,0.61,153
+Vermont Catamounts,Princeton Tigers,Princeton Tigers,20261203,-3,0.61,141
+Vermont Catamounts,Princeton Tigers,Vermont Catamounts,20261203,3,0.39,141
+Green Bay Phoenix,Northern Illinois Huskies,Northern Illinois Huskies,20261203,-2,0.55,148
+Green Bay Phoenix,Northern Illinois Huskies,Green Bay Phoenix,20261203,2,0.45,148
+North Florida Ospreys,South Dakota Coyotes,South Dakota Coyotes,20261203,2,0.42,166
+North Florida Ospreys,South Dakota Coyotes,North Florida Ospreys,20261203,-2,0.58,166
+North Dakota St Bison,UC Davis Aggies,UC Davis Aggies,20261203,2,0.44,144
+North Dakota St Bison,UC Davis Aggies,North Dakota St Bison,20261203,-2,0.56,144
 N Colorado Bears,Idaho Vandals,Idaho Vandals,20261203,1,0.49,149
 N Colorado Bears,Idaho Vandals,N Colorado Bears,20261203,-1,0.51,149
-Nicholls St Colonels,UT Rio Grande Valley Vaqueros,UT Rio Grande Valley Vaqueros,20261203,-1,0.52,145
-Nicholls St Colonels,UT Rio Grande Valley Vaqueros,Nicholls St Colonels,20261203,1,0.48,145
-Arkansas St Red Wolves,Missouri St Bears,Missouri St Bears,20261203,6,0.3,156
-Arkansas St Red Wolves,Missouri St Bears,Arkansas St Red Wolves,20261203,-6,0.7,156
-CSU Bakersfield Roadrunners,UC Santa Barbara Gauchos,UC Santa Barbara Gauchos,20261203,-11,0.83,153
-CSU Bakersfield Roadrunners,UC Santa Barbara Gauchos,CSU Bakersfield Roadrunners,20261203,11,0.17,153
-Southern Utah Thunderbirds,Idaho State Bengals,Idaho State Bengals,20261203,3,0.39,153
-Southern Utah Thunderbirds,Idaho State Bengals,Southern Utah Thunderbirds,20261203,-3,0.61,153
-CSU Fullerton Titans,Sacramento St Hornets,Sacramento St Hornets,20261203,8,0.25,162
-CSU Fullerton Titans,Sacramento St Hornets,CSU Fullerton Titans,20261203,-8,0.75,162
-Le Moyne Dolphins,Binghamton Bearcats,Binghamton Bearcats,20261203,3,0.41,147
-Le Moyne Dolphins,Binghamton Bearcats,Le Moyne Dolphins,20261203,-3,0.59,147
-Northern Arizona Lumberjacks,Montana Grizzlies,Montana Grizzlies,20261203,5,0.34,143
-Northern Arizona Lumberjacks,Montana Grizzlies,Northern Arizona Lumberjacks,20261203,-5,0.66,143
-UC Irvine Anteaters,UC Riverside Highlanders,UC Riverside Highlanders,20261203,10,0.19,142
-UC Irvine Anteaters,UC Riverside Highlanders,UC Irvine Anteaters,20261203,-10,0.81,142
-Utah Tech Trailblazers,Weber State Wildcats,Weber State Wildcats,20261203,8,0.26,160
-Utah Tech Trailblazers,Weber State Wildcats,Utah Tech Trailblazers,20261203,-8,0.74,160
-Howard Bison,Grambling St Tigers,Grambling St Tigers,20261203,10,0.19,148
-Howard Bison,Grambling St Tigers,Howard Bison,20261203,-10,0.81,148
-UC San Diego Tritons,Cal Baptist Lancers,Cal Baptist Lancers,20261203,13,0.13,151
-UC San Diego Tritons,Cal Baptist Lancers,UC San Diego Tritons,20261203,-13,0.87,151
-VCU Rams,Coppin St Eagles,Coppin St Eagles,20261203,26,0.01,138
-VCU Rams,Coppin St Eagles,VCU Rams,20261203,-26,0.99,138
-Indiana Hoosiers,Western Illinois Leathernecks,Western Illinois Leathernecks,20261203,30,0.004,144
-Indiana Hoosiers,Western Illinois Leathernecks,Indiana Hoosiers,20261203,-30,0.996,144
-Illinois Fighting Illini,UConn Huskies,UConn Huskies,20261204,8,0.25,164
-Illinois Fighting Illini,UConn Huskies,Illinois Fighting Illini,20261204,-8,0.75,164
-Rice Owls,Sam Houston St Bearkats,Sam Houston St Bearkats,20261204,-2,0.59,158
-Rice Owls,Sam Houston St Bearkats,Rice Owls,20261204,2,0.41,158
-Siena Saints,Merrimack Warriors,Merrimack Warriors,20261204,3,0.39,153
-Siena Saints,Merrimack Warriors,Siena Saints,20261204,-3,0.61,153
-Seton Hall Pirates,Kansas St Wildcats,Kansas St Wildcats,20261204,11,0.17,147
-Seton Hall Pirates,Kansas St Wildcats,Seton Hall Pirates,20261204,-11,0.83,147
-Loyola Marymount Lions,Hawai'i Rainbow Warriors,Hawai'i Rainbow Warriors,20261204,5,0.33,147
-Loyola Marymount Lions,Hawai'i Rainbow Warriors,Loyola Marymount Lions,20261204,-5,0.67,147
-Grambling St Tigers,Tennessee St Tigers,Tennessee St Tigers,20261204,-5,0.66,157
-Grambling St Tigers,Tennessee St Tigers,Grambling St Tigers,20261204,5,0.34,157
-Fairleigh Dickinson Knights,Lafayette Leopards,Lafayette Leopards,20261204,1,0.48,137
-Fairleigh Dickinson Knights,Lafayette Leopards,Fairleigh Dickinson Knights,20261204,-1,0.52,137
-Niagara Purple Eagles,Mt. St. Mary's Mountaineers,Mt. St. Mary's Mountaineers,20261204,1,0.48,147
-Niagara Purple Eagles,Mt. St. Mary's Mountaineers,Niagara Purple Eagles,20261204,-1,0.52,147
-Bryant Bulldogs,Brown Bears,Brown Bears,20261204,2,0.41,132
-Bryant Bulldogs,Brown Bears,Bryant Bulldogs,20261204,-2,0.59,132
-Iona Gaels,Quinnipiac Bobcats,Quinnipiac Bobcats,20261204,4,0.37,134
-Iona Gaels,Quinnipiac Bobcats,Iona Gaels,20261204,-4,0.63,134
-Marist Red Foxes,Sacred Heart Pioneers,Sacred Heart Pioneers,20261204,4,0.38,144
-Marist Red Foxes,Sacred Heart Pioneers,Marist Red Foxes,20261204,-4,0.62,144
-Canisius Golden Griffins,Rider Broncs,Rider Broncs,20261204,3,0.4,143
-Canisius Golden Griffins,Rider Broncs,Canisius Golden Griffins,20261204,-3,0.6,143
-Norfolk St Spartans,Florida A&M Rattlers,Florida A&M Rattlers,20261204,4,0.36,148
-Norfolk St Spartans,Florida A&M Rattlers,Norfolk St Spartans,20261204,-4,0.64,148
-Fairfield Stags,Manhattan Jaspers,Manhattan Jaspers,20261204,6,0.32,142
-Fairfield Stags,Manhattan Jaspers,Fairfield Stags,20261204,-6,0.68,142
-North Texas Mean Green,Bradley Braves,Bradley Braves,20261204,10,0.2,132
-North Texas Mean Green,Bradley Braves,North Texas Mean Green,20261204,-10,0.8,132
-New Haven Chargers,Columbia Lions,Columbia Lions,20261204,-9,0.78,129
-New Haven Chargers,Columbia Lions,New Haven Chargers,20261204,9,0.22,129
-Duke Blue Devils,Harvard Crimson,Harvard Crimson,20261204,27,0.01,145
-Duke Blue Devils,Harvard Crimson,Duke Blue Devils,20261204,-27,0.99,145
-High Point Panthers,Wagner Seahawks,Wagner Seahawks,20261204,23,0.02,141
-High Point Panthers,Wagner Seahawks,High Point Panthers,20261204,-23,0.98,141
-St. John's Red Storm,Arizona Wildcats,Arizona Wildcats,20261205,1,0.49,167
-St. John's Red Storm,Arizona Wildcats,St. John's Red Storm,20261205,-1,0.51,167
-UCLA Bruins,Gonzaga Bulldogs,Gonzaga Bulldogs,20261205,1,0.5,153
-UCLA Bruins,Gonzaga Bulldogs,UCLA Bruins,20261205,-1,0.5,153
-Creighton Bluejays,Nebraska Cornhuskers,Nebraska Cornhuskers,20261205,-1,0.54,155
-Creighton Bluejays,Nebraska Cornhuskers,Creighton Bluejays,20261205,1,0.46,155
-Michigan Wolverines,Louisville Cardinals,Louisville Cardinals,20261205,-6,0.68,166
-Michigan Wolverines,Louisville Cardinals,Michigan Wolverines,20261205,6,0.32,166
-Oregon Ducks,USC Trojans,USC Trojans,20261205,-2,0.58,156
-Oregon Ducks,USC Trojans,Oregon Ducks,20261205,2,0.42,156
-Notre Dame Fighting Irish,TCU Horned Frogs,TCU Horned Frogs,20261205,1,0.46,157
-Notre Dame Fighting Irish,TCU Horned Frogs,Notre Dame Fighting Irish,20261205,-1,0.54,157
-Oklahoma St Cowboys,Saint Mary's Gaels,Saint Mary's Gaels,20261205,4,0.35,164
-Oklahoma St Cowboys,Saint Mary's Gaels,Oklahoma St Cowboys,20261205,-4,0.65,164
-Baylor Bears,Memphis Tigers,Memphis Tigers,20261205,5,0.33,159
-Baylor Bears,Memphis Tigers,Baylor Bears,20261205,-5,0.67,159
-Cincinnati Bearcats,Xavier Musketeers,Xavier Musketeers,20261205,7,0.26,153
-Cincinnati Bearcats,Xavier Musketeers,Cincinnati Bearcats,20261205,-7,0.74,153
-Oklahoma Sooners,Arizona St Sun Devils,Arizona St Sun Devils,20261205,3,0.41,147
-Oklahoma Sooners,Arizona St Sun Devils,Oklahoma Sooners,20261205,-3,0.59,147
-Wichita St Shockers,Boise State Broncos,Boise State Broncos,20261205,5,0.31,159
-Wichita St Shockers,Boise State Broncos,Wichita St Shockers,20261205,-5,0.69,159
-Iowa State Cyclones,Purdue Boilermakers,Purdue Boilermakers,20261205,7,0.25,137
-Iowa State Cyclones,Purdue Boilermakers,Iowa State Cyclones,20261205,-7,0.75,137
-West Virginia Mountaineers,Virginia Tech Hokies,Virginia Tech Hokies,20261205,8,0.23,150
-West Virginia Mountaineers,Virginia Tech Hokies,West Virginia Mountaineers,20261205,-8,0.77,150
-Rhode Island Rams,Providence Friars,Providence Friars,20261205,-5,0.64,141
-Rhode Island Rams,Providence Friars,Rhode Island Rams,20261205,5,0.36,141
-Marquette Golden Eagles,Wisconsin Badgers,Wisconsin Badgers,20261205,7,0.25,139
-Marquette Golden Eagles,Wisconsin Badgers,Marquette Golden Eagles,20261205,-7,0.75,139
-DePaul Blue Demons,SMU Mustangs,SMU Mustangs,20261205,8,0.24,146
-DePaul Blue Demons,SMU Mustangs,DePaul Blue Demons,20261205,-8,0.76,146
-Utah Utes,Washington Huskies,Washington Huskies,20261205,-2,0.55,140
-Utah Utes,Washington Huskies,Utah Utes,20261205,2,0.45,140
-Grand Canyon Antelopes,Santa Clara Broncos,Santa Clara Broncos,20261205,9,0.2,167
-Grand Canyon Antelopes,Santa Clara Broncos,Grand Canyon Antelopes,20261205,-9,0.8,167
-Colorado Buffaloes,Colorado St Rams,Colorado St Rams,20261205,5,0.33,151
-Colorado Buffaloes,Colorado St Rams,Colorado Buffaloes,20261205,-5,0.67,151
-San José St Spartans,Seattle Redhawks,Seattle Redhawks,20261205,1,0.48,151
-San José St Spartans,Seattle Redhawks,San José St Spartans,20261205,-1,0.52,151
-San Diego St Aztecs,UNLV Rebels,UNLV Rebels,20261205,9,0.22,157
-San Diego St Aztecs,UNLV Rebels,San Diego St Aztecs,20261205,-9,0.78,157
-Wyoming Cowboys,San Diego Toreros,San Diego Toreros,20261205,6,0.29,146
-Wyoming Cowboys,San Diego Toreros,Wyoming Cowboys,20261205,-6,0.71,146
-Old Dominion Monarchs,Richmond Spiders,Richmond Spiders,20261205,2,0.43,144
-Old Dominion Monarchs,Richmond Spiders,Old Dominion Monarchs,20261205,-2,0.57,144
-UNC Wilmington Seahawks,Valparaiso Beacons,Valparaiso Beacons,20261205,5,0.33,157
-UNC Wilmington Seahawks,Valparaiso Beacons,UNC Wilmington Seahawks,20261205,-5,0.67,157
-UC Irvine Anteaters,UC San Diego Tritons,UC San Diego Tritons,20261205,5,0.31,153
-UC Irvine Anteaters,UC San Diego Tritons,UC Irvine Anteaters,20261205,-5,0.69,153
-Buffalo Bulls,Miami (OH) RedHawks,Miami (OH) RedHawks,20261205,-6,0.68,156
-Buffalo Bulls,Miami (OH) RedHawks,Buffalo Bulls,20261205,6,0.32,156
-St. Bonaventure Bonnies,Florida Atlantic Owls,Florida Atlantic Owls,20261205,5,0.32,151
-St. Bonaventure Bonnies,Florida Atlantic Owls,St. Bonaventure Bonnies,20261205,-5,0.68,151
-Bowling Green Falcons,Western Michigan Broncos,Western Michigan Broncos,20261205,-1,0.56,151
-Bowling Green Falcons,Western Michigan Broncos,Bowling Green Falcons,20261205,1,0.44,151
-Houston Cougars,Texas State Bobcats,Texas State Bobcats,20261205,18,0.06,146
-Houston Cougars,Texas State Bobcats,Houston Cougars,20261205,-18,0.94,146
-Austin Peay Governors,Kennesaw St Owls,Kennesaw St Owls,20261205,-1,0.5,151
-Austin Peay Governors,Kennesaw St Owls,Austin Peay Governors,20261205,1,0.5,151
-Troy Trojans,UAB Blazers,UAB Blazers,20261205,-1,0.53,149
-Troy Trojans,UAB Blazers,Troy Trojans,20261205,1,0.47,149
-Central Michigan Chippewas,Ohio Bobcats,Ohio Bobcats,20261205,-2,0.55,160
-Central Michigan Chippewas,Ohio Bobcats,Central Michigan Chippewas,20261205,2,0.45,160
-CSU Bakersfield Roadrunners,CSU Northridge Matadors,CSU Northridge Matadors,20261205,1,0.49,161
-CSU Bakersfield Roadrunners,CSU Northridge Matadors,CSU Bakersfield Roadrunners,20261205,-1,0.51,161
-BYU Cougars,Northwestern Wildcats,Northwestern Wildcats,20261205,13,0.13,151
-BYU Cougars,Northwestern Wildcats,BYU Cougars,20261205,-13,0.87,151
-Northern Arizona Lumberjacks,Montana St Bobcats,Montana St Bobcats,20261205,-4,0.66,144
-Northern Arizona Lumberjacks,Montana St Bobcats,Northern Arizona Lumberjacks,20261205,4,0.34,144
-Evansville Purple Aces,Western Kentucky Hilltoppers,Western Kentucky Hilltoppers,20261205,-5,0.7,149
-Evansville Purple Aces,Western Kentucky Hilltoppers,Evansville Purple Aces,20261205,5,0.3,149
-Delaware Blue Hens,Yale Bulldogs,Yale Bulldogs,20261205,-1,0.52,139
-Delaware Blue Hens,Yale Bulldogs,Delaware Blue Hens,20261205,1,0.48,139
-Belmont Bruins,Middle Tennessee Blue Raiders,Middle Tennessee Blue Raiders,20261205,3,0.38,145
-Belmont Bruins,Middle Tennessee Blue Raiders,Belmont Bruins,20261205,-3,0.62,145
-Colgate Raiders,Cornell Big Red,Cornell Big Red,20261205,3,0.38,153
-Colgate Raiders,Cornell Big Red,Colgate Raiders,20261205,-3,0.62,153
+Long Beach St 49ers,Utah Valley Wolverines,Utah Valley Wolverines,20261203,-6,0.69,148
+Long Beach St 49ers,Utah Valley Wolverines,Long Beach St 49ers,20261203,6,0.31,148
+Nicholls St Colonels,UT Rio Grande Valley Vaqueros,UT Rio Grande Valley Vaqueros,20261203,-1,0.53,143
+Nicholls St Colonels,UT Rio Grande Valley Vaqueros,Nicholls St Colonels,20261203,1,0.47,143
+CSU Bakersfield Roadrunners,UC Santa Barbara Gauchos,UC Santa Barbara Gauchos,20261203,-11,0.83,151
+CSU Bakersfield Roadrunners,UC Santa Barbara Gauchos,CSU Bakersfield Roadrunners,20261203,11,0.17,151
+CSU Fullerton Titans,Sacramento St Hornets,Sacramento St Hornets,20261203,7,0.26,161
+CSU Fullerton Titans,Sacramento St Hornets,CSU Fullerton Titans,20261203,-7,0.74,161
+Southern Utah Thunderbirds,Idaho State Bengals,Idaho State Bengals,20261203,3,0.39,151
+Southern Utah Thunderbirds,Idaho State Bengals,Southern Utah Thunderbirds,20261203,-3,0.61,151
+Le Moyne Dolphins,Binghamton Bearcats,Binghamton Bearcats,20261203,2,0.43,146
+Le Moyne Dolphins,Binghamton Bearcats,Le Moyne Dolphins,20261203,-2,0.57,146
+Northern Arizona Lumberjacks,Montana Grizzlies,Montana Grizzlies,20261203,4,0.33,140
+Northern Arizona Lumberjacks,Montana Grizzlies,Northern Arizona Lumberjacks,20261203,-4,0.67,140
+UC Irvine Anteaters,UC Riverside Highlanders,UC Riverside Highlanders,20261203,10,0.19,140
+UC Irvine Anteaters,UC Riverside Highlanders,UC Irvine Anteaters,20261203,-10,0.81,140
+Utah Tech Trailblazers,Weber State Wildcats,Weber State Wildcats,20261203,7,0.26,159
+Utah Tech Trailblazers,Weber State Wildcats,Utah Tech Trailblazers,20261203,-7,0.74,159
+Howard Bison,Grambling St Tigers,Grambling St Tigers,20261203,9,0.23,145
+Howard Bison,Grambling St Tigers,Howard Bison,20261203,-9,0.77,145
+Arkansas St Red Wolves,Missouri St Bears,Missouri St Bears,20261203,8,0.22,156
+Arkansas St Red Wolves,Missouri St Bears,Arkansas St Red Wolves,20261203,-8,0.78,156
+UC San Diego Tritons,Cal Baptist Lancers,Cal Baptist Lancers,20261203,12,0.14,150
+UC San Diego Tritons,Cal Baptist Lancers,UC San Diego Tritons,20261203,-12,0.86,150
+VCU Rams,Coppin St Eagles,Coppin St Eagles,20261203,25,0.01,137
+VCU Rams,Coppin St Eagles,VCU Rams,20261203,-25,0.99,137
+Indiana Hoosiers,Western Illinois Leathernecks,Western Illinois Leathernecks,20261203,31,0.0029999999999999,141
+Indiana Hoosiers,Western Illinois Leathernecks,Indiana Hoosiers,20261203,-31,0.997,141
+Illinois Fighting Illini,UConn Huskies,UConn Huskies,20261204,7,0.26,163
+Illinois Fighting Illini,UConn Huskies,Illinois Fighting Illini,20261204,-7,0.74,163
+Rice Owls,Sam Houston St Bearkats,Sam Houston St Bearkats,20261204,-2,0.58,156
+Rice Owls,Sam Houston St Bearkats,Rice Owls,20261204,2,0.42,156
+Loyola Marymount Lions,Hawai'i Rainbow Warriors,Hawai'i Rainbow Warriors,20261204,5,0.35,145
+Loyola Marymount Lions,Hawai'i Rainbow Warriors,Loyola Marymount Lions,20261204,-5,0.65,145
+Seton Hall Pirates,Kansas St Wildcats,Kansas St Wildcats,20261204,11,0.17,145
+Seton Hall Pirates,Kansas St Wildcats,Seton Hall Pirates,20261204,-11,0.83,145
+Siena Saints,Merrimack Warriors,Merrimack Warriors,20261204,4,0.37,150
+Siena Saints,Merrimack Warriors,Siena Saints,20261204,-4,0.63,150
+Grambling St Tigers,Tennessee St Tigers,Tennessee St Tigers,20261204,-4,0.64,152
+Grambling St Tigers,Tennessee St Tigers,Grambling St Tigers,20261204,4,0.36,152
+Fairleigh Dickinson Knights,Lafayette Leopards,Lafayette Leopards,20261204,1,0.49,135
+Fairleigh Dickinson Knights,Lafayette Leopards,Fairleigh Dickinson Knights,20261204,-1,0.51,135
+Niagara Purple Eagles,Mt. St. Mary's Mountaineers,Mt. St. Mary's Mountaineers,20261204,2,0.44,148
+Niagara Purple Eagles,Mt. St. Mary's Mountaineers,Niagara Purple Eagles,20261204,-2,0.56,148
+Iona Gaels,Quinnipiac Bobcats,Quinnipiac Bobcats,20261204,4,0.38,132
+Iona Gaels,Quinnipiac Bobcats,Iona Gaels,20261204,-4,0.62,132
+Bryant Bulldogs,Brown Bears,Brown Bears,20261204,4,0.37,134
+Bryant Bulldogs,Brown Bears,Bryant Bulldogs,20261204,-4,0.63,134
+Marist Red Foxes,Sacred Heart Pioneers,Sacred Heart Pioneers,20261204,4,0.37,146
+Marist Red Foxes,Sacred Heart Pioneers,Marist Red Foxes,20261204,-4,0.63,146
+Canisius Golden Griffins,Rider Broncs,Rider Broncs,20261204,3,0.39,143
+Canisius Golden Griffins,Rider Broncs,Canisius Golden Griffins,20261204,-3,0.61,143
+Norfolk St Spartans,Florida A&M Rattlers,Florida A&M Rattlers,20261204,4,0.36,142
+Norfolk St Spartans,Florida A&M Rattlers,Norfolk St Spartans,20261204,-4,0.64,142
+Fairfield Stags,Manhattan Jaspers,Manhattan Jaspers,20261204,8,0.25,140
+Fairfield Stags,Manhattan Jaspers,Fairfield Stags,20261204,-8,0.75,140
+New Haven Chargers,Columbia Lions,Columbia Lions,20261204,-8,0.77,128
+New Haven Chargers,Columbia Lions,New Haven Chargers,20261204,8,0.23,128
+North Texas Mean Green,Bradley Braves,Bradley Braves,20261204,10,0.17,128
+North Texas Mean Green,Bradley Braves,North Texas Mean Green,20261204,-10,0.83,128
+Duke Blue Devils,Harvard Crimson,Harvard Crimson,20261204,28,0.01,140
+Duke Blue Devils,Harvard Crimson,Duke Blue Devils,20261204,-28,0.99,140
+High Point Panthers,Wagner Seahawks,Wagner Seahawks,20261204,24,0.02,136
+High Point Panthers,Wagner Seahawks,High Point Panthers,20261204,-24,0.98,136
+St. John's Red Storm,Arizona Wildcats,Arizona Wildcats,20261205,1,0.48,167
+St. John's Red Storm,Arizona Wildcats,St. John's Red Storm,20261205,-1,0.52,167
+UCLA Bruins,Gonzaga Bulldogs,Gonzaga Bulldogs,20261205,1,0.48,151
+UCLA Bruins,Gonzaga Bulldogs,UCLA Bruins,20261205,-1,0.52,151
+Creighton Bluejays,Nebraska Cornhuskers,Nebraska Cornhuskers,20261205,1,0.49,155
+Creighton Bluejays,Nebraska Cornhuskers,Creighton Bluejays,20261205,-1,0.51,155
+Michigan Wolverines,Louisville Cardinals,Louisville Cardinals,20261205,-5,0.65,163
+Michigan Wolverines,Louisville Cardinals,Michigan Wolverines,20261205,5,0.35,163
+Oregon Ducks,USC Trojans,USC Trojans,20261205,-3,0.58,155
+Oregon Ducks,USC Trojans,Oregon Ducks,20261205,3,0.42,155
+Notre Dame Fighting Irish,TCU Horned Frogs,TCU Horned Frogs,20261205,1,0.48,157
+Notre Dame Fighting Irish,TCU Horned Frogs,Notre Dame Fighting Irish,20261205,-1,0.52,157
+Oklahoma St Cowboys,Saint Mary's Gaels,Saint Mary's Gaels,20261205,5,0.32,161
+Oklahoma St Cowboys,Saint Mary's Gaels,Oklahoma St Cowboys,20261205,-5,0.68,161
+Baylor Bears,Memphis Tigers,Memphis Tigers,20261205,6,0.3,158
+Baylor Bears,Memphis Tigers,Baylor Bears,20261205,-6,0.7,158
+Wichita St Shockers,Boise State Broncos,Boise State Broncos,20261205,6,0.3,160
+Wichita St Shockers,Boise State Broncos,Wichita St Shockers,20261205,-6,0.7,160
+Cincinnati Bearcats,Xavier Musketeers,Xavier Musketeers,20261205,7,0.25,151
+Cincinnati Bearcats,Xavier Musketeers,Cincinnati Bearcats,20261205,-7,0.75,151
+Oklahoma Sooners,Arizona St Sun Devils,Arizona St Sun Devils,20261205,2,0.44,142
+Oklahoma Sooners,Arizona St Sun Devils,Oklahoma Sooners,20261205,-2,0.56,142
+Iowa State Cyclones,Purdue Boilermakers,Purdue Boilermakers,20261205,8,0.24,136
+Iowa State Cyclones,Purdue Boilermakers,Iowa State Cyclones,20261205,-8,0.76,136
+Marquette Golden Eagles,Wisconsin Badgers,Wisconsin Badgers,20261205,7,0.28,139
+Marquette Golden Eagles,Wisconsin Badgers,Marquette Golden Eagles,20261205,-7,0.72,139
+Rhode Island Rams,Providence Friars,Providence Friars,20261205,-3,0.6,137
+Rhode Island Rams,Providence Friars,Rhode Island Rams,20261205,3,0.4,137
+Grand Canyon Antelopes,Santa Clara Broncos,Santa Clara Broncos,20261205,7,0.27,165
+Grand Canyon Antelopes,Santa Clara Broncos,Grand Canyon Antelopes,20261205,-7,0.73,165
+West Virginia Mountaineers,Virginia Tech Hokies,Virginia Tech Hokies,20261205,9,0.22,149
+West Virginia Mountaineers,Virginia Tech Hokies,West Virginia Mountaineers,20261205,-9,0.78,149
+DePaul Blue Demons,SMU Mustangs,SMU Mustangs,20261205,9,0.21,149
+DePaul Blue Demons,SMU Mustangs,DePaul Blue Demons,20261205,-9,0.79,149
+San Diego St Aztecs,UNLV Rebels,UNLV Rebels,20261205,7,0.25,155
+San Diego St Aztecs,UNLV Rebels,San Diego St Aztecs,20261205,-7,0.75,155
+Utah Utes,Washington Huskies,Washington Huskies,20261205,-1,0.54,139
+Utah Utes,Washington Huskies,Utah Utes,20261205,1,0.46,139
+San José St Spartans,Seattle Redhawks,Seattle Redhawks,20261205,-1,0.51,149
+San José St Spartans,Seattle Redhawks,San José St Spartans,20261205,1,0.49,149
+Colorado Buffaloes,Colorado St Rams,Colorado St Rams,20261205,6,0.3,150
+Colorado Buffaloes,Colorado St Rams,Colorado Buffaloes,20261205,-6,0.7,150
+Old Dominion Monarchs,Richmond Spiders,Richmond Spiders,20261205,1,0.44,143
+Old Dominion Monarchs,Richmond Spiders,Old Dominion Monarchs,20261205,-1,0.56,143
+Florida St Seminoles,Dayton Flyers,Dayton Flyers,20261205,9,0.19,153
+Florida St Seminoles,Dayton Flyers,Florida St Seminoles,20261205,-9,0.81,153
+St. Bonaventure Bonnies,Florida Atlantic Owls,Florida Atlantic Owls,20261205,5,0.34,151
+St. Bonaventure Bonnies,Florida Atlantic Owls,St. Bonaventure Bonnies,20261205,-5,0.66,151
+Houston Cougars,Texas State Bobcats,Texas State Bobcats,20261205,17,0.06,143
+Houston Cougars,Texas State Bobcats,Houston Cougars,20261205,-17,0.94,143
+UC Irvine Anteaters,UC San Diego Tritons,UC San Diego Tritons,20261205,6,0.3,152
+UC Irvine Anteaters,UC San Diego Tritons,UC Irvine Anteaters,20261205,-6,0.7,152
+Bowling Green Falcons,Western Michigan Broncos,Western Michigan Broncos,20261205,-2,0.57,150
+Bowling Green Falcons,Western Michigan Broncos,Bowling Green Falcons,20261205,2,0.43,150
+Wyoming Cowboys,San Diego Toreros,San Diego Toreros,20261205,9,0.22,145
+Wyoming Cowboys,San Diego Toreros,Wyoming Cowboys,20261205,-9,0.78,145
+UNC Wilmington Seahawks,Valparaiso Beacons,Valparaiso Beacons,20261205,6,0.29,156
+UNC Wilmington Seahawks,Valparaiso Beacons,UNC Wilmington Seahawks,20261205,-6,0.71,156
+Pennsylvania Quakers,Temple Owls,Temple Owls,20261205,4,0.37,158
+Pennsylvania Quakers,Temple Owls,Pennsylvania Quakers,20261205,-4,0.63,158
+Buffalo Bulls,Miami (OH) RedHawks,Miami (OH) RedHawks,20261205,-6,0.69,156
+Buffalo Bulls,Miami (OH) RedHawks,Buffalo Bulls,20261205,6,0.31,156
+Central Michigan Chippewas,Ohio Bobcats,Ohio Bobcats,20261205,-1,0.52,161
+Central Michigan Chippewas,Ohio Bobcats,Central Michigan Chippewas,20261205,1,0.48,161
+Troy Trojans,UAB Blazers,UAB Blazers,20261205,1,0.5,151
+Troy Trojans,UAB Blazers,Troy Trojans,20261205,-1,0.5,151
+Northern Arizona Lumberjacks,Montana St Bobcats,Montana St Bobcats,20261205,-5,0.66,143
+Northern Arizona Lumberjacks,Montana St Bobcats,Northern Arizona Lumberjacks,20261205,5,0.34,143
+CSU Bakersfield Roadrunners,CSU Northridge Matadors,CSU Northridge Matadors,20261205,-1,0.5,161
+CSU Bakersfield Roadrunners,CSU Northridge Matadors,CSU Bakersfield Roadrunners,20261205,1,0.5,161
+Austin Peay Governors,Kennesaw St Owls,Kennesaw St Owls,20261205,-1,0.52,149
+Austin Peay Governors,Kennesaw St Owls,Austin Peay Governors,20261205,1,0.48,149
+Delaware Blue Hens,Yale Bulldogs,Yale Bulldogs,20261205,1,0.47,135
+Delaware Blue Hens,Yale Bulldogs,Delaware Blue Hens,20261205,-1,0.53,135
+Colgate Raiders,Cornell Big Red,Cornell Big Red,20261205,4,0.37,152
+Colgate Raiders,Cornell Big Red,Colgate Raiders,20261205,-4,0.63,152
 Toledo Rockets,Kent State Golden Flashes,Kent State Golden Flashes,20261205,5,0.35,149
 Toledo Rockets,Kent State Golden Flashes,Toledo Rockets,20261205,-5,0.65,149
-Jacksonville Dolphins,Florida Int'l Golden Panthers,Florida Int'l Golden Panthers,20261205,-1,0.53,155
-Jacksonville Dolphins,Florida Int'l Golden Panthers,Jacksonville Dolphins,20261205,1,0.47,155
-East Carolina Pirates,Radford Highlanders,Radford Highlanders,20261205,2,0.44,144
-East Carolina Pirates,Radford Highlanders,East Carolina Pirates,20261205,-2,0.56,144
-Florida St Seminoles,Dayton Flyers,Dayton Flyers,20261205,12,0.14,152
-Florida St Seminoles,Dayton Flyers,Florida St Seminoles,20261205,-12,0.86,152
-Abilene Christian Wildcats,South Dakota St Jackrabbits,South Dakota St Jackrabbits,20261205,2,0.42,156
-Abilene Christian Wildcats,South Dakota St Jackrabbits,Abilene Christian Wildcats,20261205,-2,0.58,156
-Marshall Thundering Herd,Bethune-Cookman Wildcats,Bethune-Cookman Wildcats,20261205,6,0.3,152
-Marshall Thundering Herd,Bethune-Cookman Wildcats,Marshall Thundering Herd,20261205,-6,0.7,152
-Ball State Cardinals,Eastern Michigan Eagles,Eastern Michigan Eagles,20261205,1,0.5,133
-Ball State Cardinals,Eastern Michigan Eagles,Ball State Cardinals,20261205,-1,0.5,133
-Green Bay Phoenix,Wright St Raiders,Wright St Raiders,20261205,-7,0.74,147
-Green Bay Phoenix,Wright St Raiders,Green Bay Phoenix,20261205,7,0.26,147
-Lehigh Mountain Hawks,Monmouth Hawks,Monmouth Hawks,20261205,1,0.5,147
-Lehigh Mountain Hawks,Monmouth Hawks,Lehigh Mountain Hawks,20261205,-1,0.5,147
-South Alabama Jaguars,UTSA Roadrunners,UTSA Roadrunners,20261205,2,0.41,146
-South Alabama Jaguars,UTSA Roadrunners,South Alabama Jaguars,20261205,-2,0.59,146
-IUPUI Jaguars,Oakland Golden Grizzlies,Oakland Golden Grizzlies,20261205,1,0.46,155
-IUPUI Jaguars,Oakland Golden Grizzlies,IUPUI Jaguars,20261205,-1,0.54,155
-N Colorado Bears,Eastern Washington Eagles,Eastern Washington Eagles,20261205,-4,0.65,154
-N Colorado Bears,Eastern Washington Eagles,N Colorado Bears,20261205,4,0.35,154
-Nicholls St Colonels,Texas A&M-CC Islanders,Texas A&M-CC Islanders,20261205,-2,0.57,142
-Nicholls St Colonels,Texas A&M-CC Islanders,Nicholls St Colonels,20261205,2,0.43,142
-VMI Keydets,East Tennessee St Buccaneers,East Tennessee St Buccaneers,20261205,-2,0.6,142
-VMI Keydets,East Tennessee St Buccaneers,VMI Keydets,20261205,2,0.4,142
-Robert Morris Colonials,Youngstown St Penguins,Youngstown St Penguins,20261205,1,0.44,145
-Robert Morris Colonials,Youngstown St Penguins,Robert Morris Colonials,20261205,-1,0.56,145
+BYU Cougars,Northwestern Wildcats,Northwestern Wildcats,20261205,13,0.13,151
+BYU Cougars,Northwestern Wildcats,BYU Cougars,20261205,-13,0.87,151
+East Carolina Pirates,Radford Highlanders,Radford Highlanders,20261205,1,0.47,143
+East Carolina Pirates,Radford Highlanders,East Carolina Pirates,20261205,-1,0.53,143
+Belmont Bruins,Middle Tennessee Blue Raiders,Middle Tennessee Blue Raiders,20261205,4,0.38,142
+Belmont Bruins,Middle Tennessee Blue Raiders,Belmont Bruins,20261205,-4,0.62,142
+Jacksonville Dolphins,Florida Int'l Golden Panthers,Florida Int'l Golden Panthers,20261205,-1,0.51,155
+Jacksonville Dolphins,Florida Int'l Golden Panthers,Jacksonville Dolphins,20261205,1,0.49,155
+Abilene Christian Wildcats,South Dakota St Jackrabbits,South Dakota St Jackrabbits,20261205,3,0.39,151
+Abilene Christian Wildcats,South Dakota St Jackrabbits,Abilene Christian Wildcats,20261205,-3,0.61,151
+Evansville Purple Aces,Western Kentucky Hilltoppers,Western Kentucky Hilltoppers,20261205,-7,0.73,149
+Evansville Purple Aces,Western Kentucky Hilltoppers,Evansville Purple Aces,20261205,7,0.27,149
+Marshall Thundering Herd,Bethune-Cookman Wildcats,Bethune-Cookman Wildcats,20261205,5,0.32,151
+Marshall Thundering Herd,Bethune-Cookman Wildcats,Marshall Thundering Herd,20261205,-5,0.68,151
+Pepperdine Waves,Florida Gulf Coast Eagles,Florida Gulf Coast Eagles,20261205,5,0.33,153
+Pepperdine Waves,Florida Gulf Coast Eagles,Pepperdine Waves,20261205,-5,0.67,153
+Lehigh Mountain Hawks,Monmouth Hawks,Monmouth Hawks,20261205,-1,0.5,143
+Lehigh Mountain Hawks,Monmouth Hawks,Lehigh Mountain Hawks,20261205,1,0.5,143
+La Salle Explorers,Drexel Dragons,Drexel Dragons,20261205,2,0.42,144
+La Salle Explorers,Drexel Dragons,La Salle Explorers,20261205,-2,0.58,144
+N Colorado Bears,Eastern Washington Eagles,Eastern Washington Eagles,20261205,-2,0.59,152
+N Colorado Bears,Eastern Washington Eagles,N Colorado Bears,20261205,2,0.41,152
+Ball State Cardinals,Eastern Michigan Eagles,Eastern Michigan Eagles,20261205,-1,0.53,129
+Ball State Cardinals,Eastern Michigan Eagles,Ball State Cardinals,20261205,1,0.47,129
+Villanova Wildcats,Saint Joseph's Hawks,Saint Joseph's Hawks,20261205,12,0.15,142
+Villanova Wildcats,Saint Joseph's Hawks,Villanova Wildcats,20261205,-12,0.85,142
 McNeese Cowboys,Houston Baptist Huskies,Houston Baptist Huskies,20261205,7,0.26,145
 McNeese Cowboys,Houston Baptist Huskies,McNeese Cowboys,20261205,-7,0.74,145
-Northern Illinois Huskies,Milwaukee Panthers,Milwaukee Panthers,20261205,5,0.33,151
-Northern Illinois Huskies,Milwaukee Panthers,Northern Illinois Huskies,20261205,-5,0.67,151
-Pepperdine Waves,Florida Gulf Coast Eagles,Florida Gulf Coast Eagles,20261205,6,0.29,154
-Pepperdine Waves,Florida Gulf Coast Eagles,Pepperdine Waves,20261205,-6,0.71,154
-SIU-Edwardsville Cougars,Denver Pioneers,Denver Pioneers,20261205,-1,0.54,137
-SIU-Edwardsville Cougars,Denver Pioneers,SIU-Edwardsville Cougars,20261205,1,0.46,137
-Maine Black Bears,Stony Brook Seawolves,Stony Brook Seawolves,20261205,-2,0.58,138
-Maine Black Bears,Stony Brook Seawolves,Maine Black Bears,20261205,2,0.42,138
-Lindenwood Lions,Omaha Mavericks,Omaha Mavericks,20261205,1,0.49,145
-Lindenwood Lions,Omaha Mavericks,Lindenwood Lions,20261205,-1,0.51,145
-Mercer Bears,Wofford Terriers,Wofford Terriers,20261205,6,0.32,164
-Mercer Bears,Wofford Terriers,Mercer Bears,20261205,-6,0.68,164
-Morehead St Eagles,Presbyterian Blue Hose,Presbyterian Blue Hose,20261205,-3,0.57,151
-Morehead St Eagles,Presbyterian Blue Hose,Morehead St Eagles,20261205,3,0.43,151
-Coastal Carolina Chanticleers,Winthrop Eagles,Winthrop Eagles,20261205,5,0.36,159
-Coastal Carolina Chanticleers,Winthrop Eagles,Coastal Carolina Chanticleers,20261205,-5,0.64,159
+Robert Morris Colonials,Youngstown St Penguins,Youngstown St Penguins,20261205,1,0.47,143
+Robert Morris Colonials,Youngstown St Penguins,Robert Morris Colonials,20261205,-1,0.53,143
+IUPUI Jaguars,Oakland Golden Grizzlies,Oakland Golden Grizzlies,20261205,2,0.45,154
+IUPUI Jaguars,Oakland Golden Grizzlies,IUPUI Jaguars,20261205,-2,0.55,154
+Northern Illinois Huskies,Milwaukee Panthers,Milwaukee Panthers,20261205,5,0.34,149
+Northern Illinois Huskies,Milwaukee Panthers,Northern Illinois Huskies,20261205,-5,0.66,149
+VMI Keydets,East Tennessee St Buccaneers,East Tennessee St Buccaneers,20261205,-3,0.58,141
+VMI Keydets,East Tennessee St Buccaneers,VMI Keydets,20261205,3,0.42,141
 Tennessee Tech Golden Eagles,Samford Bulldogs,Samford Bulldogs,20261205,9,0.21,173
 Tennessee Tech Golden Eagles,Samford Bulldogs,Tennessee Tech Golden Eagles,20261205,-9,0.79,173
-UNC Greensboro Spartans,Furman Paladins,Furman Paladins,20261205,-7,0.73,153
-UNC Greensboro Spartans,Furman Paladins,UNC Greensboro Spartans,20261205,7,0.27,153
-Duquesne Dukes,UMKC Kangaroos,UMKC Kangaroos,20261205,7,0.27,147
-Duquesne Dukes,UMKC Kangaroos,Duquesne Dukes,20261205,-7,0.73,147
-Detroit Mercy Titans,Northern Kentucky Norse,Northern Kentucky Norse,20261205,-3,0.62,157
-Detroit Mercy Titans,Northern Kentucky Norse,Detroit Mercy Titans,20261205,3,0.38,157
-Albany Great Danes,Army Knights,Army Knights,20261205,1,0.5,143
-Albany Great Danes,Army Knights,Albany Great Danes,20261205,-1,0.5,143
-Delaware St Hornets,UMBC Retrievers,UMBC Retrievers,20261205,-1,0.55,149
-Delaware St Hornets,UMBC Retrievers,Delaware St Hornets,20261205,1,0.45,149
-Utah Tech Trailblazers,Idaho State Bengals,Idaho State Bengals,20261205,5,0.34,151
-Utah Tech Trailblazers,Idaho State Bengals,Utah Tech Trailblazers,20261205,-5,0.66,151
-Portland St Vikings,Idaho Vandals,Idaho Vandals,20261205,6,0.29,150
-Portland St Vikings,Idaho Vandals,Portland St Vikings,20261205,-6,0.71,150
-South Carolina St Bulldogs,Charleston Southern Buccaneers,Charleston Southern Buccaneers,20261205,-3,0.61,149
-South Carolina St Bulldogs,Charleston Southern Buccaneers,South Carolina St Bulldogs,20261205,3,0.39,149
-Fort Wayne Mastodons,Cleveland St Vikings,Cleveland St Vikings,20261205,5,0.33,153
-Fort Wayne Mastodons,Cleveland St Vikings,Fort Wayne Mastodons,20261205,-5,0.67,153
-Western Carolina Catamounts,The Citadel Bulldogs,The Citadel Bulldogs,20261205,6,0.32,146
-Western Carolina Catamounts,The Citadel Bulldogs,Western Carolina Catamounts,20261205,-6,0.68,146
-UL Monroe Warhawks,Georgia St Panthers,Georgia St Panthers,20261205,-6,0.69,150
-UL Monroe Warhawks,Georgia St Panthers,UL Monroe Warhawks,20261205,6,0.31,150
-Southern Utah Thunderbirds,Weber State Wildcats,Weber State Wildcats,20261205,5,0.3,161
-Southern Utah Thunderbirds,Weber State Wildcats,Southern Utah Thunderbirds,20261205,-5,0.7,161
-Morgan St Bears,Mercyhurst Lakers,Mercyhurst Lakers,20261205,-3,0.62,139
-Morgan St Bears,Mercyhurst Lakers,Morgan St Bears,20261205,3,0.38,139
-San Francisco Dons,South Dakota Coyotes,South Dakota Coyotes,20261205,7,0.25,151
-San Francisco Dons,South Dakota Coyotes,San Francisco Dons,20261205,-7,0.75,151
-Maryland-Eastern Shore Hawks,North Carolina A&T Aggies,North Carolina A&T Aggies,20261205,-3,0.62,133
-Maryland-Eastern Shore Hawks,North Carolina A&T Aggies,Maryland-Eastern Shore Hawks,20261205,3,0.38,133
-Kentucky Wildcats,Appalachian St Mountaineers,Appalachian St Mountaineers,20261205,13,0.13,143
-Kentucky Wildcats,Appalachian St Mountaineers,Kentucky Wildcats,20261205,-13,0.87,143
-SE Louisiana Lions,Incarnate Word Cardinals,Incarnate Word Cardinals,20261205,5,0.32,143
-SE Louisiana Lions,Incarnate Word Cardinals,SE Louisiana Lions,20261205,-5,0.68,143
-Gardner-Webb Bulldogs,Queens University Royals,Queens University Royals,20261205,-7,0.73,165
-Gardner-Webb Bulldogs,Queens University Royals,Gardner-Webb Bulldogs,20261205,7,0.27,165
-Stonehill Skyhawks,Holy Cross Crusaders,Holy Cross Crusaders,20261205,4,0.34,144
-Stonehill Skyhawks,Holy Cross Crusaders,Stonehill Skyhawks,20261205,-4,0.66,144
-Utah Valley Wolverines,Sacramento St Hornets,Sacramento St Hornets,20261205,9,0.19,155
-Utah Valley Wolverines,Sacramento St Hornets,Utah Valley Wolverines,20261205,-9,0.81,155
-CSU Fullerton Titans,Long Beach St 49ers,Long Beach St 49ers,20261205,9,0.21,157
-CSU Fullerton Titans,Long Beach St 49ers,CSU Fullerton Titans,20261205,-9,0.79,157
-North Carolina Central Eagles,South Carolina Upstate Spartans,South Carolina Upstate Spartans,20261205,5,0.33,139
-North Carolina Central Eagles,South Carolina Upstate Spartans,North Carolina Central Eagles,20261205,-5,0.67,139
-Boston Univ. Terriers,New Hampshire Wildcats,New Hampshire Wildcats,20261205,7,0.27,139
-Boston Univ. Terriers,New Hampshire Wildcats,Boston Univ. Terriers,20261205,-7,0.73,139
-UC Santa Barbara Gauchos,Cal Poly Mustangs,Cal Poly Mustangs,20261205,14,0.1,160
-UC Santa Barbara Gauchos,Cal Poly Mustangs,UC Santa Barbara Gauchos,20261205,-14,0.9,160
-Bucknell Bison,St. Thomas (MN) Tommies,St. Thomas (MN) Tommies,20261205,-8,0.77,148
-Bucknell Bison,St. Thomas (MN) Tommies,Bucknell Bison,20261205,8,0.23,148
-Boston College Eagles,UMass Lowell River Hawks,UMass Lowell River Hawks,20261205,12,0.16,138
-Boston College Eagles,UMass Lowell River Hawks,Boston College Eagles,20261205,-12,0.84,138
-Howard Bison,Hampton Pirates,Hampton Pirates,20261205,8,0.24,136
-Howard Bison,Hampton Pirates,Howard Bison,20261205,-8,0.76,136
-New Mexico Lobos,New Mexico St Aggies,New Mexico St Aggies,20261205,14,0.11,148
-New Mexico Lobos,New Mexico St Aggies,New Mexico Lobos,20261205,-14,0.89,148
+SIU-Edwardsville Cougars,Denver Pioneers,Denver Pioneers,20261205,-2,0.55,134
+SIU-Edwardsville Cougars,Denver Pioneers,SIU-Edwardsville Cougars,20261205,2,0.45,134
+Nicholls St Colonels,Texas A&M-CC Islanders,Texas A&M-CC Islanders,20261205,-2,0.57,140
+Nicholls St Colonels,Texas A&M-CC Islanders,Nicholls St Colonels,20261205,2,0.43,140
+South Alabama Jaguars,UTSA Roadrunners,UTSA Roadrunners,20261205,4,0.36,146
+South Alabama Jaguars,UTSA Roadrunners,South Alabama Jaguars,20261205,-4,0.64,146
+Coastal Carolina Chanticleers,Winthrop Eagles,Winthrop Eagles,20261205,3,0.39,157
+Coastal Carolina Chanticleers,Winthrop Eagles,Coastal Carolina Chanticleers,20261205,-3,0.61,157
+UNC Greensboro Spartans,Furman Paladins,Furman Paladins,20261205,-6,0.71,152
+UNC Greensboro Spartans,Furman Paladins,UNC Greensboro Spartans,20261205,6,0.29,152
+Detroit Mercy Titans,Northern Kentucky Norse,Northern Kentucky Norse,20261205,-2,0.59,152
+Detroit Mercy Titans,Northern Kentucky Norse,Detroit Mercy Titans,20261205,2,0.41,152
+Lindenwood Lions,Omaha Mavericks,Omaha Mavericks,20261205,3,0.4,145
+Lindenwood Lions,Omaha Mavericks,Lindenwood Lions,20261205,-3,0.6,145
+Mercer Bears,Wofford Terriers,Wofford Terriers,20261205,6,0.3,166
+Mercer Bears,Wofford Terriers,Mercer Bears,20261205,-6,0.7,166
+Morehead St Eagles,Presbyterian Blue Hose,Presbyterian Blue Hose,20261205,-3,0.61,149
+Morehead St Eagles,Presbyterian Blue Hose,Morehead St Eagles,20261205,3,0.39,149
+Green Bay Phoenix,Wright St Raiders,Wright St Raiders,20261205,-9,0.78,145
+Green Bay Phoenix,Wright St Raiders,Green Bay Phoenix,20261205,9,0.22,145
+Utah Tech Trailblazers,Idaho State Bengals,Idaho State Bengals,20261205,4,0.34,150
+Utah Tech Trailblazers,Idaho State Bengals,Utah Tech Trailblazers,20261205,-4,0.66,150
+Portland St Vikings,Idaho Vandals,Idaho Vandals,20261205,6,0.29,148
+Portland St Vikings,Idaho Vandals,Portland St Vikings,20261205,-6,0.71,148
+Maine Black Bears,Stony Brook Seawolves,Stony Brook Seawolves,20261205,-4,0.64,136
+Maine Black Bears,Stony Brook Seawolves,Maine Black Bears,20261205,4,0.36,136
+Albany Great Danes,Army Knights,Army Knights,20261205,1,0.47,141
+Albany Great Danes,Army Knights,Albany Great Danes,20261205,-1,0.53,141
+South Carolina St Bulldogs,Charleston Southern Buccaneers,Charleston Southern Buccaneers,20261205,-3,0.63,147
+South Carolina St Bulldogs,Charleston Southern Buccaneers,South Carolina St Bulldogs,20261205,3,0.37,147
+Delaware St Hornets,UMBC Retrievers,UMBC Retrievers,20261205,-3,0.59,145
+Delaware St Hornets,UMBC Retrievers,Delaware St Hornets,20261205,3,0.41,145
+Duquesne Dukes,UMKC Kangaroos,UMKC Kangaroos,20261205,8,0.25,146
+Duquesne Dukes,UMKC Kangaroos,Duquesne Dukes,20261205,-8,0.75,146
+Fort Wayne Mastodons,Cleveland St Vikings,Cleveland St Vikings,20261205,4,0.34,150
+Fort Wayne Mastodons,Cleveland St Vikings,Fort Wayne Mastodons,20261205,-4,0.66,150
+Western Carolina Catamounts,The Citadel Bulldogs,The Citadel Bulldogs,20261205,6,0.3,148
+Western Carolina Catamounts,The Citadel Bulldogs,Western Carolina Catamounts,20261205,-6,0.7,148
+Morgan St Bears,Mercyhurst Lakers,Mercyhurst Lakers,20261205,-3,0.61,137
+Morgan St Bears,Mercyhurst Lakers,Morgan St Bears,20261205,3,0.39,137
+Southern Utah Thunderbirds,Weber State Wildcats,Weber State Wildcats,20261205,6,0.3,160
+Southern Utah Thunderbirds,Weber State Wildcats,Southern Utah Thunderbirds,20261205,-6,0.7,160
+North Carolina Central Eagles,South Carolina Upstate Spartans,South Carolina Upstate Spartans,20261205,4,0.38,140
+North Carolina Central Eagles,South Carolina Upstate Spartans,North Carolina Central Eagles,20261205,-4,0.62,140
+San Francisco Dons,South Dakota Coyotes,South Dakota Coyotes,20261205,7,0.27,149
+San Francisco Dons,South Dakota Coyotes,San Francisco Dons,20261205,-7,0.73,149
+UL Monroe Warhawks,Georgia St Panthers,Georgia St Panthers,20261205,-7,0.71,151
+UL Monroe Warhawks,Georgia St Panthers,UL Monroe Warhawks,20261205,7,0.29,151
+SE Louisiana Lions,Incarnate Word Cardinals,Incarnate Word Cardinals,20261205,5,0.33,143
+SE Louisiana Lions,Incarnate Word Cardinals,SE Louisiana Lions,20261205,-5,0.67,143
+Maryland-Eastern Shore Hawks,North Carolina A&T Aggies,North Carolina A&T Aggies,20261205,-3,0.63,131
+Maryland-Eastern Shore Hawks,North Carolina A&T Aggies,Maryland-Eastern Shore Hawks,20261205,3,0.37,131
+Utah Valley Wolverines,Sacramento St Hornets,Sacramento St Hornets,20261205,9,0.2,153
+Utah Valley Wolverines,Sacramento St Hornets,Utah Valley Wolverines,20261205,-9,0.8,153
+Boston Univ. Terriers,New Hampshire Wildcats,New Hampshire Wildcats,20261205,6,0.3,132
+Boston Univ. Terriers,New Hampshire Wildcats,Boston Univ. Terriers,20261205,-6,0.7,132
+CSU Fullerton Titans,Long Beach St 49ers,Long Beach St 49ers,20261205,9,0.21,155
+CSU Fullerton Titans,Long Beach St 49ers,CSU Fullerton Titans,20261205,-9,0.79,155
+Gardner-Webb Bulldogs,Queens University Royals,Queens University Royals,20261205,-8,0.75,162
+Gardner-Webb Bulldogs,Queens University Royals,Gardner-Webb Bulldogs,20261205,8,0.25,162
+UC Santa Barbara Gauchos,Cal Poly Mustangs,Cal Poly Mustangs,20261205,14,0.11,158
+UC Santa Barbara Gauchos,Cal Poly Mustangs,UC Santa Barbara Gauchos,20261205,-14,0.89,158
+Kentucky Wildcats,Appalachian St Mountaineers,Appalachian St Mountaineers,20261205,15,0.1,143
+Kentucky Wildcats,Appalachian St Mountaineers,Kentucky Wildcats,20261205,-15,0.9,143
+Boston College Eagles,UMass Lowell River Hawks,UMass Lowell River Hawks,20261205,12,0.15,136
+Boston College Eagles,UMass Lowell River Hawks,Boston College Eagles,20261205,-12,0.85,136
+Howard Bison,Hampton Pirates,Hampton Pirates,20261205,8,0.23,136
+Howard Bison,Hampton Pirates,Howard Bison,20261205,-8,0.77,136
 Chicago St Cougars,Illinois St Redbirds,Illinois St Redbirds,20261205,-11,0.83,143
 Chicago St Cougars,Illinois St Redbirds,Chicago St Cougars,20261205,11,0.17,143
-Stephen F. Austin Lumberjacks,Texas A&M-Commerce Lions,Texas A&M-Commerce Lions,20261205,11,0.18,143
-Stephen F. Austin Lumberjacks,Texas A&M-Commerce Lions,Stephen F. Austin Lumberjacks,20261205,-11,0.82,143
-Lamar Cardinals,Northwestern St Demons,Northwestern St Demons,20261205,10,0.19,146
-Lamar Cardinals,Northwestern St Demons,Lamar Cardinals,20261205,-10,0.81,146
-Fresno St Bulldogs,Southern Jaguars,Southern Jaguars,20261205,11,0.17,157
-Fresno St Bulldogs,Southern Jaguars,Fresno St Bulldogs,20261205,-11,0.83,157
-UC Riverside Highlanders,Cal Baptist Lancers,Cal Baptist Lancers,20261205,9,0.2,141
-UC Riverside Highlanders,Cal Baptist Lancers,UC Riverside Highlanders,20261205,-9,0.8,141
-Michigan St Spartans,Drake Bulldogs,Drake Bulldogs,20261205,20,0.04,144
-Michigan St Spartans,Drake Bulldogs,Michigan St Spartans,20261205,-20,0.96,144
-Campbell Fighting Camels,Norfolk St Spartans,Norfolk St Spartans,20261205,10,0.19,150
-Campbell Fighting Camels,Norfolk St Spartans,Campbell Fighting Camels,20261205,-10,0.81,150
-Oregon St Beavers,Southern Miss Golden Eagles,Southern Miss Golden Eagles,20261205,16,0.07,162
-Oregon St Beavers,Southern Miss Golden Eagles,Oregon St Beavers,20261205,-16,0.93,162
-Bellarmine Knights,Eastern Illinois Panthers,Eastern Illinois Panthers,20261205,11,0.17,141
-Bellarmine Knights,Eastern Illinois Panthers,Bellarmine Knights,20261205,-11,0.83,141
-Florida A&M Rattlers,Tennessee St Tigers,Tennessee St Tigers,20261205,-13,0.88,155
-Florida A&M Rattlers,Tennessee St Tigers,Florida A&M Rattlers,20261205,13,0.12,155
+Bucknell Bison,St. Thomas (MN) Tommies,St. Thomas (MN) Tommies,20261205,-9,0.79,145
+Bucknell Bison,St. Thomas (MN) Tommies,Bucknell Bison,20261205,9,0.21,145
+Fresno St Bulldogs,Southern Jaguars,Southern Jaguars,20261205,10,0.19,156
+Fresno St Bulldogs,Southern Jaguars,Fresno St Bulldogs,20261205,-10,0.81,156
+Stonehill Skyhawks,Holy Cross Crusaders,Holy Cross Crusaders,20261205,7,0.26,141
+Stonehill Skyhawks,Holy Cross Crusaders,Stonehill Skyhawks,20261205,-7,0.74,141
+Stephen F. Austin Lumberjacks,Texas A&M-Commerce Lions,Texas A&M-Commerce Lions,20261205,11,0.17,145
+Stephen F. Austin Lumberjacks,Texas A&M-Commerce Lions,Stephen F. Austin Lumberjacks,20261205,-11,0.83,145
+New Mexico Lobos,New Mexico St Aggies,New Mexico St Aggies,20261205,15,0.1,145
+New Mexico Lobos,New Mexico St Aggies,New Mexico Lobos,20261205,-15,0.9,145
+UC Riverside Highlanders,Cal Baptist Lancers,Cal Baptist Lancers,20261205,9,0.2,139
+UC Riverside Highlanders,Cal Baptist Lancers,UC Riverside Highlanders,20261205,-9,0.8,139
+Lamar Cardinals,Northwestern St Demons,Northwestern St Demons,20261205,11,0.18,147
+Lamar Cardinals,Northwestern St Demons,Lamar Cardinals,20261205,-11,0.82,147
+Campbell Fighting Camels,Norfolk St Spartans,Norfolk St Spartans,20261205,10,0.19,146
+Campbell Fighting Camels,Norfolk St Spartans,Campbell Fighting Camels,20261205,-10,0.81,146
+UTEP Miners,North Dakota Fighting Hawks,North Dakota Fighting Hawks,20261205,12,0.13,146
+UTEP Miners,North Dakota Fighting Hawks,UTEP Miners,20261205,-12,0.87,146
+Michigan St Spartans,Drake Bulldogs,Drake Bulldogs,20261205,22,0.02,142
+Michigan St Spartans,Drake Bulldogs,Michigan St Spartans,20261205,-22,0.98,142
+Arkansas Razorbacks,Oral Roberts Golden Eagles,Oral Roberts Golden Eagles,20261205,20,0.04,152
+Arkansas Razorbacks,Oral Roberts Golden Eagles,Arkansas Razorbacks,20261205,-20,0.96,152
+Bellarmine Knights,Eastern Illinois Panthers,Eastern Illinois Panthers,20261205,11,0.15,135
+Bellarmine Knights,Eastern Illinois Panthers,Bellarmine Knights,20261205,-11,0.85,135
+Pittsburgh Panthers,Tarleton State Texans,Tarleton State Texans,20261205,22,0.03,146
+Pittsburgh Panthers,Tarleton State Texans,Pittsburgh Panthers,20261205,-22,0.97,146
+LSU Tigers,Hofstra Pride,Hofstra Pride,20261205,20,0.04,144
+LSU Tigers,Hofstra Pride,LSU Tigers,20261205,-20,0.96,144
+Oregon St Beavers,Southern Miss Golden Eagles,Southern Miss Golden Eagles,20261205,18,0.05,160
+Oregon St Beavers,Southern Miss Golden Eagles,Oregon St Beavers,20261205,-18,0.95,160
 GW Revolutionaries,LIU Sharks,LIU Sharks,20261205,17,0.07,147
 GW Revolutionaries,LIU Sharks,GW Revolutionaries,20261205,-17,0.93,147
-UTEP Miners,North Dakota Fighting Hawks,North Dakota Fighting Hawks,20261205,15,0.09,147
-UTEP Miners,North Dakota Fighting Hawks,UTEP Miners,20261205,-15,0.91,147
-Pittsburgh Panthers,Tarleton State Texans,Tarleton State Texans,20261205,22,0.02,150
-Pittsburgh Panthers,Tarleton State Texans,Pittsburgh Panthers,20261205,-22,0.98,150
-Arkansas Razorbacks,Oral Roberts Golden Eagles,Oral Roberts Golden Eagles,20261205,22,0.03,154
-Arkansas Razorbacks,Oral Roberts Golden Eagles,Arkansas Razorbacks,20261205,-22,0.97,154
-LSU Tigers,Hofstra Pride,Hofstra Pride,20261205,23,0.02,143
-LSU Tigers,Hofstra Pride,LSU Tigers,20261205,-23,0.98,143
-Utah State Aggies,Montana Grizzlies,Montana Grizzlies,20261205,27,0.01,151
-Utah State Aggies,Montana Grizzlies,Utah State Aggies,20261205,-27,0.99,151
-Miami Hurricanes,Stetson Hatters,Stetson Hatters,20261205,29,0.01,151
-Miami Hurricanes,Stetson Hatters,Miami Hurricanes,20261205,-29,0.99,151
+Florida A&M Rattlers,Tennessee St Tigers,Tennessee St Tigers,20261205,-14,0.9,150
+Florida A&M Rattlers,Tennessee St Tigers,Florida A&M Rattlers,20261205,14,0.1,150
+Utah State Aggies,Montana Grizzlies,Montana Grizzlies,20261205,27,0.01,147
+Utah State Aggies,Montana Grizzlies,Utah State Aggies,20261205,-27,0.99,147
+Miami Hurricanes,Stetson Hatters,Stetson Hatters,20261205,30,0.005,150
+Miami Hurricanes,Stetson Hatters,Miami Hurricanes,20261205,-30,0.995,150
+Kansas Jayhawks,Missouri Tigers,Missouri Tigers,20261206,8,0.23,156
+Kansas Jayhawks,Missouri Tigers,Kansas Jayhawks,20261206,-8,0.77,156
+Tennessee Volunteers,NC State Wolfpack,NC State Wolfpack,20261206,6,0.28,146
+Tennessee Volunteers,NC State Wolfpack,Tennessee Volunteers,20261206,-6,0.72,146
+California Golden Bears,Vanderbilt Commodores,Vanderbilt Commodores,20261206,-10,0.8,148
+California Golden Bears,Vanderbilt Commodores,California Golden Bears,20261206,10,0.2,148
+North Carolina Tar Heels,Butler Bulldogs,Butler Bulldogs,20261206,6,0.27,154
+North Carolina Tar Heels,Butler Bulldogs,North Carolina Tar Heels,20261206,-6,0.73,154
+Charleston Cougars,Davidson Wildcats,Davidson Wildcats,20261206,-2,0.6,146
+Charleston Cougars,Davidson Wildcats,Charleston Cougars,20261206,2,0.4,146
+Ohio State Buckeyes,Maryland Terrapins,Maryland Terrapins,20261206,10,0.18,156
+Ohio State Buckeyes,Maryland Terrapins,Ohio State Buckeyes,20261206,-10,0.82,156
+Massachusetts Minutemen,Wake Forest Demon Deacons,Wake Forest Demon Deacons,20261206,-7,0.75,143
+Massachusetts Minutemen,Wake Forest Demon Deacons,Massachusetts Minutemen,20261206,7,0.25,143
+Georgia Tech Yellow Jackets,Murray St Racers,Murray St Racers,20261206,-9,0.8,165
+Georgia Tech Yellow Jackets,Murray St Racers,Georgia Tech Yellow Jackets,20261206,9,0.2,165
+Northeastern Huskies,Princeton Tigers,Princeton Tigers,20261206,-2,0.58,148
+Northeastern Huskies,Princeton Tigers,Northeastern Huskies,20261206,2,0.42,148
+Quinnipiac Bobcats,Siena Saints,Siena Saints,20261206,-3,0.61,161
+Quinnipiac Bobcats,Siena Saints,Quinnipiac Bobcats,20261206,3,0.39,161
+Stanford Cardinal,Pacific Tigers,Pacific Tigers,20261206,9,0.2,133
+Stanford Cardinal,Pacific Tigers,Stanford Cardinal,20261206,-9,0.8,133
+Jacksonville St Gamecocks,Louisiana Tech Bulldogs,Louisiana Tech Bulldogs,20261206,4,0.37,138
+Jacksonville St Gamecocks,Louisiana Tech Bulldogs,Jacksonville St Gamecocks,20261206,-4,0.63,138
+Merrimack Warriors,Fairfield Stags,Fairfield Stags,20261206,3,0.39,127
+Merrimack Warriors,Fairfield Stags,Merrimack Warriors,20261206,-3,0.61,127
+Missouri St Bears,Tulsa Golden Hurricane,Tulsa Golden Hurricane,20261206,-8,0.75,140
+Missouri St Bears,Tulsa Golden Hurricane,Missouri St Bears,20261206,8,0.25,140
+Canisius Golden Griffins,Mt. St. Mary's Mountaineers,Mt. St. Mary's Mountaineers,20261206,-1,0.51,145
+Canisius Golden Griffins,Mt. St. Mary's Mountaineers,Canisius Golden Griffins,20261206,1,0.49,145
+Saint Peter's Peacocks,Sacred Heart Pioneers,Sacred Heart Pioneers,20261206,1,0.48,139
+Saint Peter's Peacocks,Sacred Heart Pioneers,Saint Peter's Peacocks,20261206,-1,0.52,139
+Arkansas St Red Wolves,Arkansas-Little Rock Trojans,Arkansas-Little Rock Trojans,20261206,7,0.24,167
+Arkansas St Red Wolves,Arkansas-Little Rock Trojans,Arkansas St Red Wolves,20261206,-7,0.76,167
+UCF Knights,American Eagles,American Eagles,20261206,13,0.13,155
+UCF Knights,American Eagles,UCF Knights,20261206,-13,0.87,155
+Brown Bears,Central Connecticut St Blue Devils,Central Connecticut St Blue Devils,20261206,3,0.39,129
+Brown Bears,Central Connecticut St Blue Devils,Brown Bears,20261206,-3,0.61,129
+Iona Gaels,Marist Red Foxes,Marist Red Foxes,20261206,5,0.34,125
+Iona Gaels,Marist Red Foxes,Iona Gaels,20261206,-5,0.66,125
+Niagara Purple Eagles,Rider Broncs,Rider Broncs,20261206,5,0.32,147
+Niagara Purple Eagles,Rider Broncs,Niagara Purple Eagles,20261206,-5,0.68,147
+Tulane Green Wave,Louisiana Ragin' Cajuns,Louisiana Ragin' Cajuns,20261206,7,0.26,137
+Tulane Green Wave,Louisiana Ragin' Cajuns,Tulane Green Wave,20261206,-7,0.74,137
+South Carolina Gamecocks,Tenn-Martin Skyhawks,Tenn-Martin Skyhawks,20261206,13,0.13,139
+South Carolina Gamecocks,Tenn-Martin Skyhawks,South Carolina Gamecocks,20261206,-13,0.87,139
+Air Force Falcons,Navy Midshipmen,Navy Midshipmen,20261206,7,0.27,151
+Air Force Falcons,Navy Midshipmen,Air Force Falcons,20261206,-7,0.73,151
+James Madison Dukes,Longwood Lancers,Longwood Lancers,20261206,11,0.16,155
+James Madison Dukes,Longwood Lancers,James Madison Dukes,20261206,-11,0.84,155
+Washington St Cougars,North Dakota St Bison,North Dakota St Bison,20261206,13,0.13,147
+Washington St Cougars,North Dakota St Bison,Washington St Cougars,20261206,-13,0.87,147
+Indiana St Sycamores,Southern Indiana Screaming Eagles,Southern Indiana Screaming Eagles,20261206,10,0.19,142
+Indiana St Sycamores,Southern Indiana Screaming Eagles,Indiana St Sycamores,20261206,-10,0.81,142
+Charlotte 49ers,North Alabama Lions,North Alabama Lions,20261206,15,0.1,147
+Charlotte 49ers,North Alabama Lions,Charlotte 49ers,20261206,-15,0.9,147
+Clemson Tigers,Le Moyne Dolphins,Le Moyne Dolphins,20261206,17,0.06,147
+Clemson Tigers,Le Moyne Dolphins,Clemson Tigers,20261206,-17,0.94,147
+Florida Gators,Vermont Catamounts,Vermont Catamounts,20261206,27,0.01,149
+Florida Gators,Vermont Catamounts,Florida Gators,20261206,-27,0.99,149
+Auburn Tigers,Eastern Kentucky Colonels,Eastern Kentucky Colonels,20261206,26,0.01,146
+Auburn Tigers,Eastern Kentucky Colonels,Auburn Tigers,20261206,-26,0.99,146
+Saint Louis Billikens,SE Missouri St Redhawks,SE Missouri St Redhawks,20261206,24,0.02,160
+Saint Louis Billikens,SE Missouri St Redhawks,Saint Louis Billikens,20261206,-24,0.98,160
+North Texas Mean Green,Miss Valley St Delta Devils,Miss Valley St Delta Devils,20261206,20,0.04,140
+North Texas Mean Green,Miss Valley St Delta Devils,North Texas Mean Green,20261206,-20,0.96,140
+Texas A&M Aggies,Arkansas-Pine Bluff Golden Lions,Arkansas-Pine Bluff Golden Lions,20261206,42,0.0001,164
+Texas A&M Aggies,Arkansas-Pine Bluff Golden Lions,Texas A&M Aggies,20261206,-42,0.9999,164
+Iowa Hawkeyes,Indiana Hoosiers,Indiana Hoosiers,20261207,3,0.38,143
+Iowa Hawkeyes,Indiana Hoosiers,Iowa Hawkeyes,20261207,-3,0.62,143
+Lafayette Leopards,Pennsylvania Quakers,Pennsylvania Quakers,20261207,-5,0.67,151
+Lafayette Leopards,Pennsylvania Quakers,Lafayette Leopards,20261207,5,0.33,151
+SE Louisiana Lions,Houston Baptist Huskies,Houston Baptist Huskies,20261207,-3,0.6,143
+SE Louisiana Lions,Houston Baptist Huskies,SE Louisiana Lions,20261207,3,0.4,143
+Loyola Marymount Lions,Florida Gulf Coast Eagles,Florida Gulf Coast Eagles,20261207,7,0.28,151
+Loyola Marymount Lions,Florida Gulf Coast Eagles,Loyola Marymount Lions,20261207,-7,0.72,151
+Coppin St Eagles,Mercyhurst Lakers,Mercyhurst Lakers,20261207,-1,0.52,129
+Coppin St Eagles,Mercyhurst Lakers,Coppin St Eagles,20261207,1,0.48,129
+Lamar Cardinals,Texas A&M-Commerce Lions,Texas A&M-Commerce Lions,20261207,10,0.19,152
+Lamar Cardinals,Texas A&M-Commerce Lions,Lamar Cardinals,20261207,-10,0.81,152
+Ole Miss Rebels,William & Mary Tribe,William & Mary Tribe,20261207,21,0.03,153
+Ole Miss Rebels,William & Mary Tribe,Ole Miss Rebels,20261207,-21,0.97,153
+Fordham Rams,Fairleigh Dickinson Knights,Fairleigh Dickinson Knights,20261207,13,0.13,135
+Fordham Rams,Fairleigh Dickinson Knights,Fordham Rams,20261207,-13,0.87,135
+McNeese Cowboys,Incarnate Word Cardinals,Incarnate Word Cardinals,20261207,15,0.09,145
+McNeese Cowboys,Incarnate Word Cardinals,McNeese Cowboys,20261207,-15,0.91,145
+Mississippi St Bulldogs,Alabama A&M Bulldogs,Alabama A&M Bulldogs,20261207,18,0.05,144
+Mississippi St Bulldogs,Alabama A&M Bulldogs,Mississippi St Bulldogs,20261207,-18,0.95,144
+Oklahoma Sooners,Alabama St Hornets,Alabama St Hornets,20261207,19,0.05,145
+Oklahoma Sooners,Alabama St Hornets,Oklahoma Sooners,20261207,-19,0.95,145
+VCU Rams,North Carolina Central Eagles,North Carolina Central Eagles,20261207,25,0.01,141
+VCU Rams,North Carolina Central Eagles,VCU Rams,20261207,-25,0.99,141
+Seton Hall Pirates,NJIT Highlanders,NJIT Highlanders,20261207,25,0.01,139
+Seton Hall Pirates,NJIT Highlanders,Seton Hall Pirates,20261207,-25,0.99,139
+Minnesota Golden Gophers,Illinois Fighting Illini,Illinois Fighting Illini,20261208,-7,0.74,159
+Minnesota Golden Gophers,Illinois Fighting Illini,Minnesota Golden Gophers,20261208,7,0.26,159
+Wisconsin Badgers,Purdue Boilermakers,Purdue Boilermakers,20261208,1,0.44,141
+Wisconsin Badgers,Purdue Boilermakers,Wisconsin Badgers,20261208,-1,0.56,141
+Penn State Nittany Lions,Nebraska Cornhuskers,Nebraska Cornhuskers,20261208,-7,0.73,151
+Penn State Nittany Lions,Nebraska Cornhuskers,Penn State Nittany Lions,20261208,7,0.27,151
+Alabama Crimson Tide,Houston Cougars,Houston Cougars,20261208,-13,0.86,161
+Alabama Crimson Tide,Houston Cougars,Alabama Crimson Tide,20261208,13,0.14,161
+Duke Blue Devils,Georgia Bulldogs,Georgia Bulldogs,20261208,11,0.15,155
+Duke Blue Devils,Georgia Bulldogs,Duke Blue Devils,20261208,-11,0.85,155
+San Diego Toreros,USC Trojans,USC Trojans,20261208,-10,0.82,150
+San Diego Toreros,USC Trojans,San Diego Toreros,20261208,10,0.18,150
+UAB Blazers,Belmont Bruins,Belmont Bruins,20261208,3,0.37,151
+UAB Blazers,Belmont Bruins,UAB Blazers,20261208,-3,0.63,151
+UMKC Kangaroos,Denver Pioneers,Denver Pioneers,20261208,-1,0.5,147
+UMKC Kangaroos,Denver Pioneers,UMKC Kangaroos,20261208,1,0.5,147
+Monmouth Hawks,La Salle Explorers,La Salle Explorers,20261208,4,0.37,150
+Monmouth Hawks,La Salle Explorers,Monmouth Hawks,20261208,-4,0.63,150
+Idaho Vandals,North Dakota St Bison,North Dakota St Bison,20261208,2,0.41,148
+Idaho Vandals,North Dakota St Bison,Idaho Vandals,20261208,-2,0.59,148
+South Dakota St Jackrabbits,Milwaukee Panthers,Milwaukee Panthers,20261208,4,0.36,152
+South Dakota St Jackrabbits,Milwaukee Panthers,South Dakota St Jackrabbits,20261208,-4,0.64,152
+Ball State Cardinals,Evansville Purple Aces,Evansville Purple Aces,20261208,2,0.43,136
+Ball State Cardinals,Evansville Purple Aces,Ball State Cardinals,20261208,-2,0.57,136
+East Tennessee St Buccaneers,Presbyterian Blue Hose,Presbyterian Blue Hose,20261208,4,0.36,140
+East Tennessee St Buccaneers,Presbyterian Blue Hose,East Tennessee St Buccaneers,20261208,-4,0.64,140
+Columbia Lions,Hofstra Pride,Hofstra Pride,20261208,6,0.31,136
+Columbia Lions,Hofstra Pride,Columbia Lions,20261208,-6,0.69,136
+Montana Grizzlies,South Dakota Coyotes,South Dakota Coyotes,20261208,4,0.38,148
+Montana Grizzlies,South Dakota Coyotes,Montana Grizzlies,20261208,-4,0.62,148
+Syracuse Orange,Colgate Raiders,Colgate Raiders,20261208,11,0.17,141
+Syracuse Orange,Colgate Raiders,Syracuse Orange,20261208,-11,0.83,141
+Delaware St Hornets,Binghamton Bearcats,Binghamton Bearcats,20261208,-2,0.58,140
+Delaware St Hornets,Binghamton Bearcats,Delaware St Hornets,20261208,2,0.42,140
+Bradley Braves,Green Bay Phoenix,Green Bay Phoenix,20261208,5,0.34,133
+Bradley Braves,Green Bay Phoenix,Bradley Braves,20261208,-5,0.66,133
+UMBC Retrievers,Bucknell Bison,Bucknell Bison,20261208,5,0.34,145
+UMBC Retrievers,Bucknell Bison,UMBC Retrievers,20261208,-5,0.66,145
+Colorado St Rams,Queens University Royals,Queens University Royals,20261208,12,0.14,168
+Colorado St Rams,Queens University Royals,Colorado St Rams,20261208,-12,0.86,168
+Saint Joseph's Hawks,Boston Univ. Terriers,Boston Univ. Terriers,20261208,9,0.19,145
+Saint Joseph's Hawks,Boston Univ. Terriers,Saint Joseph's Hawks,20261208,-9,0.81,145
+Manhattan Jaspers,Loyola (MD) Greyhounds,Loyola (MD) Greyhounds,20261208,7,0.28,139
+Manhattan Jaspers,Loyola (MD) Greyhounds,Manhattan Jaspers,20261208,-7,0.72,139
+San José St Spartans,Long Beach St 49ers,Long Beach St 49ers,20261208,10,0.17,150
+San José St Spartans,Long Beach St 49ers,San José St Spartans,20261208,-10,0.83,150
+Arizona St Sun Devils,Mercer Bears,Mercer Bears,20261208,14,0.11,152
+Arizona St Sun Devils,Mercer Bears,Arizona St Sun Devils,20261208,-14,0.89,152
+Kansas St Wildcats,IUPUI Jaguars,IUPUI Jaguars,20261208,14,0.12,158
+Kansas St Wildcats,IUPUI Jaguars,Kansas St Wildcats,20261208,-14,0.88,158
+Texas State Bobcats,UT Rio Grande Valley Vaqueros,UT Rio Grande Valley Vaqueros,20261208,16,0.07,144
+Texas State Bobcats,UT Rio Grande Valley Vaqueros,Texas State Bobcats,20261208,-16,0.93,144
+SMU Mustangs,UTSA Roadrunners,UTSA Roadrunners,20261208,17,0.06,161
+SMU Mustangs,UTSA Roadrunners,SMU Mustangs,20261208,-17,0.94,161
+Providence Friars,Fairfield Stags,Fairfield Stags,20261208,17,0.06,133
+Providence Friars,Fairfield Stags,Providence Friars,20261208,-17,0.94,133
+Virginia Cavaliers,Bethune-Cookman Wildcats,Bethune-Cookman Wildcats,20261208,24,0.02,154
+Virginia Cavaliers,Bethune-Cookman Wildcats,Virginia Cavaliers,20261208,-24,0.98,154
+Cornell Big Red,Albany Great Danes,Albany Great Danes,20261208,14,0.11,158
+Cornell Big Red,Albany Great Danes,Cornell Big Red,20261208,-14,0.89,158
+Washington Huskies,Southern Utah Thunderbirds,Southern Utah Thunderbirds,20261208,17,0.07,149
+Washington Huskies,Southern Utah Thunderbirds,Washington Huskies,20261208,-17,0.93,149
+Notre Dame Fighting Irish,LIU Sharks,LIU Sharks,20261208,21,0.03,151
+Notre Dame Fighting Irish,LIU Sharks,Notre Dame Fighting Irish,20261208,-21,0.97,151
+Kentucky Wildcats,Bryant Bulldogs,Bryant Bulldogs,20261208,20,0.03,144
+Kentucky Wildcats,Bryant Bulldogs,Kentucky Wildcats,20261208,-20,0.97,144
+Arkansas Razorbacks,Oakland Golden Grizzlies,Oakland Golden Grizzlies,20261208,23,0.02,153
+Arkansas Razorbacks,Oakland Golden Grizzlies,Arkansas Razorbacks,20261208,-23,0.98,153
+Grand Canyon Antelopes,Northwestern St Demons,Northwestern St Demons,20261208,23,0.02,145
+Grand Canyon Antelopes,Northwestern St Demons,Grand Canyon Antelopes,20261208,-23,0.98,145
+TCU Horned Frogs,Alabama St Hornets,Alabama St Hornets,20261208,25,0.01,153
+TCU Horned Frogs,Alabama St Hornets,TCU Horned Frogs,20261208,-25,0.99,153
+Texas Longhorns,Jackson St Tigers,Jackson St Tigers,20261208,33,0.002,151
+Texas Longhorns,Jackson St Tigers,Texas Longhorns,20261208,-33,0.998,151
+Texas Tech Red Raiders,Omaha Mavericks,Omaha Mavericks,20261208,28,0.01,140
+Texas Tech Red Raiders,Omaha Mavericks,Texas Tech Red Raiders,20261208,-28,0.99,140
+Wake Forest Demon Deacons,Hampton Pirates,Hampton Pirates,20261208,22,0.02,138
+Wake Forest Demon Deacons,Hampton Pirates,Wake Forest Demon Deacons,20261208,-22,0.98,138
+DePaul Blue Demons,Maine Black Bears,Maine Black Bears,20261208,26,0.01,136
+DePaul Blue Demons,Maine Black Bears,DePaul Blue Demons,20261208,-26,0.99,136
+St. John's Red Storm,Wagner Seahawks,Wagner Seahawks,20261208,32,0.002,144
+St. John's Red Storm,Wagner Seahawks,St. John's Red Storm,20261208,-32,0.998,144
+George Mason Patriots,Morgan St Bears,Morgan St Bears,20261208,24,0.01,136
+George Mason Patriots,Morgan St Bears,George Mason Patriots,20261208,-24,0.99,136
+UConn Huskies,Miss Valley St Delta Devils,Miss Valley St Delta Devils,20261208,36,0.0009999999999999,142
+UConn Huskies,Miss Valley St Delta Devils,UConn Huskies,20261208,-36,0.999,142
+BYU Cougars,Utah State Aggies,Utah State Aggies,20261209,3,0.41,165
+BYU Cougars,Utah State Aggies,BYU Cougars,20261209,-3,0.59,165
+Pittsburgh Panthers,West Virginia Mountaineers,West Virginia Mountaineers,20261209,2,0.44,142
+Pittsburgh Panthers,West Virginia Mountaineers,Pittsburgh Panthers,20261209,-2,0.56,142
+Rutgers Scarlet Knights,Michigan Wolverines,Michigan Wolverines,20261209,2,0.42,164
+Rutgers Scarlet Knights,Michigan Wolverines,Rutgers Scarlet Knights,20261209,-2,0.58,164
+Maryland Terrapins,Michigan St Spartans,Michigan St Spartans,20261209,-8,0.74,148
+Maryland Terrapins,Michigan St Spartans,Maryland Terrapins,20261209,8,0.26,148
+Siena Saints,St. Bonaventure Bonnies,St. Bonaventure Bonnies,20261209,-3,0.58,159
+Siena Saints,St. Bonaventure Bonnies,Siena Saints,20261209,3,0.42,159
+Massachusetts Minutemen,Western Michigan Broncos,Western Michigan Broncos,20261209,1,0.45,139
+Massachusetts Minutemen,Western Michigan Broncos,Massachusetts Minutemen,20261209,-1,0.55,139
+Fresno St Bulldogs,CSU Northridge Matadors,CSU Northridge Matadors,20261209,4,0.38,162
+Fresno St Bulldogs,CSU Northridge Matadors,Fresno St Bulldogs,20261209,-4,0.62,162
+Georgia St Panthers,Kennesaw St Owls,Kennesaw St Owls,20261209,1,0.45,149
+Georgia St Panthers,Kennesaw St Owls,Georgia St Panthers,20261209,-1,0.55,149
+Central Michigan Chippewas,Kent State Golden Flashes,Kent State Golden Flashes,20261209,1,0.49,153
+Central Michigan Chippewas,Kent State Golden Flashes,Central Michigan Chippewas,20261209,-1,0.51,153
+Toledo Rockets,Eastern Michigan Eagles,Eastern Michigan Eagles,20261209,5,0.34,141
+Toledo Rockets,Eastern Michigan Eagles,Toledo Rockets,20261209,-5,0.66,141
+Denver Pioneers,Sam Houston St Bearkats,Sam Houston St Bearkats,20261209,-7,0.72,149
+Denver Pioneers,Sam Houston St Bearkats,Denver Pioneers,20261209,7,0.28,149
+North Alabama Lions,Tenn-Martin Skyhawks,Tenn-Martin Skyhawks,20261209,-2,0.57,146
+North Alabama Lions,Tenn-Martin Skyhawks,North Alabama Lions,20261209,2,0.43,146
+Wofford Terriers,Georgia Southern Eagles,Georgia Southern Eagles,20261209,3,0.4,167
+Wofford Terriers,Georgia Southern Eagles,Wofford Terriers,20261209,-3,0.6,167
+GW Revolutionaries,American Eagles,American Eagles,20261209,10,0.19,146
+GW Revolutionaries,American Eagles,GW Revolutionaries,20261209,-10,0.81,146
+Stephen F. Austin Lumberjacks,UT-Arlington Mavericks,UT-Arlington Mavericks,20261209,7,0.26,151
+Stephen F. Austin Lumberjacks,UT-Arlington Mavericks,Stephen F. Austin Lumberjacks,20261209,-7,0.74,151
+Sacred Heart Pioneers,UMass Lowell River Hawks,UMass Lowell River Hawks,20261209,-5,0.66,155
+Sacred Heart Pioneers,UMass Lowell River Hawks,Sacred Heart Pioneers,20261209,5,0.34,155
+SIU-Edwardsville Cougars,North Dakota Fighting Hawks,North Dakota Fighting Hawks,20261209,2,0.4,142
+SIU-Edwardsville Cougars,North Dakota Fighting Hawks,SIU-Edwardsville Cougars,20261209,-2,0.6,142
+North Carolina A&T Aggies,James Madison Dukes,James Madison Dukes,20261209,-8,0.77,146
+North Carolina A&T Aggies,James Madison Dukes,North Carolina A&T Aggies,20261209,8,0.23,146
+East Carolina Pirates,Coastal Carolina Chanticleers,Coastal Carolina Chanticleers,20261209,6,0.29,142
+East Carolina Pirates,Coastal Carolina Chanticleers,East Carolina Pirates,20261209,-6,0.71,142
+Nevada Wolf Pack,Loyola Marymount Lions,Loyola Marymount Lions,20261209,13,0.13,147
+Nevada Wolf Pack,Loyola Marymount Lions,Nevada Wolf Pack,20261209,-13,0.87,147
+Duquesne Dukes,Robert Morris Colonials,Robert Morris Colonials,20261209,8,0.24,138
+Duquesne Dukes,Robert Morris Colonials,Duquesne Dukes,20261209,-8,0.76,138
+New Haven Chargers,NJIT Highlanders,NJIT Highlanders,20261209,3,0.36,129
+New Haven Chargers,NJIT Highlanders,New Haven Chargers,20261209,-3,0.64,129
+Weber State Wildcats,Washington St Cougars,Washington St Cougars,20261209,-12,0.84,156
+Weber State Wildcats,Washington St Cougars,Weber State Wildcats,20261209,12,0.16,156
+Georgia Tech Yellow Jackets,The Citadel Bulldogs,The Citadel Bulldogs,20261209,10,0.17,156
+Georgia Tech Yellow Jackets,The Citadel Bulldogs,Georgia Tech Yellow Jackets,20261209,-10,0.83,156
+Davidson Wildcats,Campbell Fighting Camels,Campbell Fighting Camels,20261209,13,0.13,139
+Davidson Wildcats,Campbell Fighting Camels,Davidson Wildcats,20261209,-13,0.87,139
+Boston College Eagles,Northeastern Huskies,Northeastern Huskies,20261209,13,0.13,145
+Boston College Eagles,Northeastern Huskies,Boston College Eagles,20261209,-13,0.87,145
+Southern Illinois Salukis,SE Missouri St Redhawks,SE Missouri St Redhawks,20261209,11,0.17,159
+Southern Illinois Salukis,SE Missouri St Redhawks,Southern Illinois Salukis,20261209,-11,0.83,159
+Pepperdine Waves,Prairie View Panthers,Prairie View Panthers,20261209,10,0.18,146
+Pepperdine Waves,Prairie View Panthers,Pepperdine Waves,20261209,-10,0.82,146
+Saint Mary's Gaels,New Mexico St Aggies,New Mexico St Aggies,20261209,18,0.06,146
+Saint Mary's Gaels,New Mexico St Aggies,Saint Mary's Gaels,20261209,-18,0.94,146
+Baylor Bears,Queens University Royals,Queens University Royals,20261209,20,0.04,162
+Baylor Bears,Queens University Royals,Baylor Bears,20261209,-20,0.96,162
+UMKC Kangaroos,Eastern Illinois Panthers,Eastern Illinois Panthers,20261209,11,0.16,145
+UMKC Kangaroos,Eastern Illinois Panthers,UMKC Kangaroos,20261209,-11,0.84,145
+South Florida Bulls,Jacksonville Dolphins,Jacksonville Dolphins,20261209,17,0.07,155
+South Florida Bulls,Jacksonville Dolphins,South Florida Bulls,20261209,-17,0.93,155
+Utah Utes,Cal Baptist Lancers,Cal Baptist Lancers,20261209,15,0.1,133
+Utah Utes,Cal Baptist Lancers,Utah Utes,20261209,-15,0.9,133
+Xavier Musketeers,Fort Wayne Mastodons,Fort Wayne Mastodons,20261209,22,0.03,156
+Xavier Musketeers,Fort Wayne Mastodons,Xavier Musketeers,20261209,-22,0.97,156
+Gonzaga Bulldogs,Incarnate Word Cardinals,Incarnate Word Cardinals,20261209,31,0.0029999999999999,151
+Gonzaga Bulldogs,Incarnate Word Cardinals,Gonzaga Bulldogs,20261209,-31,0.997,151
+Marquette Golden Eagles,New Hampshire Wildcats,New Hampshire Wildcats,20261209,25,0.02,125
+Marquette Golden Eagles,New Hampshire Wildcats,Marquette Golden Eagles,20261209,-25,0.98,125
+Georgetown Hoyas,Rider Broncs,Rider Broncs,20261209,25,0.01,151
+Georgetown Hoyas,Rider Broncs,Georgetown Hoyas,20261209,-25,0.99,151
+Murray St Racers,Arkansas-Pine Bluff Golden Lions,Arkansas-Pine Bluff Golden Lions,20261209,34,0.0009999999999999,158
+Murray St Racers,Arkansas-Pine Bluff Golden Lions,Murray St Racers,20261209,-34,0.999,158
