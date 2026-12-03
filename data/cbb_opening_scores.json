@@ -27117,7 +27117,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-12-03T00:57:23Z"
+    "last_update": "2026-12-03T01:38:51Z"
   },
   "df3ea97ab4f665f8877cebb37e057e9e": {
     "id": "df3ea97ab4f665f8877cebb37e057e9e",
@@ -27137,7 +27137,7 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-03T00:57:23Z"
+    "last_update": "2026-12-03T01:38:51Z"
   },
   "dff2d965dcd6eaf286ec34a1be7bb4ec": {
     "id": "dff2d965dcd6eaf286ec34a1be7bb4ec",
@@ -27157,6 +27157,86 @@
         "score": "48"
       }
     ],
-    "last_update": "2026-12-03T00:57:23Z"
+    "last_update": "2026-12-03T01:38:51Z"
+  },
+  "f5438bb89413a7003f18396e7b62179d": {
+    "id": "f5438bb89413a7003f18396e7b62179d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T23:30:00Z",
+    "completed": true,
+    "home_team": "Georgetown Hoyas",
+    "away_team": "UMass Lowell River Hawks",
+    "scores": [
+      {
+        "name": "Georgetown Hoyas",
+        "score": "93"
+      },
+      {
+        "name": "UMass Lowell River Hawks",
+        "score": "82"
+      }
+    ],
+    "last_update": "2026-12-03T01:38:51Z"
+  },
+  "8bc9422a52aff7c8b1c861e4132f98bb": {
+    "id": "8bc9422a52aff7c8b1c861e4132f98bb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T23:30:00Z",
+    "completed": true,
+    "home_team": "IUPUI Jaguars",
+    "away_team": "Robert Morris Colonials",
+    "scores": [
+      {
+        "name": "IUPUI Jaguars",
+        "score": "69"
+      },
+      {
+        "name": "Robert Morris Colonials",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-03T01:38:51Z"
+  },
+  "69a0e178740a6c0a9a4eddaed77ed36e": {
+    "id": "69a0e178740a6c0a9a4eddaed77ed36e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T23:32:09Z",
+    "completed": true,
+    "home_team": "Michigan St Spartans",
+    "away_team": "Minnesota Golden Gophers",
+    "scores": [
+      {
+        "name": "Michigan St Spartans",
+        "score": "81"
+      },
+      {
+        "name": "Minnesota Golden Gophers",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-03T01:38:51Z"
+  },
+  "bd9b3a82467c5f4d4ad71f10c55f788c": {
+    "id": "bd9b3a82467c5f4d4ad71f10c55f788c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-02T23:32:43Z",
+    "completed": true,
+    "home_team": "Stony Brook Seawolves",
+    "away_team": "Maryland-Eastern Shore Hawks",
+    "scores": [
+      {
+        "name": "Stony Brook Seawolves",
+        "score": "62"
+      },
+      {
+        "name": "Maryland-Eastern Shore Hawks",
+        "score": "47"
+      }
+    ],
+    "last_update": "2026-12-03T01:38:51Z"
   }
 }
