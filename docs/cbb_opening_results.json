@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T19:22:54.520176+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-04T19:34:09.162424+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -64,7 +64,7 @@
       "wins": 385,
       "losses": 357,
       "pushes": 1,
-      "pending": 60,
+      "pending": 61,
       "win_rate": 0.5188679245283019,
       "profit_units": -3.497462097599153
     },
@@ -84,7 +84,7 @@
       "wins": 155,
       "losses": 157,
       "pushes": 0,
-      "pending": 28,
+      "pending": 29,
       "win_rate": 0.4967948717948718,
       "profit_units": -15.215487408949912
     },
@@ -159,7 +159,7 @@
       "profit_units": -14.187018889935839
     }
   ],
-  "snapshots": 8728,
+  "snapshots": 8732,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -81694,6 +81694,36 @@
       "spread_consensus": "Yes",
       "total_consensus": "",
       "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "7db07cd8b70da4d1def2e3d8",
+      "event_id": "2df42955868513e72e7e7131ebd83880",
+      "game": "Houston Cougars vs. Texas State Bobcats",
+      "home_team": "Houston Cougars",
+      "away_team": "Texas State Bobcats",
+      "commence_time": "2026-12-05T22:30:00+00:00",
+      "game_date_et": "2026-12-05",
+      "captured_at": "2026-12-04T19:34:09.162424+00:00",
+      "book": "Caesars",
+      "bet_type": "Total",
+      "selection": "Under",
+      "line": 144.5,
+      "odds": -110.0,
+      "model_prediction": 142.0,
+      "probability": 0.5375612808324742,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.013751757022950395,
+      "edge_tier": "1\u20132.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "Yes",
+      "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
