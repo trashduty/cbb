@@ -28377,7 +28377,7 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-04T01:55:50Z"
+    "last_update": "2026-12-04T08:26:12Z"
   },
   "666c5f86d3a66590f5bfd9a9c81bb436": {
     "id": "666c5f86d3a66590f5bfd9a9c81bb436",
@@ -28397,6 +28397,446 @@
         "score": "78"
       }
     ],
-    "last_update": "2026-12-04T01:55:50Z"
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "b9e81b09a9030c0fac9f9293d9a3077d": {
+    "id": "b9e81b09a9030c0fac9f9293d9a3077d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T00:00:00Z",
+    "completed": true,
+    "home_team": "Le Moyne Dolphins",
+    "away_team": "Binghamton Bearcats",
+    "scores": [
+      {
+        "name": "Le Moyne Dolphins",
+        "score": "59"
+      },
+      {
+        "name": "Binghamton Bearcats",
+        "score": "60"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "9ca100f820a86c279af434d60235d4a4": {
+    "id": "9ca100f820a86c279af434d60235d4a4",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T00:00:00Z",
+    "completed": true,
+    "home_team": "VCU Rams",
+    "away_team": "Coppin St Eagles",
+    "scores": [
+      {
+        "name": "VCU Rams",
+        "score": "93"
+      },
+      {
+        "name": "Coppin St Eagles",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "3662a84a4a0b05f880b9d683c3b6d81d": {
+    "id": "3662a84a4a0b05f880b9d683c3b6d81d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T00:00:00Z",
+    "completed": true,
+    "home_team": "North Florida Ospreys",
+    "away_team": "South Dakota Coyotes",
+    "scores": [
+      {
+        "name": "North Florida Ospreys",
+        "score": "67"
+      },
+      {
+        "name": "South Dakota Coyotes",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "0469ce9d4fa1c43e1fa013744e045631": {
+    "id": "0469ce9d4fa1c43e1fa013744e045631",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T00:04:07Z",
+    "completed": true,
+    "home_team": "Elon Phoenix",
+    "away_team": "James Madison Dukes",
+    "scores": [
+      {
+        "name": "Elon Phoenix",
+        "score": "78"
+      },
+      {
+        "name": "James Madison Dukes",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "1da39d7e24c1d975b058e9c6517b9acb": {
+    "id": "1da39d7e24c1d975b058e9c6517b9acb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T00:30:00Z",
+    "completed": true,
+    "home_team": "Green Bay Phoenix",
+    "away_team": "Northern Illinois Huskies",
+    "scores": [
+      {
+        "name": "Green Bay Phoenix",
+        "score": "71"
+      },
+      {
+        "name": "Northern Illinois Huskies",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "0d94905509f29660a9414b272d0c3dea": {
+    "id": "0d94905509f29660a9414b272d0c3dea",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:00:00Z",
+    "completed": true,
+    "home_team": "Arkansas St Red Wolves",
+    "away_team": "Missouri St Bears",
+    "scores": [
+      {
+        "name": "Arkansas St Red Wolves",
+        "score": "89"
+      },
+      {
+        "name": "Missouri St Bears",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "480582e9f9baea8b1243628ffd2dc426": {
+    "id": "480582e9f9baea8b1243628ffd2dc426",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:00:00Z",
+    "completed": true,
+    "home_team": "N Colorado Bears",
+    "away_team": "Idaho Vandals",
+    "scores": [
+      {
+        "name": "N Colorado Bears",
+        "score": "76"
+      },
+      {
+        "name": "Idaho Vandals",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "82cce98545aaab9a51634895ec0b346d": {
+    "id": "82cce98545aaab9a51634895ec0b346d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:00:00Z",
+    "completed": true,
+    "home_team": "Milwaukee Panthers",
+    "away_team": "Wright St Raiders",
+    "scores": [
+      {
+        "name": "Milwaukee Panthers",
+        "score": "67"
+      },
+      {
+        "name": "Wright St Raiders",
+        "score": "86"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "e0e4f3acf2f23455ec41316417e46018": {
+    "id": "e0e4f3acf2f23455ec41316417e46018",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:00:00Z",
+    "completed": true,
+    "home_team": "Northern Arizona Lumberjacks",
+    "away_team": "Montana Grizzlies",
+    "scores": [
+      {
+        "name": "Northern Arizona Lumberjacks",
+        "score": "62"
+      },
+      {
+        "name": "Montana Grizzlies",
+        "score": "80"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "80ae13a61e00df7bfed432daae8d5806": {
+    "id": "80ae13a61e00df7bfed432daae8d5806",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:00:00Z",
+    "completed": true,
+    "home_team": "North Dakota St Bison",
+    "away_team": "UC Davis Aggies",
+    "scores": [
+      {
+        "name": "North Dakota St Bison",
+        "score": "95"
+      },
+      {
+        "name": "UC Davis Aggies",
+        "score": "98"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "e429ae49c9b35b02a5e6eeb274b881cc": {
+    "id": "e429ae49c9b35b02a5e6eeb274b881cc",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:00:00Z",
+    "completed": true,
+    "home_team": "Southern Illinois Salukis",
+    "away_team": "Washington St Cougars",
+    "scores": [
+      {
+        "name": "Southern Illinois Salukis",
+        "score": "84"
+      },
+      {
+        "name": "Washington St Cougars",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "b5266f575ce562f92506f4c093ecb49f": {
+    "id": "b5266f575ce562f92506f4c093ecb49f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:07:03Z",
+    "completed": true,
+    "home_team": "Howard Bison",
+    "away_team": "Grambling St Tigers",
+    "scores": [
+      {
+        "name": "Howard Bison",
+        "score": "81"
+      },
+      {
+        "name": "Grambling St Tigers",
+        "score": "71"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "c14dc8860e39223b7045b729d803006e": {
+    "id": "c14dc8860e39223b7045b729d803006e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:23:14Z",
+    "completed": true,
+    "home_team": "Nicholls St Colonels",
+    "away_team": "UT Rio Grande Valley Vaqueros",
+    "scores": [
+      {
+        "name": "Nicholls St Colonels",
+        "score": "72"
+      },
+      {
+        "name": "UT Rio Grande Valley Vaqueros",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "198b524f47711bdbc9d006e0e29e9b32": {
+    "id": "198b524f47711bdbc9d006e0e29e9b32",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T01:32:59Z",
+    "completed": true,
+    "home_team": "Southern Utah Thunderbirds",
+    "away_team": "Idaho State Bengals",
+    "scores": [
+      {
+        "name": "Southern Utah Thunderbirds",
+        "score": "70"
+      },
+      {
+        "name": "Idaho State Bengals",
+        "score": "86"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "3843d31106f0dc89164b1b0ab271a9ac": {
+    "id": "3843d31106f0dc89164b1b0ab271a9ac",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T02:00:47Z",
+    "completed": true,
+    "home_team": "Utah Tech Trailblazers",
+    "away_team": "Weber State Wildcats",
+    "scores": [
+      {
+        "name": "Utah Tech Trailblazers",
+        "score": "82"
+      },
+      {
+        "name": "Weber State Wildcats",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "4b2b387206dfca90081f3ebd6053ce44": {
+    "id": "4b2b387206dfca90081f3ebd6053ce44",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T02:30:00Z",
+    "completed": true,
+    "home_team": "CSU Bakersfield Roadrunners",
+    "away_team": "UC Santa Barbara Gauchos",
+    "scores": [
+      {
+        "name": "CSU Bakersfield Roadrunners",
+        "score": "72"
+      },
+      {
+        "name": "UC Santa Barbara Gauchos",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "23b633245bbe06d66ab847708b80de95": {
+    "id": "23b633245bbe06d66ab847708b80de95",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T03:00:00Z",
+    "completed": true,
+    "home_team": "CSU Fullerton Titans",
+    "away_team": "Sacramento St Hornets",
+    "scores": [
+      {
+        "name": "CSU Fullerton Titans",
+        "score": "94"
+      },
+      {
+        "name": "Sacramento St Hornets",
+        "score": "84"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "f45a80ef26ed18e359c290916be3cdf5": {
+    "id": "f45a80ef26ed18e359c290916be3cdf5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T03:00:00Z",
+    "completed": true,
+    "home_team": "CSU Northridge Matadors",
+    "away_team": "Cal Poly Mustangs",
+    "scores": [
+      {
+        "name": "CSU Northridge Matadors",
+        "score": "96"
+      },
+      {
+        "name": "Cal Poly Mustangs",
+        "score": "92"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "e8132cfc495cfcf6534d1d94af28b6b6": {
+    "id": "e8132cfc495cfcf6534d1d94af28b6b6",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T03:00:00Z",
+    "completed": true,
+    "home_team": "Portland St Vikings",
+    "away_team": "Eastern Washington Eagles",
+    "scores": [
+      {
+        "name": "Portland St Vikings",
+        "score": "86"
+      },
+      {
+        "name": "Eastern Washington Eagles",
+        "score": "71"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "f9252b8d5b3b08ec4eb8cebf42bb5bec": {
+    "id": "f9252b8d5b3b08ec4eb8cebf42bb5bec",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T03:00:00Z",
+    "completed": true,
+    "home_team": "Long Beach St 49ers",
+    "away_team": "Utah Valley Wolverines",
+    "scores": [
+      {
+        "name": "Long Beach St 49ers",
+        "score": "80"
+      },
+      {
+        "name": "Utah Valley Wolverines",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "39fd59d3f5d176ba1cecb09ce2d5708c": {
+    "id": "39fd59d3f5d176ba1cecb09ce2d5708c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T03:00:00Z",
+    "completed": true,
+    "home_team": "UC Irvine Anteaters",
+    "away_team": "UC Riverside Highlanders",
+    "scores": [
+      {
+        "name": "UC Irvine Anteaters",
+        "score": "87"
+      },
+      {
+        "name": "UC Riverside Highlanders",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
+  },
+  "8a82a396529aeff45dfd8adb28ef024d": {
+    "id": "8a82a396529aeff45dfd8adb28ef024d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T03:30:00Z",
+    "completed": true,
+    "home_team": "UC San Diego Tritons",
+    "away_team": "Cal Baptist Lancers",
+    "scores": [
+      {
+        "name": "UC San Diego Tritons",
+        "score": "77"
+      },
+      {
+        "name": "Cal Baptist Lancers",
+        "score": "83"
+      }
+    ],
+    "last_update": "2026-12-04T08:26:12Z"
   }
 }
