@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T21:22:48.594268+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-05T21:33:20.820147+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -14,7 +14,7 @@
       "wins": 527,
       "losses": 477,
       "pushes": 4,
-      "pending": 117,
+      "pending": 118,
       "win_rate": 0.5249003984063745,
       "profit_units": 3.624487817560015
     },
@@ -34,7 +34,7 @@
       "wins": 155,
       "losses": 134,
       "pushes": 2,
-      "pending": 34,
+      "pending": 35,
       "win_rate": 0.5363321799307958,
       "profit_units": 6.624747100033211
     },
@@ -159,7 +159,7 @@
       "profit_units": -14.72911146467065
     }
   ],
-  "snapshots": 9448,
+  "snapshots": 9452,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -88652,6 +88652,36 @@
       "edge_tier": "3\u20135.9%",
       "eligible": "yes",
       "spread_consensus": "Yes",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "ae54afa3972bcb5223b61652",
+      "event_id": "857c3e3930eaf7917efdef34c44179a6",
+      "game": "South Carolina Gamecocks vs. Tenn-Martin Skyhawks",
+      "home_team": "South Carolina Gamecocks",
+      "away_team": "Tenn-Martin Skyhawks",
+      "commence_time": "2026-12-06T17:00:00+00:00",
+      "game_date_et": "2026-12-06",
+      "captured_at": "2026-12-05T21:33:20.820147+00:00",
+      "book": "theScore Bet",
+      "bet_type": "Spread",
+      "selection": "Tenn-Martin Skyhawks",
+      "line": 13.5,
+      "odds": -110.0,
+      "model_prediction": 12.5,
+      "probability": 0.5347027350916924,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.01089321128216858,
+      "edge_tier": "1\u20132.9%",
+      "eligible": "yes",
+      "spread_consensus": "No",
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
