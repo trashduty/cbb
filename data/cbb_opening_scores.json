@@ -28857,7 +28857,7 @@
         "score": "56"
       }
     ],
-    "last_update": "2026-12-05T01:51:06Z"
+    "last_update": "2026-12-05T02:26:35Z"
   },
   "479a978794881ed9a166807143997ea7": {
     "id": "479a978794881ed9a166807143997ea7",
@@ -28877,7 +28877,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-05T01:51:06Z"
+    "last_update": "2026-12-05T02:26:35Z"
   },
   "717863657a9295fdab358f1a1381eaef": {
     "id": "717863657a9295fdab358f1a1381eaef",
@@ -28897,7 +28897,7 @@
         "score": "79"
       }
     ],
-    "last_update": "2026-12-05T01:51:06Z"
+    "last_update": "2026-12-05T02:26:35Z"
   },
   "d764ede801e5af1168884ebcd2dab381": {
     "id": "d764ede801e5af1168884ebcd2dab381",
@@ -28917,6 +28917,166 @@
         "score": "64"
       }
     ],
-    "last_update": "2026-12-05T01:51:06Z"
+    "last_update": "2026-12-05T02:26:35Z"
+  },
+  "9af19762d8ba8abd4f060915e666b3c8": {
+    "id": "9af19762d8ba8abd4f060915e666b3c8",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T00:00:00Z",
+    "completed": true,
+    "home_team": "Seton Hall Pirates",
+    "away_team": "Kansas St Wildcats",
+    "scores": [
+      {
+        "name": "Seton Hall Pirates",
+        "score": "72"
+      },
+      {
+        "name": "Kansas St Wildcats",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-05T02:26:35Z"
+  },
+  "602ed7870d5f48de2f5a1a8d46b4c6af": {
+    "id": "602ed7870d5f48de2f5a1a8d46b4c6af",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T00:02:23Z",
+    "completed": true,
+    "home_team": "Illinois Fighting Illini",
+    "away_team": "UConn Huskies",
+    "scores": [
+      {
+        "name": "Illinois Fighting Illini",
+        "score": "90"
+      },
+      {
+        "name": "UConn Huskies",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-05T02:26:35Z"
+  },
+  "1b43b5a4c1db07c2d49bdc90f9b247aa": {
+    "id": "1b43b5a4c1db07c2d49bdc90f9b247aa",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T00:02:49Z",
+    "completed": true,
+    "home_team": "Marist Red Foxes",
+    "away_team": "Sacred Heart Pioneers",
+    "scores": [
+      {
+        "name": "Marist Red Foxes",
+        "score": "54"
+      },
+      {
+        "name": "Sacred Heart Pioneers",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-05T02:26:35Z"
+  },
+  "b4169104373ed0ec542ef06fa6d89feb": {
+    "id": "b4169104373ed0ec542ef06fa6d89feb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T00:02:50Z",
+    "completed": true,
+    "home_team": "High Point Panthers",
+    "away_team": "Wagner Seahawks",
+    "scores": [
+      {
+        "name": "High Point Panthers",
+        "score": "79"
+      },
+      {
+        "name": "Wagner Seahawks",
+        "score": "46"
+      }
+    ],
+    "last_update": "2026-12-05T02:26:35Z"
+  },
+  "7ffdaf144caf6d5958269a1c24a56d02": {
+    "id": "7ffdaf144caf6d5958269a1c24a56d02",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T00:03:03Z",
+    "completed": true,
+    "home_team": "Canisius Golden Griffins",
+    "away_team": "Rider Broncs",
+    "scores": [
+      {
+        "name": "Canisius Golden Griffins",
+        "score": "59"
+      },
+      {
+        "name": "Rider Broncs",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-05T02:26:35Z"
+  },
+  "9b55265ef1aab154902b33d2a926ac50": {
+    "id": "9b55265ef1aab154902b33d2a926ac50",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T00:03:22Z",
+    "completed": true,
+    "home_team": "Siena Saints",
+    "away_team": "Merrimack Warriors",
+    "scores": [
+      {
+        "name": "Siena Saints",
+        "score": "78"
+      },
+      {
+        "name": "Merrimack Warriors",
+        "score": "75"
+      }
+    ],
+    "last_update": "2026-12-05T02:26:35Z"
+  },
+  "8ebfb5b1ec8cc4e7b30a7778870c59b9": {
+    "id": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T00:05:48Z",
+    "completed": true,
+    "home_team": "Duke Blue Devils",
+    "away_team": "Harvard Crimson",
+    "scores": [
+      {
+        "name": "Duke Blue Devils",
+        "score": "78"
+      },
+      {
+        "name": "Harvard Crimson",
+        "score": "46"
+      }
+    ],
+    "last_update": "2026-12-05T02:26:35Z"
+  },
+  "40c2f1133504f3197471f5f6b25022bc": {
+    "id": "40c2f1133504f3197471f5f6b25022bc",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T00:07:00Z",
+    "completed": true,
+    "home_team": "Fairleigh Dickinson Knights",
+    "away_team": "Lafayette Leopards",
+    "scores": [
+      {
+        "name": "Fairleigh Dickinson Knights",
+        "score": "78"
+      },
+      {
+        "name": "Lafayette Leopards",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-05T02:26:35Z"
   }
 }
