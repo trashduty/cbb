@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T18:24:42.637570+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-05T18:33:42.048662+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -64,7 +64,7 @@
       "wins": 392,
       "losses": 364,
       "pushes": 1,
-      "pending": 107,
+      "pending": 108,
       "win_rate": 0.5185185185185185,
       "profit_units": -4.081378181515236
     },
@@ -84,7 +84,7 @@
       "wins": 158,
       "losses": 161,
       "pushes": 0,
-      "pending": 50,
+      "pending": 51,
       "win_rate": 0.4952978056426332,
       "profit_units": -16.43576712922964
     },
@@ -159,7 +159,7 @@
       "profit_units": -14.187018889935839
     }
   ],
-  "snapshots": 9366,
+  "snapshots": 9370,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -87843,6 +87843,36 @@
       "eligible": "yes",
       "spread_consensus": "",
       "total_consensus": "Yes",
+      "total_consensus_source": "capture",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "7d9e2ff5a62ae89cf3b08190",
+      "event_id": "9198417dd7472b014f6fce53360329da",
+      "game": "Quinnipiac Bobcats vs. Siena Saints",
+      "home_team": "Quinnipiac Bobcats",
+      "away_team": "Siena Saints",
+      "commence_time": "2026-12-06T19:00:00+00:00",
+      "game_date_et": "2026-12-06",
+      "captured_at": "2026-12-05T18:33:42.048662+00:00",
+      "book": "theScore Bet",
+      "bet_type": "Total",
+      "selection": "Over",
+      "line": 161.5,
+      "odds": -110.0,
+      "model_prediction": 163.5,
+      "probability": 0.5341650358808562,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.01035551207133234,
+      "edge_tier": "1\u20132.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "No",
       "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
