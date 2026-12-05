@@ -28857,7 +28857,7 @@
         "score": "56"
       }
     ],
-    "last_update": "2026-12-05T01:23:28Z"
+    "last_update": "2026-12-05T01:51:06Z"
   },
   "479a978794881ed9a166807143997ea7": {
     "id": "479a978794881ed9a166807143997ea7",
@@ -28877,7 +28877,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-05T01:23:28Z"
+    "last_update": "2026-12-05T01:51:06Z"
   },
   "717863657a9295fdab358f1a1381eaef": {
     "id": "717863657a9295fdab358f1a1381eaef",
@@ -28897,6 +28897,26 @@
         "score": "79"
       }
     ],
-    "last_update": "2026-12-05T01:23:28Z"
+    "last_update": "2026-12-05T01:51:06Z"
+  },
+  "d764ede801e5af1168884ebcd2dab381": {
+    "id": "d764ede801e5af1168884ebcd2dab381",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T23:32:54Z",
+    "completed": true,
+    "home_team": "Niagara Purple Eagles",
+    "away_team": "Mt. St. Mary's Mountaineers",
+    "scores": [
+      {
+        "name": "Niagara Purple Eagles",
+        "score": "71"
+      },
+      {
+        "name": "Mt. St. Mary's Mountaineers",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-05T01:51:06Z"
   }
 }
