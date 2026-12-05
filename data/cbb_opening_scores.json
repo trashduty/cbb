@@ -29198,5 +29198,105 @@
       }
     ],
     "last_update": "2026-12-05T10:26:31Z"
+  },
+  "231f8d1d2062828c689d4b63e7490c9b": {
+    "id": "231f8d1d2062828c689d4b63e7490c9b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T17:00:00Z",
+    "completed": true,
+    "home_team": "Oklahoma Sooners",
+    "away_team": "Arizona St Sun Devils",
+    "scores": [
+      {
+        "name": "Oklahoma Sooners",
+        "score": "54"
+      },
+      {
+        "name": "Arizona St Sun Devils",
+        "score": "59"
+      }
+    ],
+    "last_update": "2026-12-05T19:22:30Z"
+  },
+  "ce83cc34e42b23a81af2e7baf079ce7b": {
+    "id": "ce83cc34e42b23a81af2e7baf079ce7b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T17:00:00Z",
+    "completed": true,
+    "home_team": "Baylor Bears",
+    "away_team": "Memphis Tigers",
+    "scores": [
+      {
+        "name": "Baylor Bears",
+        "score": "90"
+      },
+      {
+        "name": "Memphis Tigers",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-12-05T19:22:30Z"
+  },
+  "7bec2d3b979f30d49297b18cfb24514a": {
+    "id": "7bec2d3b979f30d49297b18cfb24514a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T17:00:00Z",
+    "completed": true,
+    "home_team": "Florida St Seminoles",
+    "away_team": "Dayton Flyers",
+    "scores": [
+      {
+        "name": "Florida St Seminoles",
+        "score": "95"
+      },
+      {
+        "name": "Dayton Flyers",
+        "score": "81"
+      }
+    ],
+    "last_update": "2026-12-05T19:22:30Z"
+  },
+  "7fa24002bf6357a0409a54840fbf19dd": {
+    "id": "7fa24002bf6357a0409a54840fbf19dd",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T17:03:32Z",
+    "completed": true,
+    "home_team": "St. John's Red Storm",
+    "away_team": "Arizona Wildcats",
+    "scores": [
+      {
+        "name": "St. John's Red Storm",
+        "score": "64"
+      },
+      {
+        "name": "Arizona Wildcats",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-12-05T19:22:30Z"
+  },
+  "7761c18707dc6cc4962a54436157af8c": {
+    "id": "7761c18707dc6cc4962a54436157af8c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T17:03:40Z",
+    "completed": true,
+    "home_team": "Michigan Wolverines",
+    "away_team": "Louisville Cardinals",
+    "scores": [
+      {
+        "name": "Michigan Wolverines",
+        "score": "91"
+      },
+      {
+        "name": "Louisville Cardinals",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-05T19:22:30Z"
   }
 }
