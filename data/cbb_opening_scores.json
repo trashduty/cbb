@@ -28838,5 +28838,65 @@
       }
     ],
     "last_update": "2026-12-04T11:01:04Z"
+  },
+  "0d7aff884b5fc337cc9638e570b4fa80": {
+    "id": "0d7aff884b5fc337cc9638e570b4fa80",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T23:02:10Z",
+    "completed": true,
+    "home_team": "Tennessee St Tigers",
+    "away_team": "Grambling St Tigers",
+    "scores": [
+      {
+        "name": "Tennessee St Tigers",
+        "score": "64"
+      },
+      {
+        "name": "Grambling St Tigers",
+        "score": "56"
+      }
+    ],
+    "last_update": "2026-12-05T01:23:28Z"
+  },
+  "479a978794881ed9a166807143997ea7": {
+    "id": "479a978794881ed9a166807143997ea7",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T23:02:13Z",
+    "completed": true,
+    "home_team": "Bryant Bulldogs",
+    "away_team": "Brown Bears",
+    "scores": [
+      {
+        "name": "Bryant Bulldogs",
+        "score": "64"
+      },
+      {
+        "name": "Brown Bears",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-05T01:23:28Z"
+  },
+  "717863657a9295fdab358f1a1381eaef": {
+    "id": "717863657a9295fdab358f1a1381eaef",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-04T23:03:13Z",
+    "completed": true,
+    "home_team": "New Haven Chargers",
+    "away_team": "Columbia Lions",
+    "scores": [
+      {
+        "name": "New Haven Chargers",
+        "score": "64"
+      },
+      {
+        "name": "Columbia Lions",
+        "score": "79"
+      }
+    ],
+    "last_update": "2026-12-05T01:23:28Z"
   }
 }
