@@ -29217,7 +29217,7 @@
         "score": "59"
       }
     ],
-    "last_update": "2026-12-05T19:51:30Z"
+    "last_update": "2026-12-05T20:22:41Z"
   },
   "ce83cc34e42b23a81af2e7baf079ce7b": {
     "id": "ce83cc34e42b23a81af2e7baf079ce7b",
@@ -29237,7 +29237,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-05T19:51:30Z"
+    "last_update": "2026-12-05T20:22:41Z"
   },
   "7bec2d3b979f30d49297b18cfb24514a": {
     "id": "7bec2d3b979f30d49297b18cfb24514a",
@@ -29257,7 +29257,7 @@
         "score": "81"
       }
     ],
-    "last_update": "2026-12-05T19:51:30Z"
+    "last_update": "2026-12-05T20:22:41Z"
   },
   "7fa24002bf6357a0409a54840fbf19dd": {
     "id": "7fa24002bf6357a0409a54840fbf19dd",
@@ -29277,7 +29277,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-05T19:51:30Z"
+    "last_update": "2026-12-05T20:22:41Z"
   },
   "7761c18707dc6cc4962a54436157af8c": {
     "id": "7761c18707dc6cc4962a54436157af8c",
@@ -29297,7 +29297,7 @@
         "score": "74"
       }
     ],
-    "last_update": "2026-12-05T19:51:30Z"
+    "last_update": "2026-12-05T20:22:41Z"
   },
   "a72636545ee57f9eb3fe16f491364d80": {
     "id": "a72636545ee57f9eb3fe16f491364d80",
@@ -29317,7 +29317,7 @@
         "score": "71"
       }
     ],
-    "last_update": "2026-12-05T19:51:30Z"
+    "last_update": "2026-12-05T20:22:41Z"
   },
   "8f82484f2d1c3a7ddd5e0412b9244b1e": {
     "id": "8f82484f2d1c3a7ddd5e0412b9244b1e",
@@ -29337,6 +29337,186 @@
         "score": "65"
       }
     ],
-    "last_update": "2026-12-05T19:51:30Z"
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "bc31df773931608bc79e8740bc260d5d": {
+    "id": "bc31df773931608bc79e8740bc260d5d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T17:30:00Z",
+    "completed": true,
+    "home_team": "St. Bonaventure Bonnies",
+    "away_team": "Florida Atlantic Owls",
+    "scores": [
+      {
+        "name": "St. Bonaventure Bonnies",
+        "score": "77"
+      },
+      {
+        "name": "Florida Atlantic Owls",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "b2080ebe23e2e1954d8d2abfb49c2c5b": {
+    "id": "b2080ebe23e2e1954d8d2abfb49c2c5b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T18:00:00Z",
+    "completed": true,
+    "home_team": "Kentucky Wildcats",
+    "away_team": "Appalachian St Mountaineers",
+    "scores": [
+      {
+        "name": "Kentucky Wildcats",
+        "score": "76"
+      },
+      {
+        "name": "Appalachian St Mountaineers",
+        "score": "65"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "e18d658ab1e704950a8169360ba23171": {
+    "id": "e18d658ab1e704950a8169360ba23171",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T18:00:00Z",
+    "completed": true,
+    "home_team": "Gardner-Webb Bulldogs",
+    "away_team": "Queens University Royals",
+    "scores": [
+      {
+        "name": "Gardner-Webb Bulldogs",
+        "score": "75"
+      },
+      {
+        "name": "Queens University Royals",
+        "score": "86"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "fe8c88ca0257cd8a55ec8187fdf1f79c": {
+    "id": "fe8c88ca0257cd8a55ec8187fdf1f79c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T18:00:00Z",
+    "completed": true,
+    "home_team": "Stonehill Skyhawks",
+    "away_team": "Holy Cross Crusaders",
+    "scores": [
+      {
+        "name": "Stonehill Skyhawks",
+        "score": "70"
+      },
+      {
+        "name": "Holy Cross Crusaders",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "7745881dbb22dfc3ee2fbb4f90f0adfd": {
+    "id": "7745881dbb22dfc3ee2fbb4f90f0adfd",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T18:02:18Z",
+    "completed": true,
+    "home_team": "Western Carolina Catamounts",
+    "away_team": "The Citadel Bulldogs",
+    "scores": [
+      {
+        "name": "Western Carolina Catamounts",
+        "score": "69"
+      },
+      {
+        "name": "The Citadel Bulldogs",
+        "score": "48"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "388a0a7286cf44bd8130c68303ad9c64": {
+    "id": "388a0a7286cf44bd8130c68303ad9c64",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T18:03:02Z",
+    "completed": true,
+    "home_team": "Creighton Bluejays",
+    "away_team": "Nebraska Cornhuskers",
+    "scores": [
+      {
+        "name": "Creighton Bluejays",
+        "score": "73"
+      },
+      {
+        "name": "Nebraska Cornhuskers",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "9eb5d6199808c422e7ce1ef400f3a393": {
+    "id": "9eb5d6199808c422e7ce1ef400f3a393",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T18:03:05Z",
+    "completed": true,
+    "home_team": "Detroit Mercy Titans",
+    "away_team": "Northern Kentucky Norse",
+    "scores": [
+      {
+        "name": "Detroit Mercy Titans",
+        "score": "63"
+      },
+      {
+        "name": "Northern Kentucky Norse",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "e1b19a0a2a77631c3f113ffa53b107bb": {
+    "id": "e1b19a0a2a77631c3f113ffa53b107bb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T18:04:10Z",
+    "completed": true,
+    "home_team": "VMI Keydets",
+    "away_team": "East Tennessee St Buccaneers",
+    "scores": [
+      {
+        "name": "VMI Keydets",
+        "score": "68"
+      },
+      {
+        "name": "East Tennessee St Buccaneers",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
+  },
+  "2b26f11ddd1b81783c66f5014d244e08": {
+    "id": "2b26f11ddd1b81783c66f5014d244e08",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-05T18:04:36Z",
+    "completed": true,
+    "home_team": "Robert Morris Colonials",
+    "away_team": "Youngstown St Penguins",
+    "scores": [
+      {
+        "name": "Robert Morris Colonials",
+        "score": "59"
+      },
+      {
+        "name": "Youngstown St Penguins",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-05T20:22:41Z"
   }
 }
