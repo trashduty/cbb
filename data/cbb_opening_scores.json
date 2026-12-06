@@ -31477,7 +31477,7 @@
         "score": "47"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "f8a71d5801366319c4dd8c9d503b4d54": {
     "id": "f8a71d5801366319c4dd8c9d503b4d54",
@@ -31497,7 +31497,7 @@
         "score": "66"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "857c3e3930eaf7917efdef34c44179a6": {
     "id": "857c3e3930eaf7917efdef34c44179a6",
@@ -31517,7 +31517,7 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "9143ed0ed24c2e0267b660cffb46333c": {
     "id": "9143ed0ed24c2e0267b660cffb46333c",
@@ -31537,7 +31537,7 @@
         "score": "40"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "edc532db4ca75d818e678db72499f3d0": {
     "id": "edc532db4ca75d818e678db72499f3d0",
@@ -31557,7 +31557,7 @@
         "score": "58"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "c9ee589895d08ed3607c5f9efb6e44d2": {
     "id": "c9ee589895d08ed3607c5f9efb6e44d2",
@@ -31577,7 +31577,7 @@
         "score": "88"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "b82b49f3ddf78f866f101cfee694f979": {
     "id": "b82b49f3ddf78f866f101cfee694f979",
@@ -31597,7 +31597,7 @@
         "score": "65"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "0024754b5ee1f3f045f3cd266b6d39e3": {
     "id": "0024754b5ee1f3f045f3cd266b6d39e3",
@@ -31617,7 +31617,7 @@
         "score": "60"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "2a015c62f05c76ed7bc6f48f170e1243": {
     "id": "2a015c62f05c76ed7bc6f48f170e1243",
@@ -31637,7 +31637,7 @@
         "score": "55"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "47a2cbe2f72d31e2da1a4e76f588ff16": {
     "id": "47a2cbe2f72d31e2da1a4e76f588ff16",
@@ -31657,7 +31657,7 @@
         "score": "68"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
   },
   "dcbcff1b91fd52ab0391c8f6c6a91116": {
     "id": "dcbcff1b91fd52ab0391c8f6c6a91116",
@@ -31677,6 +31677,166 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-12-06T20:51:20Z"
+    "last_update": "2026-12-06T21:22:20Z"
+  },
+  "ac16ffa6bff52bd529f9d5792a27fd14": {
+    "id": "ac16ffa6bff52bd529f9d5792a27fd14",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T19:00:00Z",
+    "completed": true,
+    "home_team": "Saint Peter's Peacocks",
+    "away_team": "Sacred Heart Pioneers",
+    "scores": [
+      {
+        "name": "Saint Peter's Peacocks",
+        "score": "79"
+      },
+      {
+        "name": "Sacred Heart Pioneers",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-06T21:22:20Z"
+  },
+  "cb0b72aa293d8985b647283247506463": {
+    "id": "cb0b72aa293d8985b647283247506463",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T19:02:06Z",
+    "completed": true,
+    "home_team": "Saint Louis Billikens",
+    "away_team": "SE Missouri St Redhawks",
+    "scores": [
+      {
+        "name": "Saint Louis Billikens",
+        "score": "98"
+      },
+      {
+        "name": "SE Missouri St Redhawks",
+        "score": "73"
+      }
+    ],
+    "last_update": "2026-12-06T21:22:20Z"
+  },
+  "d65fd402a9a5b279cb13ce0d1890813e": {
+    "id": "d65fd402a9a5b279cb13ce0d1890813e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T19:02:30Z",
+    "completed": true,
+    "home_team": "Tulane Green Wave",
+    "away_team": "Louisiana Ragin' Cajuns",
+    "scores": [
+      {
+        "name": "Tulane Green Wave",
+        "score": "73"
+      },
+      {
+        "name": "Louisiana Ragin' Cajuns",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-06T21:22:20Z"
+  },
+  "27940e199d73af565d433a10671cf0a3": {
+    "id": "27940e199d73af565d433a10671cf0a3",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T19:02:35Z",
+    "completed": true,
+    "home_team": "Charleston Cougars",
+    "away_team": "Davidson Wildcats",
+    "scores": [
+      {
+        "name": "Charleston Cougars",
+        "score": "79"
+      },
+      {
+        "name": "Davidson Wildcats",
+        "score": "98"
+      }
+    ],
+    "last_update": "2026-12-06T21:22:20Z"
+  },
+  "9198417dd7472b014f6fce53360329da": {
+    "id": "9198417dd7472b014f6fce53360329da",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T19:02:42Z",
+    "completed": true,
+    "home_team": "Quinnipiac Bobcats",
+    "away_team": "Siena Saints",
+    "scores": [
+      {
+        "name": "Quinnipiac Bobcats",
+        "score": "78"
+      },
+      {
+        "name": "Siena Saints",
+        "score": "99"
+      }
+    ],
+    "last_update": "2026-12-06T21:22:20Z"
+  },
+  "9aca3fa532dc9c563c98ec68823093fe": {
+    "id": "9aca3fa532dc9c563c98ec68823093fe",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T19:02:44Z",
+    "completed": true,
+    "home_team": "Niagara Purple Eagles",
+    "away_team": "Rider Broncs",
+    "scores": [
+      {
+        "name": "Niagara Purple Eagles",
+        "score": "80"
+      },
+      {
+        "name": "Rider Broncs",
+        "score": "75"
+      }
+    ],
+    "last_update": "2026-12-06T21:22:20Z"
+  },
+  "f5f68fe63494b40b85ff3e620fb7b39a": {
+    "id": "f5f68fe63494b40b85ff3e620fb7b39a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T19:02:49Z",
+    "completed": true,
+    "home_team": "Charlotte 49ers",
+    "away_team": "North Alabama Lions",
+    "scores": [
+      {
+        "name": "Charlotte 49ers",
+        "score": "89"
+      },
+      {
+        "name": "North Alabama Lions",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-06T21:22:20Z"
+  },
+  "cd67126739aba270c411f512e4e082cb": {
+    "id": "cd67126739aba270c411f512e4e082cb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T19:04:38Z",
+    "completed": true,
+    "home_team": "Air Force Falcons",
+    "away_team": "Navy Midshipmen",
+    "scores": [
+      {
+        "name": "Air Force Falcons",
+        "score": "88"
+      },
+      {
+        "name": "Navy Midshipmen",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-06T21:22:20Z"
   }
 }
