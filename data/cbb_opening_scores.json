@@ -31458,5 +31458,25 @@
       }
     ],
     "last_update": "2026-12-06T16:55:16Z"
+  },
+  "04ea0ab9dd24fdf145e0a234814430f2": {
+    "id": "04ea0ab9dd24fdf145e0a234814430f2",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T17:00:00Z",
+    "completed": true,
+    "home_team": "Florida Gators",
+    "away_team": "Vermont Catamounts",
+    "scores": [
+      {
+        "name": "Florida Gators",
+        "score": "87"
+      },
+      {
+        "name": "Vermont Catamounts",
+        "score": "47"
+      }
+    ],
+    "last_update": "2026-12-06T18:51:05Z"
   }
 }
