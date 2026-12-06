@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T20:22:43.915497+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-06T20:33:03.552434+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -14,7 +14,7 @@
       "wins": 559,
       "losses": 501,
       "pushes": 4,
-      "pending": 72,
+      "pending": 73,
       "win_rate": 0.5273584905660378,
       "profit_units": 8.655079300850606
     },
@@ -34,7 +34,7 @@
       "wins": 164,
       "losses": 140,
       "pushes": 2,
-      "pending": 21,
+      "pending": 22,
       "win_rate": 0.5394736842105263,
       "profit_units": 8.646737751583693
     },
@@ -159,7 +159,7 @@
       "profit_units": -16.883411482550144
     }
   ],
-  "snapshots": 9556,
+  "snapshots": 9560,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -89674,6 +89674,36 @@
       "spread_consensus": "",
       "total_consensus": "Yes",
       "total_consensus_source": "capture",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "777ecaf63663d49847d1f3d1",
+      "event_id": "f7ec0efcf5d69952991e0e2c88c604d5",
+      "game": "Ole Miss Rebels vs. William & Mary Tribe",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "William & Mary Tribe",
+      "commence_time": "2026-12-08T01:00:00+00:00",
+      "game_date_et": "2026-12-07",
+      "captured_at": "2026-12-06T20:33:03.552434+00:00",
+      "book": "theScore Bet",
+      "bet_type": "Spread",
+      "selection": "William & Mary Tribe",
+      "line": 24.5,
+      "odds": -115.0,
+      "model_prediction": 23.0,
+      "probability": 0.547999242711806,
+      "implied_probability": 0.5348837209302325,
+      "edge": 0.013115521781573491,
+      "edge_tier": "1\u20132.9%",
+      "eligible": "yes",
+      "spread_consensus": "No",
+      "total_consensus": "",
+      "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
