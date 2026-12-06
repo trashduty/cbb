@@ -31477,7 +31477,7 @@
         "score": "47"
       }
     ],
-    "last_update": "2026-12-06T19:22:08Z"
+    "last_update": "2026-12-06T20:22:27Z"
   },
   "f8a71d5801366319c4dd8c9d503b4d54": {
     "id": "f8a71d5801366319c4dd8c9d503b4d54",
@@ -31497,7 +31497,7 @@
         "score": "66"
       }
     ],
-    "last_update": "2026-12-06T19:22:08Z"
+    "last_update": "2026-12-06T20:22:27Z"
   },
   "857c3e3930eaf7917efdef34c44179a6": {
     "id": "857c3e3930eaf7917efdef34c44179a6",
@@ -31517,6 +31517,166 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-06T19:22:08Z"
+    "last_update": "2026-12-06T20:22:27Z"
+  },
+  "9143ed0ed24c2e0267b660cffb46333c": {
+    "id": "9143ed0ed24c2e0267b660cffb46333c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T18:01:16Z",
+    "completed": true,
+    "home_team": "Clemson Tigers",
+    "away_team": "Le Moyne Dolphins",
+    "scores": [
+      {
+        "name": "Clemson Tigers",
+        "score": "64"
+      },
+      {
+        "name": "Le Moyne Dolphins",
+        "score": "40"
+      }
+    ],
+    "last_update": "2026-12-06T20:22:27Z"
+  },
+  "edc532db4ca75d818e678db72499f3d0": {
+    "id": "edc532db4ca75d818e678db72499f3d0",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T18:01:17Z",
+    "completed": true,
+    "home_team": "UCF Knights",
+    "away_team": "American Eagles",
+    "scores": [
+      {
+        "name": "UCF Knights",
+        "score": "86"
+      },
+      {
+        "name": "American Eagles",
+        "score": "58"
+      }
+    ],
+    "last_update": "2026-12-06T20:22:27Z"
+  },
+  "c9ee589895d08ed3607c5f9efb6e44d2": {
+    "id": "c9ee589895d08ed3607c5f9efb6e44d2",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T18:01:55Z",
+    "completed": true,
+    "home_team": "Massachusetts Minutemen",
+    "away_team": "Wake Forest Demon Deacons",
+    "scores": [
+      {
+        "name": "Massachusetts Minutemen",
+        "score": "59"
+      },
+      {
+        "name": "Wake Forest Demon Deacons",
+        "score": "88"
+      }
+    ],
+    "last_update": "2026-12-06T20:22:27Z"
+  },
+  "b82b49f3ddf78f866f101cfee694f979": {
+    "id": "b82b49f3ddf78f866f101cfee694f979",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T18:02:17Z",
+    "completed": true,
+    "home_team": "Indiana St Sycamores",
+    "away_team": "Southern Indiana Screaming Eagles",
+    "scores": [
+      {
+        "name": "Indiana St Sycamores",
+        "score": "64"
+      },
+      {
+        "name": "Southern Indiana Screaming Eagles",
+        "score": "65"
+      }
+    ],
+    "last_update": "2026-12-06T20:22:27Z"
+  },
+  "0024754b5ee1f3f045f3cd266b6d39e3": {
+    "id": "0024754b5ee1f3f045f3cd266b6d39e3",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T18:02:27Z",
+    "completed": true,
+    "home_team": "Merrimack Warriors",
+    "away_team": "Fairfield Stags",
+    "scores": [
+      {
+        "name": "Merrimack Warriors",
+        "score": "67"
+      },
+      {
+        "name": "Fairfield Stags",
+        "score": "60"
+      }
+    ],
+    "last_update": "2026-12-06T20:22:27Z"
+  },
+  "2a015c62f05c76ed7bc6f48f170e1243": {
+    "id": "2a015c62f05c76ed7bc6f48f170e1243",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T18:02:44Z",
+    "completed": true,
+    "home_team": "Iona Gaels",
+    "away_team": "Marist Red Foxes",
+    "scores": [
+      {
+        "name": "Iona Gaels",
+        "score": "57"
+      },
+      {
+        "name": "Marist Red Foxes",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-06T20:22:27Z"
+  },
+  "47a2cbe2f72d31e2da1a4e76f588ff16": {
+    "id": "47a2cbe2f72d31e2da1a4e76f588ff16",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T18:03:21Z",
+    "completed": true,
+    "home_team": "Canisius Golden Griffins",
+    "away_team": "Mt. St. Mary's Mountaineers",
+    "scores": [
+      {
+        "name": "Canisius Golden Griffins",
+        "score": "65"
+      },
+      {
+        "name": "Mt. St. Mary's Mountaineers",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-06T20:22:27Z"
+  },
+  "dcbcff1b91fd52ab0391c8f6c6a91116": {
+    "id": "dcbcff1b91fd52ab0391c8f6c6a91116",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T18:05:00Z",
+    "completed": true,
+    "home_team": "Northeastern Huskies",
+    "away_team": "Princeton Tigers",
+    "scores": [
+      {
+        "name": "Northeastern Huskies",
+        "score": "77"
+      },
+      {
+        "name": "Princeton Tigers",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-12-06T20:22:27Z"
   }
 }
