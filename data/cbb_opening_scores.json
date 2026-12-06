@@ -31477,6 +31477,46 @@
         "score": "47"
       }
     ],
-    "last_update": "2026-12-06T18:51:05Z"
+    "last_update": "2026-12-06T19:22:08Z"
+  },
+  "f8a71d5801366319c4dd8c9d503b4d54": {
+    "id": "f8a71d5801366319c4dd8c9d503b4d54",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T17:01:16Z",
+    "completed": true,
+    "home_team": "Ohio State Buckeyes",
+    "away_team": "Maryland Terrapins",
+    "scores": [
+      {
+        "name": "Ohio State Buckeyes",
+        "score": "65"
+      },
+      {
+        "name": "Maryland Terrapins",
+        "score": "66"
+      }
+    ],
+    "last_update": "2026-12-06T19:22:08Z"
+  },
+  "857c3e3930eaf7917efdef34c44179a6": {
+    "id": "857c3e3930eaf7917efdef34c44179a6",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-06T17:01:19Z",
+    "completed": true,
+    "home_team": "South Carolina Gamecocks",
+    "away_team": "Tenn-Martin Skyhawks",
+    "scores": [
+      {
+        "name": "South Carolina Gamecocks",
+        "score": "64"
+      },
+      {
+        "name": "Tenn-Martin Skyhawks",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-06T19:22:08Z"
   }
 }
