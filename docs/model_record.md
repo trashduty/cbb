@@ -1,10 +1,10 @@
 # CBB Model Record
 
-**Last Updated:** December 05, 2026 at 08:34 PM ET
+**Last Updated:** December 05, 2026 at 09:05 PM ET
 
-**Season Record Period:** 2025-11-04 to 2026-12-05
+**Season Record Period:** 2025-11-04 to 2026-12-06
 
-**Total Games Graded:** 5480 games (10960 team-rows)
+**Total Games Graded:** 5483 games (10966 team-rows)
 
 ---
 
@@ -18,9 +18,9 @@ The opening edge is calculated when a game first appears in our system, comparin
 |-----------|--------|----------|----------------|
 | 0-1.9% | 590-554 | 51.6% | -17.69 |
 | 2-3.9% | 160-204 | 44.0% | -58.56 |
-| 4-5.9% | 80-68 | 54.1% | +4.72 |
+| 4-5.9% | 81-68 | 54.4% | +5.63 |
 | 6%+ | 22-29 | 43.1% | -9.00 |
-| **Total** | **852-855** | **49.9%** | **-80.53** |
+| **Total** | **853-855** | **49.9%** | **-79.62** |
 
 ### Spread Bets - Consensus Only
 
@@ -37,30 +37,30 @@ The opening edge is calculated when a game first appears in our system, comparin
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
 | 0-1.9% | 445-703 | 38.8% | -298.50 |
-| 2-3.9% | 116-160 | 42.0% | -54.56 |
+| 2-3.9% | 116-161 | 41.9% | -55.56 |
 | 4-5.9% | 26-46 | 36.1% | -22.37 |
 | 6%+ | 10-27 | 27.0% | -17.91 |
-| **Total** | **597-936** | **38.9%** | **-393.34** |
+| **Total** | **597-937** | **38.9%** | **-394.34** |
 
 ### Moneyline Bets - Consensus Only
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
 | 0-1.9% | 260-413 | 38.6% | -176.66 |
-| 2-3.9% | 60-82 | 42.3% | -27.46 |
+| 2-3.9% | 60-83 | 42.0% | -28.46 |
 | 4-5.9% | 10-19 | 34.5% | -9.91 |
 | 6%+ | 5-20 | 20.0% | -15.46 |
-| **Total** | **335-534** | **38.6%** | **-229.49** |
+| **Total** | **335-535** | **38.5%** | **-230.49** |
 
 ### Over Bets - All
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 202-236 | 46.1% | -52.38 |
+| 0-1.9% | 204-236 | 46.4% | -50.56 |
 | 2-3.9% | 18-16 | 52.9% | +0.36 |
 | 4-5.9% | 4-0 | 100.0% | +3.64 |
 | 6%+ | 8-2 | 80.0% | +5.27 |
-| **Total** | **232-254** | **47.7%** | **-43.11** |
+| **Total** | **234-254** | **48.0%** | **-41.29** |
 
 ### Over Bets - Consensus Only
 
@@ -102,35 +102,35 @@ Performance of each individual predictive model, calculated across all games reg
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 4982-4812 | 50.9% | -283.36 |
-| Bart Torvik | 3785-3838 | 49.7% | -397.43 |
-| Evan Miya | 5141-5447 | 48.6% | -773.83 |
+| KenPom | 4986-4814 | 50.9% | -281.73 |
+| Bart Torvik | 3791-3838 | 49.7% | -391.98 |
+| Evan Miya | 5145-5449 | 48.6% | -772.19 |
 | Haslametrics | 3844-4010 | 48.9% | -515.80 |
 
 ### Individual Model Performance - Moneyline Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 6998-3118 | 69.2% | +3243.18 |
-| Bart Torvik | 5552-2388 | 69.9% | +2658.77 |
-| Evan Miya | 7534-3424 | 68.8% | +3424.41 |
+| KenPom | 7004-3118 | 69.2% | +3248.64 |
+| Bart Torvik | 5558-2388 | 69.9% | +2664.22 |
+| Evan Miya | 7540-3424 | 68.8% | +3429.86 |
 
 ### Individual Model Performance - Over Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 4774-4974 | 49.0% | -634.43 |
-| Bart Torvik | 3704-3868 | 48.9% | -501.06 |
-| Evan Miya | 5156-5382 | 48.9% | -695.20 |
+| KenPom | 4776-4978 | 49.0% | -636.62 |
+| Bart Torvik | 3706-3872 | 48.9% | -503.25 |
+| Evan Miya | 5158-5386 | 48.9% | -697.38 |
 | Haslametrics | 3854-3978 | 49.2% | -474.71 |
 
 ### Individual Model Performance - Under Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 4974-4774 | 51.0% | -252.63 |
-| Bart Torvik | 3868-3704 | 51.1% | -187.99 |
-| Evan Miya | 5382-5156 | 51.1% | -263.76 |
+| KenPom | 4978-4776 | 51.0% | -251.00 |
+| Bart Torvik | 3872-3706 | 51.1% | -186.35 |
+| Evan Miya | 5386-5158 | 51.1% | -262.13 |
 | Haslametrics | 3978-3854 | 50.8% | -238.00 |
 
 ---
