@@ -32157,7 +32157,7 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "876318ad8ea8796a9008b8d2da635c7d": {
     "id": "876318ad8ea8796a9008b8d2da635c7d",
@@ -32177,7 +32177,7 @@
         "score": "74"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "de9ed11fb8698d10e806fb10858a5b7e": {
     "id": "de9ed11fb8698d10e806fb10858a5b7e",
@@ -32197,7 +32197,7 @@
         "score": "88"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "193bbfbe065a4824565bc1c1bcce5450": {
     "id": "193bbfbe065a4824565bc1c1bcce5450",
@@ -32217,7 +32217,7 @@
         "score": "91"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "23e4cc35a26caa465383277d83270926": {
     "id": "23e4cc35a26caa465383277d83270926",
@@ -32237,7 +32237,7 @@
         "score": "82"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "5cd3a4998e557df614e77d977783306e": {
     "id": "5cd3a4998e557df614e77d977783306e",
@@ -32257,7 +32257,7 @@
         "score": "33"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "de448c5be050e1d5b535f85ec5e00c58": {
     "id": "de448c5be050e1d5b535f85ec5e00c58",
@@ -32277,7 +32277,7 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "4954a86f1ab3bf47807680c44f4e4e28": {
     "id": "4954a86f1ab3bf47807680c44f4e4e28",
@@ -32297,7 +32297,7 @@
         "score": "77"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "cef70db873bd2fe3dfc718fde3063e2c": {
     "id": "cef70db873bd2fe3dfc718fde3063e2c",
@@ -32317,7 +32317,7 @@
         "score": "89"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "5b32725c4fde9ebceda358187694085e": {
     "id": "5b32725c4fde9ebceda358187694085e",
@@ -32337,7 +32337,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "4fb2738f150f4323a6a79052ddacebed": {
     "id": "4fb2738f150f4323a6a79052ddacebed",
@@ -32357,7 +32357,7 @@
         "score": "86"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
   },
   "6bba72706477961301f1266ebd9b93ec": {
     "id": "6bba72706477961301f1266ebd9b93ec",
@@ -32377,6 +32377,26 @@
         "score": "64"
       }
     ],
-    "last_update": "2026-12-08T02:51:21Z"
+    "last_update": "2026-12-08T03:26:18Z"
+  },
+  "f7ec0efcf5d69952991e0e2c88c604d5": {
+    "id": "f7ec0efcf5d69952991e0e2c88c604d5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T01:01:37Z",
+    "completed": true,
+    "home_team": "Ole Miss Rebels",
+    "away_team": "William & Mary Tribe",
+    "scores": [
+      {
+        "name": "Ole Miss Rebels",
+        "score": "93"
+      },
+      {
+        "name": "William & Mary Tribe",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-12-08T03:26:18Z"
   }
 }
