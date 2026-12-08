@@ -32138,5 +32138,165 @@
       }
     ],
     "last_update": "2026-12-07T08:28:54Z"
+  },
+  "2f275c75414426ed5db5720c268f58fc": {
+    "id": "2f275c75414426ed5db5720c268f58fc",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T00:00:00Z",
+    "completed": true,
+    "home_team": "Mississippi St Bulldogs",
+    "away_team": "Alabama A&M Bulldogs",
+    "scores": [
+      {
+        "name": "Mississippi St Bulldogs",
+        "score": "89"
+      },
+      {
+        "name": "Alabama A&M Bulldogs",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-08T02:27:22Z"
+  },
+  "876318ad8ea8796a9008b8d2da635c7d": {
+    "id": "876318ad8ea8796a9008b8d2da635c7d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T00:00:00Z",
+    "completed": true,
+    "home_team": "Lamar Cardinals",
+    "away_team": "East Texas A&M Lions",
+    "scores": [
+      {
+        "name": "Lamar Cardinals",
+        "score": "90"
+      },
+      {
+        "name": "East Texas A&M Lions",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-08T02:27:22Z"
+  },
+  "de9ed11fb8698d10e806fb10858a5b7e": {
+    "id": "de9ed11fb8698d10e806fb10858a5b7e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T00:00:00Z",
+    "completed": true,
+    "home_team": "Fordham Rams",
+    "away_team": "Fairleigh Dickinson Knights",
+    "scores": [
+      {
+        "name": "Fordham Rams",
+        "score": "89"
+      },
+      {
+        "name": "Fairleigh Dickinson Knights",
+        "score": "88"
+      }
+    ],
+    "last_update": "2026-12-08T02:27:22Z"
+  },
+  "193bbfbe065a4824565bc1c1bcce5450": {
+    "id": "193bbfbe065a4824565bc1c1bcce5450",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T00:00:00Z",
+    "completed": true,
+    "home_team": "Iowa Hawkeyes",
+    "away_team": "Indiana Hoosiers",
+    "scores": [
+      {
+        "name": "Iowa Hawkeyes",
+        "score": "71"
+      },
+      {
+        "name": "Indiana Hoosiers",
+        "score": "91"
+      }
+    ],
+    "last_update": "2026-12-08T02:27:22Z"
+  },
+  "23e4cc35a26caa465383277d83270926": {
+    "id": "23e4cc35a26caa465383277d83270926",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T00:00:00Z",
+    "completed": true,
+    "home_team": "Lafayette Leopards",
+    "away_team": "Pennsylvania Quakers",
+    "scores": [
+      {
+        "name": "Lafayette Leopards",
+        "score": "75"
+      },
+      {
+        "name": "Pennsylvania Quakers",
+        "score": "82"
+      }
+    ],
+    "last_update": "2026-12-08T02:27:22Z"
+  },
+  "5cd3a4998e557df614e77d977783306e": {
+    "id": "5cd3a4998e557df614e77d977783306e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T00:00:00Z",
+    "completed": true,
+    "home_team": "Seton Hall Pirates",
+    "away_team": "NJIT Highlanders",
+    "scores": [
+      {
+        "name": "Seton Hall Pirates",
+        "score": "70"
+      },
+      {
+        "name": "NJIT Highlanders",
+        "score": "33"
+      }
+    ],
+    "last_update": "2026-12-08T02:27:22Z"
+  },
+  "de448c5be050e1d5b535f85ec5e00c58": {
+    "id": "de448c5be050e1d5b535f85ec5e00c58",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T00:00:00Z",
+    "completed": true,
+    "home_team": "VCU Rams",
+    "away_team": "North Carolina Central Eagles",
+    "scores": [
+      {
+        "name": "VCU Rams",
+        "score": "93"
+      },
+      {
+        "name": "North Carolina Central Eagles",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-08T02:27:22Z"
+  },
+  "4954a86f1ab3bf47807680c44f4e4e28": {
+    "id": "4954a86f1ab3bf47807680c44f4e4e28",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T00:03:05Z",
+    "completed": true,
+    "home_team": "SE Louisiana Lions",
+    "away_team": "Houston Christian Huskies",
+    "scores": [
+      {
+        "name": "SE Louisiana Lions",
+        "score": "84"
+      },
+      {
+        "name": "Houston Christian Huskies",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-08T02:27:22Z"
   }
 }
