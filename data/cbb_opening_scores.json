@@ -33278,5 +33278,25 @@
       }
     ],
     "last_update": "2026-12-09T16:09:59Z"
+  },
+  "2e987172d5fe1b06b64ba89bdbb4cff2": {
+    "id": "2e987172d5fe1b06b64ba89bdbb4cff2",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T16:00:00Z",
+    "completed": true,
+    "home_team": "Sacred Heart Pioneers",
+    "away_team": "UMass Lowell River Hawks",
+    "scores": [
+      {
+        "name": "Sacred Heart Pioneers",
+        "score": "62"
+      },
+      {
+        "name": "UMass Lowell River Hawks",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-09T18:27:26Z"
   }
 }
