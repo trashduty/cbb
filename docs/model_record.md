@@ -1,10 +1,10 @@
 # CBB Model Record
 
-**Last Updated:** December 09, 2026 at 12:05 AM ET
+**Last Updated:** December 09, 2026 at 12:37 AM ET
 
 **Season Record Period:** 2025-11-04 to 2026-12-09
 
-**Total Games Graded:** 5601 games (11202 team-rows)
+**Total Games Graded:** 5602 games (11204 team-rows)
 
 ---
 
@@ -102,18 +102,18 @@ Performance of each individual predictive model, calculated across all games reg
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5092-4934 | 50.8% | -305.37 |
-| Bart Torvik | 3899-3951 | 49.7% | -406.81 |
-| Evan Miya | 5257-5567 | 48.6% | -788.39 |
+| KenPom | 5094-4934 | 50.8% | -303.55 |
+| Bart Torvik | 3901-3951 | 49.7% | -404.99 |
+| Evan Miya | 5259-5567 | 48.6% | -786.57 |
 | Haslametrics | 3854-4034 | 48.9% | -530.71 |
 
 ### Individual Model Performance - Moneyline Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 7179-3175 | 69.3% | +3350.71 |
-| Bart Torvik | 5739-2435 | 70.2% | +2781.75 |
-| Evan Miya | 7718-3482 | 68.9% | +3533.66 |
+| KenPom | 7181-3175 | 69.3% | +3352.53 |
+| Bart Torvik | 5741-2435 | 70.2% | +2783.57 |
+| Evan Miya | 7720-3482 | 68.9% | +3535.48 |
 
 ### Individual Model Performance - Over Bets
 
