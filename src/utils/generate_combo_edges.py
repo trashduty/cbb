@@ -23,6 +23,7 @@ import numpy as np
 import os
 import sys
 from datetime import datetime, timedelta
+from statistics import median
 import pytz
 
 # Define file paths
@@ -84,15 +85,14 @@ BEST_BOOK_COLUMNS = [
 ]
 
 
-def add_best_book_edges(frame, quotes, spread_lookup, total_lookup):
-    """CFB-style selection: highest model probability minus quote implied probability.
-
-    Quote lines, prices, and books always stay together. Missing lookup matches
-    are excluded, never replaced by consensus probabilities or assumed prices.
-    """
+def add_sportsbook_edges(frame, quotes, spread_lookup, total_lookup):
+    """Price individual quotes and select the market total and Best Book."""
     frame = frame.copy()
     for column in BEST_BOOK_COLUMNS:
         frame[column] = None if column.endswith(' Book') else np.nan
+    for column in ('market_total', 'Over Price', 'Under Price', 'Over Cover Probability',
+                   'Under Cover Probability', 'Over Total Edge', 'Under Total Edge'):
+        frame[column] = np.nan
 
     def number(value):
         try:
@@ -134,6 +134,7 @@ def add_best_book_edges(frame, quotes, spread_lookup, total_lookup):
         if len(teams) != 2:
             continue
         candidates = {market: [] for market in ('Spread', 'Moneyline', 'Over', 'Under')}
+        total_quotes = {'Over': [], 'Under': []}
         for quote in grouped.get((tuple(sorted(teams)), str(row.get('Game Time'))), []):
             market = quote['Market']
             if market in ('Spread', 'Moneyline') and quote['Team'] != row.get('Team'):
@@ -152,14 +153,37 @@ def add_best_book_edges(frame, quotes, spread_lookup, total_lookup):
                 probability = probabilities.get((number(row.get('spread_category')), half(line), half(row.get('average_total'))))
             else:
                 continue
-            if probability is None or not 0 <= probability <= 1:
-                continue
-            edge = probability - implied
+            has_probability = probability is not None and 0 <= probability <= 1
+            edge = probability - implied if has_probability else np.nan
             candidate = {'Book': str(quote['Bookmaker']), 'Line': line, 'Price': price,
                          'Probability': probability, 'Edge': edge}
+            if market in total_quotes and line == half(line):
+                total_quotes[market].append(candidate)
+            if not has_probability:
+                continue
             candidates[market].append(candidate)
             audit.append({'Game': row.get('Game'), 'Game Time': row.get('Game Time'),
                           'Team': row.get('Team'), 'Market': market, **candidate})
+
+        # As in CFB, use the line closest to the rounded median. The CBB table
+        # shows both sides, so use an Over and Under from the same book and line.
+        under_by_offer = {(quote['Book'], quote['Line']): quote for quote in total_quotes['Under']}
+        over_offers = total_quotes['Over']
+        paired_overs = [quote for quote in over_offers if (quote['Book'], quote['Line']) in under_by_offer]
+        if paired_overs:
+            median_total = half(median(quote['Line'] for quote in over_offers))
+            market_over = min(paired_overs, key=lambda quote: (
+                abs(quote['Line'] - median_total),
+                -quote['Edge'] if pd.notna(quote['Edge']) else np.inf,
+                quote['Book'],
+            ))
+            market_under = under_by_offer[market_over['Book'], market_over['Line']]
+            frame.at[index, 'market_total'] = market_over['Line']
+            for side, quote in (('Over', market_over), ('Under', market_under)):
+                frame.at[index, f'{side} Price'] = quote['Price']
+                frame.at[index, f'{side} Cover Probability'] = quote['Probability']
+                frame.at[index, f'{side} Total Edge'] = quote['Edge']
+
         for market, options in candidates.items():
             if not options:
                 continue
@@ -232,13 +256,6 @@ df['Moneyline Edge'] = df['Moneyline Win Probability'] - ml_implied
 
 
 
-# Save original CBB totals values to back-calculate implied probs later
-# (Over/Under Price columns are not in CBB_Output.csv)
-df['Over Cover Probability_orig'] = df['Over Cover Probability']
-df['Under Cover Probability_orig'] = df['Under Cover Probability']
-df['Over Total Edge_orig'] = df['Over Total Edge']
-df['Under Total Edge_orig'] = df['Under Total Edge']
-
 # ============================================================
 # 3. TOTALS: weighted KP/EM/BT, non-regressed lookup
 # ============================================================
@@ -253,55 +270,18 @@ df['average_total'] = (df['model_total'] * 2).round() / 2
 try:
     totals_lookup_df = pd.read_csv(totals_lookup_path)
     print(f"Loaded totals lookup table")
-
-    df = df.drop_duplicates(subset=['Game', 'Team'], keep='first')
-    df['market_total_rounded'] = (df['market_total'] * 2).round() / 2
-
-    df = df.merge(
-        totals_lookup_df,
-        left_on=['spread_category', 'market_total_rounded', 'average_total'],
-        right_on=['spread_category', 'market_total', 'model_total'],
-        how='left',
-        suffixes=('', '_lookup')
-    )
-
-    df['Over Cover Probability'] = df['over_prob']
-    df['Under Cover Probability'] = df['under_prob']
-
-    # Over/Under edges: cover_prob - implied_prob
-    # Back-calculate the actual implied probs from CBB_Output's existing data
-    # (Over Price / Under Price are not in CBB_Output.csv, but implied_prob = cover_prob - edge)
-    df['over_implied_prob'] = df['Over Cover Probability_orig'] - df['Over Total Edge_orig']
-    df['under_implied_prob'] = df['Under Cover Probability_orig'] - df['Under Total Edge_orig']
-    # Fall back to -110 default if CBB values were missing
-    df['over_implied_prob'] = df['over_implied_prob'].fillna(SPREAD_IMPLIED_DEFAULT)
-    df['under_implied_prob'] = df['under_implied_prob'].fillna(SPREAD_IMPLIED_DEFAULT)
-
-    df['Over Total Edge'] = df['Over Cover Probability'] - df['over_implied_prob']
-    df['Under Total Edge'] = df['Under Cover Probability'] - df['under_implied_prob']
-
-    # Clean up lookup columns
-    df.drop(columns=['market_total_rounded', 'market_total_lookup', 'model_total_lookup',
-                     'over_prob', 'under_prob', 'over_implied_prob', 'under_implied_prob',
-                     'Over Cover Probability_orig', 'Under Cover Probability_orig',
-                     'Over Total Edge_orig', 'Under Total Edge_orig'],
-            inplace=True, errors='ignore')
-
-    print(f"  Over cover prob filled: {df['Over Cover Probability'].notna().sum()}/{len(df)}")
 except FileNotFoundError:
     print("WARNING: totals_lookup_combined.csv not found")
-    df['Over Cover Probability'] = np.nan
-    df['Under Cover Probability'] = np.nan
-    df['Over Total Edge'] = np.nan
-    df['Under Total Edge'] = np.nan
+    totals_lookup_df = None
 
 
 
-# Rank each actual quote by its model-based edge, as in the CFB pipeline.
+# Price the market total and rank actual quotes by their model-based edges.
 quote_path = os.path.join(project_root, 'data', 'sportsbook_quotes.csv')
 quotes = pd.read_csv(quote_path, keep_default_na=False) if os.path.exists(quote_path) else None
-df, best_book_audit = add_best_book_edges(
-    df, quotes, globals().get('spreads_lookup_df'), globals().get('totals_lookup_df')
+df, best_book_audit = add_sportsbook_edges(
+    df.drop_duplicates(subset=['Game', 'Game Time', 'Team'], keep='first'),
+    quotes, globals().get('spreads_lookup_df'), totals_lookup_df
 )
 os.makedirs(os.path.join(project_root, 'data'), exist_ok=True)
 best_book_audit.to_csv(os.path.join(project_root, 'data', 'combo_sportsbook_odds_audit.csv'), index=False)
