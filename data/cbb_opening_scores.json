@@ -32437,7 +32437,7 @@
         "score": "51"
       }
     ],
-    "last_update": "2026-12-09T01:51:24Z"
+    "last_update": "2026-12-09T02:27:11Z"
   },
   "38813e5056a9d0970a7efbe9b5cc31c6": {
     "id": "38813e5056a9d0970a7efbe9b5cc31c6",
@@ -32457,7 +32457,7 @@
         "score": "55"
       }
     ],
-    "last_update": "2026-12-09T01:51:24Z"
+    "last_update": "2026-12-09T02:27:11Z"
   },
   "6974607789fcebcbfe22cf64f4a714c4": {
     "id": "6974607789fcebcbfe22cf64f4a714c4",
@@ -32477,7 +32477,7 @@
         "score": "78"
       }
     ],
-    "last_update": "2026-12-09T01:51:24Z"
+    "last_update": "2026-12-09T02:27:11Z"
   },
   "80842b0894889d2aaf587c4bb1659d09": {
     "id": "80842b0894889d2aaf587c4bb1659d09",
@@ -32497,6 +32497,346 @@
         "score": "77"
       }
     ],
-    "last_update": "2026-12-09T01:51:24Z"
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "804d8d9b758a25982596f7cf322489a0": {
+    "id": "804d8d9b758a25982596f7cf322489a0",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Cornell Big Red",
+    "away_team": "Albany Great Danes",
+    "scores": [
+      {
+        "name": "Cornell Big Red",
+        "score": "89"
+      },
+      {
+        "name": "Albany Great Danes",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "6414ac25384cf8d91a640b09129909b0": {
+    "id": "6414ac25384cf8d91a640b09129909b0",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Virginia Cavaliers",
+    "away_team": "Bethune-Cookman Wildcats",
+    "scores": [
+      {
+        "name": "Virginia Cavaliers",
+        "score": "70"
+      },
+      {
+        "name": "Bethune-Cookman Wildcats",
+        "score": "42"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "107bec26608fca7567ff634da34eed5d": {
+    "id": "107bec26608fca7567ff634da34eed5d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Saint Joseph's Hawks",
+    "away_team": "Boston Univ. Terriers",
+    "scores": [
+      {
+        "name": "Saint Joseph's Hawks",
+        "score": "74"
+      },
+      {
+        "name": "Boston Univ. Terriers",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "b32a1e870eec103dd44f9175e1220aac": {
+    "id": "b32a1e870eec103dd44f9175e1220aac",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Syracuse Orange",
+    "away_team": "Colgate Raiders",
+    "scores": [
+      {
+        "name": "Syracuse Orange",
+        "score": "81"
+      },
+      {
+        "name": "Colgate Raiders",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "ccff338277b780f655e21df475c466bc": {
+    "id": "ccff338277b780f655e21df475c466bc",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Columbia Lions",
+    "away_team": "Hofstra Pride",
+    "scores": [
+      {
+        "name": "Columbia Lions",
+        "score": "59"
+      },
+      {
+        "name": "Hofstra Pride",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "cb136717769cf6fb40534320062e2c96": {
+    "id": "cb136717769cf6fb40534320062e2c96",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "East Tennessee St Buccaneers",
+    "away_team": "Presbyterian Blue Hose",
+    "scores": [
+      {
+        "name": "East Tennessee St Buccaneers",
+        "score": "88"
+      },
+      {
+        "name": "Presbyterian Blue Hose",
+        "score": "82"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "994a3e7cf4c791cfa319005e511c0b37": {
+    "id": "994a3e7cf4c791cfa319005e511c0b37",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Providence Friars",
+    "away_team": "Fairfield Stags",
+    "scores": [
+      {
+        "name": "Providence Friars",
+        "score": "93"
+      },
+      {
+        "name": "Fairfield Stags",
+        "score": "56"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "c8d7aa9b5e1377d860ceb54b77d41291": {
+    "id": "c8d7aa9b5e1377d860ceb54b77d41291",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "George Mason Patriots",
+    "away_team": "Morgan St Bears",
+    "scores": [
+      {
+        "name": "George Mason Patriots",
+        "score": "93"
+      },
+      {
+        "name": "Morgan St Bears",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "b75badf6d9629ba4cca5359777adca6a": {
+    "id": "b75badf6d9629ba4cca5359777adca6a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Minnesota Golden Gophers",
+    "away_team": "Illinois Fighting Illini",
+    "scores": [
+      {
+        "name": "Minnesota Golden Gophers",
+        "score": "77"
+      },
+      {
+        "name": "Illinois Fighting Illini",
+        "score": "91"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "4765f429cd646b3f55db76009e78fa61": {
+    "id": "4765f429cd646b3f55db76009e78fa61",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Notre Dame Fighting Irish",
+    "away_team": "LIU Sharks",
+    "scores": [
+      {
+        "name": "Notre Dame Fighting Irish",
+        "score": "80"
+      },
+      {
+        "name": "LIU Sharks",
+        "score": "46"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "a183b41c19753c4c04fbd7383804828a": {
+    "id": "a183b41c19753c4c04fbd7383804828a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Monmouth Hawks",
+    "away_team": "La Salle Explorers",
+    "scores": [
+      {
+        "name": "Monmouth Hawks",
+        "score": "68"
+      },
+      {
+        "name": "La Salle Explorers",
+        "score": "73"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "8cb12c1507bfe9b7c1fbbddba8294517": {
+    "id": "8cb12c1507bfe9b7c1fbbddba8294517",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "Manhattan Jaspers",
+    "away_team": "Loyola (MD) Greyhounds",
+    "scores": [
+      {
+        "name": "Manhattan Jaspers",
+        "score": "74"
+      },
+      {
+        "name": "Loyola (MD) Greyhounds",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "08248a0286faf696ac6f82d3514b8e59": {
+    "id": "08248a0286faf696ac6f82d3514b8e59",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:00:00Z",
+    "completed": true,
+    "home_team": "UConn Huskies",
+    "away_team": "Miss Valley St Delta Devils",
+    "scores": [
+      {
+        "name": "UConn Huskies",
+        "score": "86"
+      },
+      {
+        "name": "Miss Valley St Delta Devils",
+        "score": "50"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "ef87f8a22c6819d00ff286ea9b1d2590": {
+    "id": "ef87f8a22c6819d00ff286ea9b1d2590",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:01:02Z",
+    "completed": true,
+    "home_team": "UAB Blazers",
+    "away_team": "Belmont Bruins",
+    "scores": [
+      {
+        "name": "UAB Blazers",
+        "score": "62"
+      },
+      {
+        "name": "Belmont Bruins",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "4e475e12e1a95b7aed5efff65df03cb7": {
+    "id": "4e475e12e1a95b7aed5efff65df03cb7",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:01:12Z",
+    "completed": true,
+    "home_team": "Wake Forest Demon Deacons",
+    "away_team": "Hampton Pirates",
+    "scores": [
+      {
+        "name": "Wake Forest Demon Deacons",
+        "score": "106"
+      },
+      {
+        "name": "Hampton Pirates",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "897b902795b2d0e6c6d98a511f6c4eb5": {
+    "id": "897b902795b2d0e6c6d98a511f6c4eb5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:03:29Z",
+    "completed": true,
+    "home_team": "Ball State Cardinals",
+    "away_team": "Evansville Purple Aces",
+    "scores": [
+      {
+        "name": "Ball State Cardinals",
+        "score": "67"
+      },
+      {
+        "name": "Evansville Purple Aces",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
+  },
+  "39edc4f5872e7b3950f2bc274630e348": {
+    "id": "39edc4f5872e7b3950f2bc274630e348",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T00:31:31Z",
+    "completed": true,
+    "home_team": "Kentucky Wildcats",
+    "away_team": "Bryant Bulldogs",
+    "scores": [
+      {
+        "name": "Kentucky Wildcats",
+        "score": "75"
+      },
+      {
+        "name": "Bryant Bulldogs",
+        "score": "42"
+      }
+    ],
+    "last_update": "2026-12-09T02:27:11Z"
   }
 }
