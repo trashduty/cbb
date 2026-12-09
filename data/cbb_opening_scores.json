@@ -33297,7 +33297,7 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-09T22:52:14Z"
+    "last_update": "2026-12-09T23:23:48Z"
   },
   "c51ebd3b179f8da292ad92cd8d29249a": {
     "id": "c51ebd3b179f8da292ad92cd8d29249a",
@@ -33317,6 +33317,26 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-09T22:52:14Z"
+    "last_update": "2026-12-09T23:23:48Z"
+  },
+  "b03165875e9a8b34a96ea39f947b2548": {
+    "id": "b03165875e9a8b34a96ea39f947b2548",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T21:05:00Z",
+    "completed": true,
+    "home_team": "Sam Houston St Bearkats",
+    "away_team": "Denver Pioneers",
+    "scores": [
+      {
+        "name": "Denver Pioneers",
+        "score": "64"
+      },
+      {
+        "name": "Sam Houston St Bearkats",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-09T23:23:48Z"
   }
 }
