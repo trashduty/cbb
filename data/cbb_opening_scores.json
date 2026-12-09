@@ -32418,5 +32418,25 @@
       }
     ],
     "last_update": "2026-12-08T09:42:53Z"
+  },
+  "57abd0a5798d605b1221c7193a5d7953": {
+    "id": "57abd0a5798d605b1221c7193a5d7953",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T23:00:00Z",
+    "completed": true,
+    "home_team": "UMBC Retrievers",
+    "away_team": "Bucknell Bison",
+    "scores": [
+      {
+        "name": "UMBC Retrievers",
+        "score": "49"
+      },
+      {
+        "name": "Bucknell Bison",
+        "score": "51"
+      }
+    ],
+    "last_update": "2026-12-09T01:22:37Z"
   }
 }
