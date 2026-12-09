@@ -33297,6 +33297,26 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-09T20:52:26Z"
+    "last_update": "2026-12-09T21:24:46Z"
+  },
+  "c51ebd3b179f8da292ad92cd8d29249a": {
+    "id": "c51ebd3b179f8da292ad92cd8d29249a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T19:00:00Z",
+    "completed": true,
+    "home_team": "Weber State Wildcats",
+    "away_team": "Washington St Cougars",
+    "scores": [
+      {
+        "name": "Weber State Wildcats",
+        "score": "76"
+      },
+      {
+        "name": "Washington St Cougars",
+        "score": "75"
+      }
+    ],
+    "last_update": "2026-12-09T21:24:46Z"
   }
 }
