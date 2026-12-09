@@ -32437,6 +32437,66 @@
         "score": "51"
       }
     ],
-    "last_update": "2026-12-09T01:22:37Z"
+    "last_update": "2026-12-09T01:51:24Z"
+  },
+  "38813e5056a9d0970a7efbe9b5cc31c6": {
+    "id": "38813e5056a9d0970a7efbe9b5cc31c6",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T23:30:00Z",
+    "completed": true,
+    "home_team": "St. John's Red Storm",
+    "away_team": "Wagner Seahawks",
+    "scores": [
+      {
+        "name": "St. John's Red Storm",
+        "score": "85"
+      },
+      {
+        "name": "Wagner Seahawks",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-09T01:51:24Z"
+  },
+  "6974607789fcebcbfe22cf64f4a714c4": {
+    "id": "6974607789fcebcbfe22cf64f4a714c4",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T23:38:08Z",
+    "completed": true,
+    "home_team": "Houston Cougars",
+    "away_team": "Alabama Crimson Tide",
+    "scores": [
+      {
+        "name": "Houston Cougars",
+        "score": "84"
+      },
+      {
+        "name": "Alabama Crimson Tide",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-09T01:51:24Z"
+  },
+  "80842b0894889d2aaf587c4bb1659d09": {
+    "id": "80842b0894889d2aaf587c4bb1659d09",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-08T23:40:28Z",
+    "completed": true,
+    "home_team": "UMKC Kangaroos",
+    "away_team": "Denver Pioneers",
+    "scores": [
+      {
+        "name": "UMKC Kangaroos",
+        "score": "74"
+      },
+      {
+        "name": "Denver Pioneers",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-09T01:51:24Z"
   }
 }
