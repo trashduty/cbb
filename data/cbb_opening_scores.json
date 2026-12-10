@@ -34038,5 +34038,25 @@
       }
     ],
     "last_update": "2026-12-10T10:48:44Z"
+  },
+  "595998e94b70feb115f143269af797b3": {
+    "id": "595998e94b70feb115f143269af797b3",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T21:00:00Z",
+    "completed": true,
+    "home_team": "Portland Pilots",
+    "away_team": "Lamar Cardinals",
+    "scores": [
+      {
+        "name": "Portland Pilots",
+        "score": "88"
+      },
+      {
+        "name": "Lamar Cardinals",
+        "score": "79"
+      }
+    ],
+    "last_update": "2026-12-10T23:25:22Z"
   }
 }
