@@ -1,10 +1,10 @@
 # CBB Model Record
 
-**Last Updated:** December 09, 2026 at 11:39 PM ET
+**Last Updated:** December 10, 2026 at 12:05 AM ET
 
 **Season Record Period:** 2025-11-04 to 2026-12-10
 
-**Total Games Graded:** 5638 games (11276 team-rows)
+**Total Games Graded:** 5639 games (11278 team-rows)
 
 ---
 
@@ -16,11 +16,11 @@ The opening edge is calculated when a game first appears in our system, comparin
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 601-578 | 51.0% | -31.69 |
+| 0-1.9% | 602-578 | 51.0% | -30.78 |
 | 2-3.9% | 165-211 | 43.9% | -61.01 |
 | 4-5.9% | 84-74 | 53.2% | +2.36 |
 | 6%+ | 25-31 | 44.6% | -8.27 |
-| **Total** | **875-894** | **49.5%** | **-98.61** |
+| **Total** | **876-894** | **49.5%** | **-97.70** |
 
 ### Spread Bets - Consensus Only
 
@@ -111,9 +111,9 @@ Performance of each individual predictive model, calculated across all games reg
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 7235-3193 | 69.4% | +3383.62 |
-| Bart Torvik | 5792-2454 | 70.2% | +2810.93 |
-| Evan Miya | 7774-3500 | 69.0% | +3566.57 |
+| KenPom | 7237-3193 | 69.4% | +3385.43 |
+| Bart Torvik | 5794-2454 | 70.2% | +2812.75 |
+| Evan Miya | 7776-3500 | 69.0% | +3568.38 |
 
 ### Individual Model Performance - Over Bets
 
