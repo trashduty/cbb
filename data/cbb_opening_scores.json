@@ -33297,7 +33297,7 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "c51ebd3b179f8da292ad92cd8d29249a": {
     "id": "c51ebd3b179f8da292ad92cd8d29249a",
@@ -33317,7 +33317,7 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "b03165875e9a8b34a96ea39f947b2548": {
     "id": "b03165875e9a8b34a96ea39f947b2548",
@@ -33337,7 +33337,7 @@
         "score": "77"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "d0469012685709b4e021762fe1cdaddd": {
     "id": "d0469012685709b4e021762fe1cdaddd",
@@ -33357,7 +33357,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "499bd3db45602bb13785b2bcefc51deb": {
     "id": "499bd3db45602bb13785b2bcefc51deb",
@@ -33377,7 +33377,7 @@
         "score": "93"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "18458a06f3e2f6edb60db3aeaa9ab4a3": {
     "id": "18458a06f3e2f6edb60db3aeaa9ab4a3",
@@ -33397,7 +33397,7 @@
         "score": "87"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "4a26b7aa77bd9fd89d94ab2610ce12be": {
     "id": "4a26b7aa77bd9fd89d94ab2610ce12be",
@@ -33417,7 +33417,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "770647aaf5cd5efcb743fd41ac85c6e6": {
     "id": "770647aaf5cd5efcb743fd41ac85c6e6",
@@ -33437,7 +33437,7 @@
         "score": "73"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "53192743c37c8cde82e14e1a2d30b6f5": {
     "id": "53192743c37c8cde82e14e1a2d30b6f5",
@@ -33457,7 +33457,7 @@
         "score": "86"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "eccff575ba6741eefe349b423545c81a": {
     "id": "eccff575ba6741eefe349b423545c81a",
@@ -33477,7 +33477,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "017f3a921e90f07143f930cf0f510d28": {
     "id": "017f3a921e90f07143f930cf0f510d28",
@@ -33497,7 +33497,7 @@
         "score": "55"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
   },
   "ca778b6c6660978323a776a226c9a0f5": {
     "id": "ca778b6c6660978323a776a226c9a0f5",
@@ -33517,6 +33517,206 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-10T01:55:28Z"
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "a327f3257b5122e877916cf942a0d5c6": {
+    "id": "a327f3257b5122e877916cf942a0d5c6",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "GW Revolutionaries",
+    "away_team": "American Eagles",
+    "scores": [
+      {
+        "name": "GW Revolutionaries",
+        "score": "88"
+      },
+      {
+        "name": "American Eagles",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "b30fbd5a87d6cc0c007927f6b2aec1cf": {
+    "id": "b30fbd5a87d6cc0c007927f6b2aec1cf",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "East Carolina Pirates",
+    "away_team": "Coastal Carolina Chanticleers",
+    "scores": [
+      {
+        "name": "East Carolina Pirates",
+        "score": "53"
+      },
+      {
+        "name": "Coastal Carolina Chanticleers",
+        "score": "59"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "dc98a3f56fbfa6b1bf7d8a8cd1706c5f": {
+    "id": "dc98a3f56fbfa6b1bf7d8a8cd1706c5f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "Georgia St Panthers",
+    "away_team": "Kennesaw St Owls",
+    "scores": [
+      {
+        "name": "Georgia St Panthers",
+        "score": "73"
+      },
+      {
+        "name": "Kennesaw St Owls",
+        "score": "75"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "0cbecebad5b3d3f17058200edc8f2e37": {
+    "id": "0cbecebad5b3d3f17058200edc8f2e37",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "Georgia Tech Yellow Jackets",
+    "away_team": "The Citadel Bulldogs",
+    "scores": [
+      {
+        "name": "Georgia Tech Yellow Jackets",
+        "score": "71"
+      },
+      {
+        "name": "The Citadel Bulldogs",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "74cd421b4c91910e7af1f819e0aa445c": {
+    "id": "74cd421b4c91910e7af1f819e0aa445c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "South Florida Bulls",
+    "away_team": "Jacksonville Dolphins",
+    "scores": [
+      {
+        "name": "South Florida Bulls",
+        "score": "85"
+      },
+      {
+        "name": "Jacksonville Dolphins",
+        "score": "82"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "e2ee5480de54e5a0fb5e757f5e791d99": {
+    "id": "e2ee5480de54e5a0fb5e757f5e791d99",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "North Carolina A&T Aggies",
+    "away_team": "James Madison Dukes",
+    "scores": [
+      {
+        "name": "North Carolina A&T Aggies",
+        "score": "65"
+      },
+      {
+        "name": "James Madison Dukes",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "dab9c2017c9ac9142d97ef212eb3c33c": {
+    "id": "dab9c2017c9ac9142d97ef212eb3c33c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "Massachusetts Minutemen",
+    "away_team": "Western Michigan Broncos",
+    "scores": [
+      {
+        "name": "Massachusetts Minutemen",
+        "score": "77"
+      },
+      {
+        "name": "Western Michigan Broncos",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "6ac1223f99210d60339e41e1cc5e7f54": {
+    "id": "6ac1223f99210d60339e41e1cc5e7f54",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "Siena Saints",
+    "away_team": "St. Bonaventure Bonnies",
+    "scores": [
+      {
+        "name": "Siena Saints",
+        "score": "92"
+      },
+      {
+        "name": "St. Bonaventure Bonnies",
+        "score": "90"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "d7e124c5aff63023589d661f766389d3": {
+    "id": "d7e124c5aff63023589d661f766389d3",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:02:21Z",
+    "completed": true,
+    "home_team": "SIU-Edwardsville Cougars",
+    "away_team": "North Dakota Fighting Hawks",
+    "scores": [
+      {
+        "name": "SIU-Edwardsville Cougars",
+        "score": "72"
+      },
+      {
+        "name": "North Dakota Fighting Hawks",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
+  },
+  "a3cd7d099362bf32eb13ccae6d879c56": {
+    "id": "a3cd7d099362bf32eb13ccae6d879c56",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:30:00Z",
+    "completed": true,
+    "home_team": "Marquette Golden Eagles",
+    "away_team": "New Hampshire Wildcats",
+    "scores": [
+      {
+        "name": "Marquette Golden Eagles",
+        "score": "96"
+      },
+      {
+        "name": "New Hampshire Wildcats",
+        "score": "45"
+      }
+    ],
+    "last_update": "2026-12-10T02:33:35Z"
   }
 }
