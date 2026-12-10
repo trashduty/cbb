@@ -33297,7 +33297,7 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-10T00:49:28Z"
+    "last_update": "2026-12-10T01:31:27Z"
   },
   "c51ebd3b179f8da292ad92cd8d29249a": {
     "id": "c51ebd3b179f8da292ad92cd8d29249a",
@@ -33317,7 +33317,7 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-10T00:49:28Z"
+    "last_update": "2026-12-10T01:31:27Z"
   },
   "b03165875e9a8b34a96ea39f947b2548": {
     "id": "b03165875e9a8b34a96ea39f947b2548",
@@ -33337,6 +33337,66 @@
         "score": "77"
       }
     ],
-    "last_update": "2026-12-10T00:49:28Z"
+    "last_update": "2026-12-10T01:31:27Z"
+  },
+  "d0469012685709b4e021762fe1cdaddd": {
+    "id": "d0469012685709b4e021762fe1cdaddd",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T23:00:00Z",
+    "completed": true,
+    "home_team": "Wofford Terriers",
+    "away_team": "Georgia Southern Eagles",
+    "scores": [
+      {
+        "name": "Wofford Terriers",
+        "score": "71"
+      },
+      {
+        "name": "Georgia Southern Eagles",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-12-10T01:31:27Z"
+  },
+  "499bd3db45602bb13785b2bcefc51deb": {
+    "id": "499bd3db45602bb13785b2bcefc51deb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T23:00:00Z",
+    "completed": true,
+    "home_team": "Pittsburgh Panthers",
+    "away_team": "West Virginia Mountaineers",
+    "scores": [
+      {
+        "name": "Pittsburgh Panthers",
+        "score": "59"
+      },
+      {
+        "name": "West Virginia Mountaineers",
+        "score": "93"
+      }
+    ],
+    "last_update": "2026-12-10T01:31:27Z"
+  },
+  "18458a06f3e2f6edb60db3aeaa9ab4a3": {
+    "id": "18458a06f3e2f6edb60db3aeaa9ab4a3",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T23:30:00Z",
+    "completed": true,
+    "home_team": "Georgetown Hoyas",
+    "away_team": "Rider Broncs",
+    "scores": [
+      {
+        "name": "Georgetown Hoyas",
+        "score": "119"
+      },
+      {
+        "name": "Rider Broncs",
+        "score": "87"
+      }
+    ],
+    "last_update": "2026-12-10T01:31:27Z"
   }
 }
