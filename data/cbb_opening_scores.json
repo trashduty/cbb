@@ -33297,7 +33297,7 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-10T01:31:27Z"
+    "last_update": "2026-12-10T01:55:28Z"
   },
   "c51ebd3b179f8da292ad92cd8d29249a": {
     "id": "c51ebd3b179f8da292ad92cd8d29249a",
@@ -33317,7 +33317,7 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-10T01:31:27Z"
+    "last_update": "2026-12-10T01:55:28Z"
   },
   "b03165875e9a8b34a96ea39f947b2548": {
     "id": "b03165875e9a8b34a96ea39f947b2548",
@@ -33337,7 +33337,7 @@
         "score": "77"
       }
     ],
-    "last_update": "2026-12-10T01:31:27Z"
+    "last_update": "2026-12-10T01:55:28Z"
   },
   "d0469012685709b4e021762fe1cdaddd": {
     "id": "d0469012685709b4e021762fe1cdaddd",
@@ -33357,7 +33357,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-10T01:31:27Z"
+    "last_update": "2026-12-10T01:55:28Z"
   },
   "499bd3db45602bb13785b2bcefc51deb": {
     "id": "499bd3db45602bb13785b2bcefc51deb",
@@ -33377,7 +33377,7 @@
         "score": "93"
       }
     ],
-    "last_update": "2026-12-10T01:31:27Z"
+    "last_update": "2026-12-10T01:55:28Z"
   },
   "18458a06f3e2f6edb60db3aeaa9ab4a3": {
     "id": "18458a06f3e2f6edb60db3aeaa9ab4a3",
@@ -33397,6 +33397,126 @@
         "score": "87"
       }
     ],
-    "last_update": "2026-12-10T01:31:27Z"
+    "last_update": "2026-12-10T01:55:28Z"
+  },
+  "4a26b7aa77bd9fd89d94ab2610ce12be": {
+    "id": "4a26b7aa77bd9fd89d94ab2610ce12be",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T23:30:00Z",
+    "completed": true,
+    "home_team": "UMKC Kangaroos",
+    "away_team": "Eastern Illinois Panthers",
+    "scores": [
+      {
+        "name": "UMKC Kangaroos",
+        "score": "82"
+      },
+      {
+        "name": "Eastern Illinois Panthers",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-10T01:55:28Z"
+  },
+  "770647aaf5cd5efcb743fd41ac85c6e6": {
+    "id": "770647aaf5cd5efcb743fd41ac85c6e6",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-09T23:30:00Z",
+    "completed": true,
+    "home_team": "Rutgers Scarlet Knights",
+    "away_team": "Michigan Wolverines",
+    "scores": [
+      {
+        "name": "Rutgers Scarlet Knights",
+        "score": "83"
+      },
+      {
+        "name": "Michigan Wolverines",
+        "score": "73"
+      }
+    ],
+    "last_update": "2026-12-10T01:55:28Z"
+  },
+  "53192743c37c8cde82e14e1a2d30b6f5": {
+    "id": "53192743c37c8cde82e14e1a2d30b6f5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "Central Michigan Chippewas",
+    "away_team": "Kent State Golden Flashes",
+    "scores": [
+      {
+        "name": "Central Michigan Chippewas",
+        "score": "71"
+      },
+      {
+        "name": "Kent State Golden Flashes",
+        "score": "86"
+      }
+    ],
+    "last_update": "2026-12-10T01:55:28Z"
+  },
+  "eccff575ba6741eefe349b423545c81a": {
+    "id": "eccff575ba6741eefe349b423545c81a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "Toledo Rockets",
+    "away_team": "Eastern Michigan Eagles",
+    "scores": [
+      {
+        "name": "Toledo Rockets",
+        "score": "80"
+      },
+      {
+        "name": "Eastern Michigan Eagles",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-10T01:55:28Z"
+  },
+  "017f3a921e90f07143f930cf0f510d28": {
+    "id": "017f3a921e90f07143f930cf0f510d28",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:00Z",
+    "completed": true,
+    "home_team": "Xavier Musketeers",
+    "away_team": "Fort Wayne Mastodons",
+    "scores": [
+      {
+        "name": "Xavier Musketeers",
+        "score": "95"
+      },
+      {
+        "name": "Fort Wayne Mastodons",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-10T01:55:28Z"
+  },
+  "ca778b6c6660978323a776a226c9a0f5": {
+    "id": "ca778b6c6660978323a776a226c9a0f5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-10T00:00:17Z",
+    "completed": true,
+    "home_team": "New Haven Chargers",
+    "away_team": "NJIT Highlanders",
+    "scores": [
+      {
+        "name": "New Haven Chargers",
+        "score": "60"
+      },
+      {
+        "name": "NJIT Highlanders",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-10T01:55:28Z"
   }
 }
