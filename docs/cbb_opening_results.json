@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T18:51:53.701685+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-11T19:04:32.008535+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -14,7 +14,7 @@
       "wins": 610,
       "losses": 551,
       "pushes": 4,
-      "pending": 69,
+      "pending": 70,
       "win_rate": 0.5254091300602929,
       "profit_units": 5.667735144957462
     },
@@ -24,7 +24,7 @@
       "wins": 102,
       "losses": 111,
       "pushes": 0,
-      "pending": 20,
+      "pending": 21,
       "win_rate": 0.4788732394366197,
       "profit_units": -18.311380503230104
     },
@@ -159,7 +159,7 @@
       "profit_units": -16.94276046441202
     }
   ],
-  "snapshots": 10360,
+  "snapshots": 10372,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -96992,6 +96992,36 @@
       "edge_tier": "1\u20132.9%",
       "eligible": "yes",
       "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "17135bdbd54790549cdf6b4c",
+      "event_id": "c48de737f589e1bd053a92e4b9801cd8",
+      "game": "Florida Gators vs. Georgia Tech Yellow Jackets",
+      "home_team": "Florida Gators",
+      "away_team": "Georgia Tech Yellow Jackets",
+      "commence_time": "2026-12-12T17:00:59+00:00",
+      "game_date_et": "2026-12-12",
+      "captured_at": "2026-12-11T19:04:32.008535+00:00",
+      "book": "Fanatics",
+      "bet_type": "Spread",
+      "selection": "Georgia Tech Yellow Jackets",
+      "line": 23.5,
+      "odds": -110.0,
+      "model_prediction": 22.5,
+      "probability": 0.5320425632110974,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.008233039401573605,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "Yes",
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
