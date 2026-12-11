@@ -34338,5 +34338,25 @@
       }
     ],
     "last_update": "2026-12-11T10:18:47Z"
+  },
+  "15f4c68ab0ac2904ba3b8ae784653f4f": {
+    "id": "15f4c68ab0ac2904ba3b8ae784653f4f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-11T17:00:00Z",
+    "completed": true,
+    "home_team": "UTSA Roadrunners",
+    "away_team": "Denver Pioneers",
+    "scores": [
+      {
+        "name": "UTSA Roadrunners",
+        "score": "73"
+      },
+      {
+        "name": "Denver Pioneers",
+        "score": "81"
+      }
+    ],
+    "last_update": "2026-12-11T18:51:42Z"
   }
 }
