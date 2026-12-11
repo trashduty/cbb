@@ -34057,6 +34057,86 @@
         "score": "79"
       }
     ],
-    "last_update": "2026-12-11T01:30:36Z"
+    "last_update": "2026-12-11T01:53:43Z"
+  },
+  "53f18257c0219e8f468a6aff140e1151": {
+    "id": "53f18257c0219e8f468a6aff140e1151",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-11T00:00:00Z",
+    "completed": true,
+    "home_team": "Fordham Rams",
+    "away_team": "Bryant Bulldogs",
+    "scores": [
+      {
+        "name": "Fordham Rams",
+        "score": "77"
+      },
+      {
+        "name": "Bryant Bulldogs",
+        "score": "60"
+      }
+    ],
+    "last_update": "2026-12-11T01:53:43Z"
+  },
+  "6cfc245aadc665d8bde91bb99f490f98": {
+    "id": "6cfc245aadc665d8bde91bb99f490f98",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-11T00:00:00Z",
+    "completed": true,
+    "home_team": "Delaware Blue Hens",
+    "away_team": "William & Mary Tribe",
+    "scores": [
+      {
+        "name": "Delaware Blue Hens",
+        "score": "84"
+      },
+      {
+        "name": "William & Mary Tribe",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-11T01:53:43Z"
+  },
+  "d7044aba4d9de311772232d21adc1c6d": {
+    "id": "d7044aba4d9de311772232d21adc1c6d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-11T00:00:00Z",
+    "completed": true,
+    "home_team": "Illinois St Redbirds",
+    "away_team": "Long Beach St 49ers",
+    "scores": [
+      {
+        "name": "Illinois St Redbirds",
+        "score": "78"
+      },
+      {
+        "name": "Long Beach St 49ers",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-11T01:53:43Z"
+  },
+  "c47ba9c9849d50bcec7c95d234f5556f": {
+    "id": "c47ba9c9849d50bcec7c95d234f5556f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-11T00:00:00Z",
+    "completed": true,
+    "home_team": "Merrimack Warriors",
+    "away_team": "Vermont Catamounts",
+    "scores": [
+      {
+        "name": "Merrimack Warriors",
+        "score": "74"
+      },
+      {
+        "name": "Vermont Catamounts",
+        "score": "84"
+      }
+    ],
+    "last_update": "2026-12-11T01:53:43Z"
   }
 }
