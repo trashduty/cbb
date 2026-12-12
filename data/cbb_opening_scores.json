@@ -34357,7 +34357,7 @@
         "score": "81"
       }
     ],
-    "last_update": "2026-12-12T02:53:14Z"
+    "last_update": "2026-12-12T03:30:25Z"
   },
   "e1091f31d4ae8e1e43076ded5e7eba25": {
     "id": "e1091f31d4ae8e1e43076ded5e7eba25",
@@ -34377,7 +34377,7 @@
         "score": "82"
       }
     ],
-    "last_update": "2026-12-12T02:53:14Z"
+    "last_update": "2026-12-12T03:30:25Z"
   },
   "d02196aaf65f15effe54aa59e1b9a38d": {
     "id": "d02196aaf65f15effe54aa59e1b9a38d",
@@ -34397,7 +34397,7 @@
         "score": "49"
       }
     ],
-    "last_update": "2026-12-12T02:53:14Z"
+    "last_update": "2026-12-12T03:30:25Z"
   },
   "d5ac1b0d08861581572acb32e34e2068": {
     "id": "d5ac1b0d08861581572acb32e34e2068",
@@ -34417,7 +34417,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-12T02:53:14Z"
+    "last_update": "2026-12-12T03:30:25Z"
   },
   "b7cefeac1ab4006e71d0204c1b0a43f7": {
     "id": "b7cefeac1ab4006e71d0204c1b0a43f7",
@@ -34437,7 +34437,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-12T02:53:14Z"
+    "last_update": "2026-12-12T03:30:25Z"
   },
   "e3e934e2463106124ce7782a613b0c3c": {
     "id": "e3e934e2463106124ce7782a613b0c3c",
@@ -34457,6 +34457,46 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-12T02:53:14Z"
+    "last_update": "2026-12-12T03:30:25Z"
+  },
+  "8eb168de756f44b82d9c27855be6d213": {
+    "id": "8eb168de756f44b82d9c27855be6d213",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T01:00:00Z",
+    "completed": true,
+    "home_team": "Purdue Boilermakers",
+    "away_team": "Tennessee Volunteers",
+    "scores": [
+      {
+        "name": "Purdue Boilermakers",
+        "score": "90"
+      },
+      {
+        "name": "Tennessee Volunteers",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-12T03:30:25Z"
+  },
+  "e93e8a035074c342ac4a658dfdc4688e": {
+    "id": "e93e8a035074c342ac4a658dfdc4688e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T01:31:19Z",
+    "completed": true,
+    "home_team": "Kansas St Wildcats",
+    "away_team": "Wichita St Shockers",
+    "scores": [
+      {
+        "name": "Kansas St Wildcats",
+        "score": "75"
+      },
+      {
+        "name": "Wichita St Shockers",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-12T03:30:25Z"
   }
 }
