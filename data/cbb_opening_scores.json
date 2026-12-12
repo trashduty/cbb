@@ -34357,6 +34357,106 @@
         "score": "81"
       }
     ],
-    "last_update": "2026-12-12T01:52:48Z"
+    "last_update": "2026-12-12T02:31:01Z"
+  },
+  "e1091f31d4ae8e1e43076ded5e7eba25": {
+    "id": "e1091f31d4ae8e1e43076ded5e7eba25",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T00:00:00Z",
+    "completed": true,
+    "home_team": "Columbia Lions",
+    "away_team": "Army Knights",
+    "scores": [
+      {
+        "name": "Columbia Lions",
+        "score": "88"
+      },
+      {
+        "name": "Army Knights",
+        "score": "82"
+      }
+    ],
+    "last_update": "2026-12-12T02:31:01Z"
+  },
+  "d02196aaf65f15effe54aa59e1b9a38d": {
+    "id": "d02196aaf65f15effe54aa59e1b9a38d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T00:00:00Z",
+    "completed": true,
+    "home_team": "NC State Wolfpack",
+    "away_team": "UNC Greensboro Spartans",
+    "scores": [
+      {
+        "name": "NC State Wolfpack",
+        "score": "80"
+      },
+      {
+        "name": "UNC Greensboro Spartans",
+        "score": "49"
+      }
+    ],
+    "last_update": "2026-12-12T02:31:01Z"
+  },
+  "d5ac1b0d08861581572acb32e34e2068": {
+    "id": "d5ac1b0d08861581572acb32e34e2068",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T00:00:00Z",
+    "completed": true,
+    "home_team": "Northern Kentucky Norse",
+    "away_team": "South Carolina St Bulldogs",
+    "scores": [
+      {
+        "name": "Northern Kentucky Norse",
+        "score": "82"
+      },
+      {
+        "name": "South Carolina St Bulldogs",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-12-12T02:31:01Z"
+  },
+  "b7cefeac1ab4006e71d0204c1b0a43f7": {
+    "id": "b7cefeac1ab4006e71d0204c1b0a43f7",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T00:00:00Z",
+    "completed": true,
+    "home_team": "Western Illinois Leathernecks",
+    "away_team": "Tennessee St Tigers",
+    "scores": [
+      {
+        "name": "Western Illinois Leathernecks",
+        "score": "56"
+      },
+      {
+        "name": "Tennessee St Tigers",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-12T02:31:01Z"
+  },
+  "e3e934e2463106124ce7782a613b0c3c": {
+    "id": "e3e934e2463106124ce7782a613b0c3c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T00:30:00Z",
+    "completed": true,
+    "home_team": "Drake Bulldogs",
+    "away_team": "North Carolina Central Eagles",
+    "scores": [
+      {
+        "name": "Drake Bulldogs",
+        "score": "85"
+      },
+      {
+        "name": "North Carolina Central Eagles",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-12T02:31:01Z"
   }
 }
