@@ -34357,7 +34357,7 @@
         "score": "81"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "e1091f31d4ae8e1e43076ded5e7eba25": {
     "id": "e1091f31d4ae8e1e43076ded5e7eba25",
@@ -34377,7 +34377,7 @@
         "score": "82"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "d02196aaf65f15effe54aa59e1b9a38d": {
     "id": "d02196aaf65f15effe54aa59e1b9a38d",
@@ -34397,7 +34397,7 @@
         "score": "49"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "d5ac1b0d08861581572acb32e34e2068": {
     "id": "d5ac1b0d08861581572acb32e34e2068",
@@ -34417,7 +34417,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "b7cefeac1ab4006e71d0204c1b0a43f7": {
     "id": "b7cefeac1ab4006e71d0204c1b0a43f7",
@@ -34437,7 +34437,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "e3e934e2463106124ce7782a613b0c3c": {
     "id": "e3e934e2463106124ce7782a613b0c3c",
@@ -34457,7 +34457,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "8eb168de756f44b82d9c27855be6d213": {
     "id": "8eb168de756f44b82d9c27855be6d213",
@@ -34477,7 +34477,7 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "e93e8a035074c342ac4a658dfdc4688e": {
     "id": "e93e8a035074c342ac4a658dfdc4688e",
@@ -34497,7 +34497,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "adf01c25c0ca7bdb5fbf0f78b54f5fe9": {
     "id": "adf01c25c0ca7bdb5fbf0f78b54f5fe9",
@@ -34517,7 +34517,7 @@
         "score": "84"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "4bf35402a7af7ef573ee538a47451c0a": {
     "id": "4bf35402a7af7ef573ee538a47451c0a",
@@ -34537,7 +34537,7 @@
         "score": "84"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "b6d59cdd50c7ad2922d41b3678c8af35": {
     "id": "b6d59cdd50c7ad2922d41b3678c8af35",
@@ -34557,7 +34557,7 @@
         "score": "66"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "e0f08ede4b58f9b29e8eb7f1be85089e": {
     "id": "e0f08ede4b58f9b29e8eb7f1be85089e",
@@ -34577,7 +34577,7 @@
         "score": "90"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
   },
   "58fc8471afe11898959b6534f15cb1c2": {
     "id": "58fc8471afe11898959b6534f15cb1c2",
@@ -34597,6 +34597,26 @@
         "score": "60"
       }
     ],
-    "last_update": "2026-12-12T04:52:23Z"
+    "last_update": "2026-12-12T05:27:00Z"
+  },
+  "b464ae57f9535d0f7ebd67c98340d571": {
+    "id": "b464ae57f9535d0f7ebd67c98340d571",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T03:00:00Z",
+    "completed": true,
+    "home_team": "UC Irvine Anteaters",
+    "away_team": "Northern Iowa Panthers",
+    "scores": [
+      {
+        "name": "UC Irvine Anteaters",
+        "score": "89"
+      },
+      {
+        "name": "Northern Iowa Panthers",
+        "score": "79"
+      }
+    ],
+    "last_update": "2026-12-12T05:27:00Z"
   }
 }
