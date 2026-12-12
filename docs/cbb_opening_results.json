@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T03:53:24.577547+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-12T04:05:48.118670+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 347,
       "losses": 638,
       "pushes": 0,
-      "pending": 107,
+      "pending": 108,
       "win_rate": 0.3522842639593909,
       "profit_units": -243.97121983122383
     },
@@ -124,7 +124,7 @@
       "wins": 100,
       "losses": 249,
       "pushes": 0,
-      "pending": 23,
+      "pending": 24,
       "win_rate": 0.28653295128939826,
       "profit_units": -167.374982853207
     },
@@ -159,7 +159,7 @@
       "profit_units": -16.94276046441202
     }
   ],
-  "snapshots": 10826,
+  "snapshots": 10828,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -101220,6 +101220,36 @@
       "implied_probability": 0.16,
       "edge": 0.05359895785280988,
       "edge_tier": "3\u20135.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "d36a6f3520b4bdc9cb044098",
+      "event_id": "e64b1b0319f4f92e784f537687fdfca2",
+      "game": "Delaware St Hornets vs. Longwood Lancers",
+      "home_team": "Delaware St Hornets",
+      "away_team": "Longwood Lancers",
+      "commence_time": "2026-12-12T19:00:00+00:00",
+      "game_date_et": "2026-12-12",
+      "captured_at": "2026-12-12T04:05:48.118670+00:00",
+      "book": "Fanatics",
+      "bet_type": "Moneyline",
+      "selection": "Delaware St Hornets",
+      "line": null,
+      "odds": 200.0,
+      "model_prediction": 0.3423297850040465,
+      "probability": 0.3423297850040465,
+      "implied_probability": 0.3333333333333333,
+      "edge": 0.008996451670713168,
+      "edge_tier": "0\u20130.9%",
       "eligible": "yes",
       "spread_consensus": "",
       "total_consensus": "",

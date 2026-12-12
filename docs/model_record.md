@@ -1,10 +1,10 @@
 # CBB Model Record
 
-**Last Updated:** December 11, 2026 at 10:39 PM ET
+**Last Updated:** December 11, 2026 at 11:05 PM ET
 
 **Season Record Period:** 2025-11-04 to 2026-12-12
 
-**Total Games Graded:** 5665 games (11330 team-rows)
+**Total Games Graded:** 5667 games (11334 team-rows)
 
 ---
 
@@ -36,11 +36,11 @@ The opening edge is calculated when a game first appears in our system, comparin
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 461-741 | 38.4% | -321.95 |
+| 0-1.9% | 461-742 | 38.3% | -322.95 |
 | 2-3.9% | 122-167 | 42.2% | -56.10 |
 | 4-5.9% | 26-49 | 34.7% | -25.37 |
 | 6%+ | 11-27 | 28.9% | -17.00 |
-| **Total** | **620-984** | **38.7%** | **-420.42** |
+| **Total** | **620-985** | **38.6%** | **-421.42** |
 
 ### Moneyline Bets - Consensus Only
 
@@ -102,36 +102,36 @@ Performance of each individual predictive model, calculated across all games reg
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5156-4996 | 50.8% | -309.20 |
-| Bart Torvik | 3964-4010 | 49.7% | -406.72 |
-| Evan Miya | 5328-5622 | 48.7% | -778.85 |
-| Haslametrics | 3854-4044 | 48.8% | -540.71 |
+| KenPom | 5156-5000 | 50.8% | -313.20 |
+| Bart Torvik | 3964-4012 | 49.7% | -408.72 |
+| Evan Miya | 5330-5624 | 48.7% | -779.03 |
+| Haslametrics | 3856-4044 | 48.8% | -538.90 |
 
 ### Individual Model Performance - Moneyline Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 7278-3204 | 69.4% | +3411.70 |
-| Bart Torvik | 5834-2466 | 70.3% | +2837.11 |
-| Evan Miya | 7816-3512 | 69.0% | +3592.74 |
+| KenPom | 7278-3208 | 69.4% | +3407.70 |
+| Bart Torvik | 5834-2468 | 70.3% | +2835.11 |
+| Evan Miya | 7816-3516 | 69.0% | +3588.74 |
 
 ### Individual Model Performance - Over Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 4928-5172 | 48.8% | -692.45 |
-| Bart Torvik | 3860-4058 | 48.7% | -549.26 |
-| Evan Miya | 5314-5580 | 48.8% | -749.57 |
-| Haslametrics | 3874-4002 | 49.2% | -480.53 |
+| KenPom | 4932-5172 | 48.8% | -688.81 |
+| Bart Torvik | 3862-4058 | 48.8% | -547.44 |
+| Evan Miya | 5318-5580 | 48.8% | -745.94 |
+| Haslametrics | 3876-4002 | 49.2% | -478.72 |
 
 ### Individual Model Performance - Under Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5172-4928 | 51.2% | -226.65 |
-| Bart Torvik | 4058-3860 | 51.3% | -171.28 |
-| Evan Miya | 5580-5314 | 51.2% | -241.78 |
-| Haslametrics | 4002-3874 | 50.8% | -236.18 |
+| KenPom | 5172-4932 | 51.2% | -230.65 |
+| Bart Torvik | 4058-3862 | 51.2% | -173.28 |
+| Evan Miya | 5580-5318 | 51.2% | -245.78 |
+| Haslametrics | 4002-3876 | 50.8% | -238.18 |
 
 ---
 
