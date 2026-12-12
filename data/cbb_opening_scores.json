@@ -34637,7 +34637,7 @@
         "score": "77"
       }
     ],
-    "last_update": "2026-12-12T19:24:02Z"
+    "last_update": "2026-12-12T19:52:07Z"
   },
   "bcaed75da22a8fee096f4baf03b8dadb": {
     "id": "bcaed75da22a8fee096f4baf03b8dadb",
@@ -34657,7 +34657,7 @@
         "score": "80"
       }
     ],
-    "last_update": "2026-12-12T19:24:02Z"
+    "last_update": "2026-12-12T19:52:07Z"
   },
   "790af3bdbe4c4894054dc8c106195058": {
     "id": "790af3bdbe4c4894054dc8c106195058",
@@ -34677,7 +34677,7 @@
         "score": "52"
       }
     ],
-    "last_update": "2026-12-12T19:24:02Z"
+    "last_update": "2026-12-12T19:52:07Z"
   },
   "b801ecfcd74c8a599611bd199bd63765": {
     "id": "b801ecfcd74c8a599611bd199bd63765",
@@ -34697,6 +34697,26 @@
         "score": "79"
       }
     ],
-    "last_update": "2026-12-12T19:24:02Z"
+    "last_update": "2026-12-12T19:52:07Z"
+  },
+  "c48de737f589e1bd053a92e4b9801cd8": {
+    "id": "c48de737f589e1bd053a92e4b9801cd8",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-12T17:00:59Z",
+    "completed": true,
+    "home_team": "Florida Gators",
+    "away_team": "Georgia Tech Yellow Jackets",
+    "scores": [
+      {
+        "name": "Florida Gators",
+        "score": "92"
+      },
+      {
+        "name": "Georgia Tech Yellow Jackets",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-12T19:52:07Z"
   }
 }
