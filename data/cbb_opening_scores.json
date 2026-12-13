@@ -36438,5 +36438,45 @@
       }
     ],
     "last_update": "2026-12-13T16:55:01Z"
+  },
+  "71786088551ce7025bf20b4c6316254e": {
+    "id": "71786088551ce7025bf20b4c6316254e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-13T17:00:00Z",
+    "completed": true,
+    "home_team": "Florida Gulf Coast Eagles",
+    "away_team": "Alcorn St Braves",
+    "scores": [
+      {
+        "name": "Florida Gulf Coast Eagles",
+        "score": "87"
+      },
+      {
+        "name": "Alcorn St Braves",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-12-13T19:23:14Z"
+  },
+  "ddc3ef044186595d77a5f09f7080fc9e": {
+    "id": "ddc3ef044186595d77a5f09f7080fc9e",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-13T17:06:57Z",
+    "completed": true,
+    "home_team": "Virginia Cavaliers",
+    "away_team": "Western Carolina Catamounts",
+    "scores": [
+      {
+        "name": "Virginia Cavaliers",
+        "score": "92"
+      },
+      {
+        "name": "Western Carolina Catamounts",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-13T19:23:14Z"
   }
 }
