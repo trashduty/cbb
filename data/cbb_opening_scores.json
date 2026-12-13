@@ -36457,7 +36457,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-13T20:25:40Z"
+    "last_update": "2026-12-13T20:52:05Z"
   },
   "ddc3ef044186595d77a5f09f7080fc9e": {
     "id": "ddc3ef044186595d77a5f09f7080fc9e",
@@ -36477,7 +36477,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-13T20:25:40Z"
+    "last_update": "2026-12-13T20:52:05Z"
   },
   "cd17ac08509c22ab63529732cd716677": {
     "id": "cd17ac08509c22ab63529732cd716677",
@@ -36497,7 +36497,7 @@
         "score": "48"
       }
     ],
-    "last_update": "2026-12-13T20:25:40Z"
+    "last_update": "2026-12-13T20:52:05Z"
   },
   "8d6d7dd08decb2aa6a9c523ff507c94a": {
     "id": "8d6d7dd08decb2aa6a9c523ff507c94a",
@@ -36517,7 +36517,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-13T20:25:40Z"
+    "last_update": "2026-12-13T20:52:05Z"
   },
   "c1da7ec6e6b7ab9d1cbd3102c0aff280": {
     "id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
@@ -36537,6 +36537,26 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-13T20:25:40Z"
+    "last_update": "2026-12-13T20:52:05Z"
+  },
+  "1e8c008a6115d10dbfca82e3a4733e62": {
+    "id": "1e8c008a6115d10dbfca82e3a4733e62",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-13T19:00:00Z",
+    "completed": true,
+    "home_team": "Robert Morris Colonials",
+    "away_team": "Monmouth Hawks",
+    "scores": [
+      {
+        "name": "Robert Morris Colonials",
+        "score": "76"
+      },
+      {
+        "name": "Monmouth Hawks",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-13T20:52:05Z"
   }
 }
