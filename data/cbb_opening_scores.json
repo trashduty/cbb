@@ -36457,7 +36457,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-13T19:51:47Z"
+    "last_update": "2026-12-13T20:25:40Z"
   },
   "ddc3ef044186595d77a5f09f7080fc9e": {
     "id": "ddc3ef044186595d77a5f09f7080fc9e",
@@ -36477,6 +36477,66 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-13T19:51:47Z"
+    "last_update": "2026-12-13T20:25:40Z"
+  },
+  "cd17ac08509c22ab63529732cd716677": {
+    "id": "cd17ac08509c22ab63529732cd716677",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-13T18:00:08Z",
+    "completed": true,
+    "home_team": "Virginia Tech Hokies",
+    "away_team": "Radford Highlanders",
+    "scores": [
+      {
+        "name": "Virginia Tech Hokies",
+        "score": "86"
+      },
+      {
+        "name": "Radford Highlanders",
+        "score": "48"
+      }
+    ],
+    "last_update": "2026-12-13T20:25:40Z"
+  },
+  "8d6d7dd08decb2aa6a9c523ff507c94a": {
+    "id": "8d6d7dd08decb2aa6a9c523ff507c94a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-13T18:02:17Z",
+    "completed": true,
+    "home_team": "West Florida Argonauts",
+    "away_team": "Navy Midshipmen",
+    "scores": [
+      {
+        "name": "West Florida Argonauts",
+        "score": "73"
+      },
+      {
+        "name": "Navy Midshipmen",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-12-13T20:25:40Z"
+  },
+  "c1da7ec6e6b7ab9d1cbd3102c0aff280": {
+    "id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-13T18:02:33Z",
+    "completed": true,
+    "home_team": "Appalachian St Mountaineers",
+    "away_team": "East Carolina Pirates",
+    "scores": [
+      {
+        "name": "Appalachian St Mountaineers",
+        "score": "89"
+      },
+      {
+        "name": "East Carolina Pirates",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-12-13T20:25:40Z"
   }
 }
