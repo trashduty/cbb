@@ -1,10 +1,10 @@
 # CBB Model Record
 
-**Last Updated:** December 13, 2026 at 02:05 AM ET
+**Last Updated:** December 13, 2026 at 02:34 AM ET
 
 **Season Record Period:** 2025-11-04 to 2026-12-13
 
-**Total Games Graded:** 5760 games (11520 team-rows)
+**Total Games Graded:** 5762 games (11524 team-rows)
 
 ---
 
@@ -16,11 +16,11 @@ The opening edge is calculated when a game first appears in our system, comparin
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 616-584 | 51.3% | -24.06 |
+| 0-1.9% | 616-585 | 51.3% | -25.06 |
 | 2-3.9% | 166-217 | 43.3% | -66.11 |
 | 4-5.9% | 85-77 | 52.5% | +0.27 |
 | 6%+ | 27-31 | 46.6% | -6.46 |
-| **Total** | **894-909** | **49.6%** | **-96.36** |
+| **Total** | **894-910** | **49.6%** | **-97.36** |
 
 ### Spread Bets - Consensus Only
 
@@ -36,31 +36,31 @@ The opening edge is calculated when a game first appears in our system, comparin
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 470-755 | 38.4% | -327.77 |
+| 0-1.9% | 470-757 | 38.3% | -329.77 |
 | 2-3.9% | 122-171 | 41.6% | -60.10 |
 | 4-5.9% | 27-50 | 35.1% | -25.46 |
 | 6%+ | 11-30 | 26.8% | -20.00 |
-| **Total** | **630-1006** | **38.5%** | **-433.33** |
+| **Total** | **630-1008** | **38.5%** | **-435.33** |
 
 ### Moneyline Bets - Consensus Only
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 280-450 | 38.4% | -195.48 |
+| 0-1.9% | 280-451 | 38.3% | -196.48 |
 | 2-3.9% | 63-91 | 40.9% | -33.73 |
 | 4-5.9% | 11-23 | 32.4% | -13.00 |
 | 6%+ | 5-23 | 17.9% | -18.45 |
-| **Total** | **359-587** | **37.9%** | **-260.66** |
+| **Total** | **359-588** | **37.9%** | **-261.66** |
 
 ### Over Bets - All
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 220-254 | 46.4% | -54.02 |
+| 0-1.9% | 220-256 | 46.2% | -56.02 |
 | 2-3.9% | 18-16 | 52.9% | +0.36 |
 | 4-5.9% | 4-0 | 100.0% | +3.64 |
 | 6%+ | 8-2 | 80.0% | +5.27 |
-| **Total** | **250-272** | **47.9%** | **-44.75** |
+| **Total** | **250-274** | **47.7%** | **-46.75** |
 
 ### Over Bets - Consensus Only
 
@@ -102,35 +102,35 @@ Performance of each individual predictive model, calculated across all games reg
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5254-5088 | 50.8% | -312.11 |
-| Bart Torvik | 4060-4098 | 49.8% | -407.46 |
-| Evan Miya | 5430-5710 | 48.7% | -774.13 |
+| KenPom | 5254-5092 | 50.8% | -316.11 |
+| Bart Torvik | 4060-4102 | 49.7% | -411.46 |
+| Evan Miya | 5430-5714 | 48.7% | -778.13 |
 | Haslametrics | 3862-4048 | 48.8% | -537.44 |
 
 ### Individual Model Performance - Moneyline Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 7412-3260 | 69.5% | +3477.51 |
-| Bart Torvik | 5964-2520 | 70.3% | +2901.28 |
-| Evan Miya | 7946-3572 | 69.0% | +3650.91 |
+| KenPom | 7416-3260 | 69.5% | +3481.14 |
+| Bart Torvik | 5968-2520 | 70.3% | +2904.91 |
+| Evan Miya | 7950-3572 | 69.0% | +3654.55 |
 
 ### Individual Model Performance - Over Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5026-5258 | 48.9% | -689.37 |
-| Bart Torvik | 3954-4142 | 48.8% | -547.81 |
-| Evan Miya | 5412-5666 | 48.9% | -746.49 |
+| KenPom | 5026-5262 | 48.9% | -693.37 |
+| Bart Torvik | 3954-4146 | 48.8% | -551.81 |
+| Evan Miya | 5412-5670 | 48.8% | -750.49 |
 | Haslametrics | 3880-4008 | 49.2% | -481.08 |
 
 ### Individual Model Performance - Under Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5258-5026 | 51.1% | -246.48 |
-| Bart Torvik | 4142-3954 | 51.2% | -188.92 |
-| Evan Miya | 5666-5412 | 51.1% | -261.61 |
+| KenPom | 5262-5026 | 51.1% | -242.84 |
+| Bart Torvik | 4146-3954 | 51.2% | -185.29 |
+| Evan Miya | 5670-5412 | 51.2% | -257.97 |
 | Haslametrics | 4008-3880 | 50.8% | -236.73 |
 
 ---
