@@ -11945,8 +11945,8 @@ Minnesota,Texas Southern,Texas Southern,20261216,28,0.01,144
 Minnesota,Texas Southern,Minnesota,20261216,-28,0.99,144
 Rutgers,Saint Peter's,Saint Peter's,20261216,24,0.02,134
 Rutgers,Saint Peter's,Rutgers,20261216,-24,0.98,134
-Miami FL,Alcorn St.,Alcorn St.,20261216,39,0.0004000000000000625,157
-Miami FL,Alcorn St.,Miami FL,20261216,-39,0.9995999999999999,157
+Miami FL,Alcorn St.,Alcorn St.,20261216,38,0.0004000000000000625,156
+Miami FL,Alcorn St.,Miami FL,20261216,-38,0.9995999999999999,156
 Syracuse,Canisius,Canisius,20261216,29,0.01,145
 Syracuse,Canisius,Syracuse,20261216,-29,0.99,145
 Saint Joseph's,Maryland Eastern Shore,Maryland Eastern Shore,20261216,24,0.02,130
@@ -12011,8 +12011,8 @@ Southern Illinois,Northern Iowa,Northern Iowa,20261218,7,0.26,161
 Southern Illinois,Northern Iowa,Southern Illinois,20261218,-7,0.74,161
 Stanford,San Jose St.,San Jose St.,20261218,11,0.17,141
 Stanford,San Jose St.,Stanford,20261218,-11,0.83,141
-Niagara,Binghamton,Binghamton,20261218,1,0.49,145
-Niagara,Binghamton,Niagara,20261218,-1,0.51,145
+Niagara,Binghamton,Binghamton,20261218,1,0.49,143
+Niagara,Binghamton,Niagara,20261218,-1,0.51,143
 Air Force,Alabama St.,Alabama St.,20261218,5,0.33,161
 Air Force,Alabama St.,Air Force,20261218,-5,0.67,161
 Saint Peter's,Le Moyne,Le Moyne,20261218,2,0.42,126
@@ -12069,10 +12069,10 @@ Maryland,South Carolina,South Carolina,20261219,2,0.45,144
 Maryland,South Carolina,Maryland,20261219,-2,0.55,144
 Creighton,Villanova,Villanova,20261219,7,0.29,147
 Creighton,Villanova,Creighton,20261219,-7,0.71,147
-Washington,Baylor,Baylor,20261219,-7,0.71,147
-Washington,Baylor,Washington,20261219,7,0.29,147
-St. John's,DePaul,DePaul,20261219,10,0.21,144
-St. John's,DePaul,St. John's,20261219,-10,0.79,144
+St. John's,DePaul,DePaul,20261219,10,0.2,144
+St. John's,DePaul,St. John's,20261219,-10,0.8,144
+Washington,Baylor,Baylor,20261219,-7,0.72,149
+Washington,Baylor,Washington,20261219,7,0.28,149
 Auburn,Wisconsin,Wisconsin,20261219,8,0.22,144
 Auburn,Wisconsin,Auburn,20261219,-8,0.78,144
 Marquette,Xavier,Xavier,20261219,9,0.22,145
@@ -12089,10 +12089,10 @@ Seattle,Washington St.,Washington St.,20261219,5,0.33,141
 Seattle,Washington St.,Seattle,20261219,-5,0.67,141
 Utah,Sam Houston St.,Sam Houston St.,20261219,1,0.45,147
 Utah,Sam Houston St.,Utah,20261219,-1,0.55,147
-Cincinnati,Clemson,Clemson,20261219,12,0.16,142
-Cincinnati,Clemson,Cincinnati,20261219,-12,0.84,142
 Tulsa,Utah St.,Utah St.,20261219,-14,0.89,152
 Tulsa,Utah St.,Tulsa,20261219,14,0.11,152
+Cincinnati,Clemson,Clemson,20261219,12,0.16,142
+Cincinnati,Clemson,Cincinnati,20261219,-12,0.84,142
 Butler,Georgia Tech,Georgia Tech,20261219,8,0.23,164
 Butler,Georgia Tech,Butler,20261219,-8,0.77,164
 Louisiana Tech,Appalachian St.,Appalachian St.,20261219,1,0.48,133
@@ -12201,11 +12201,77 @@ USC,Jacksonville,Jacksonville,20261219,25,0.01,147
 USC,Jacksonville,USC,20261219,-25,0.99,147
 St. Bonaventure,Mercyhurst,Mercyhurst,20261219,16,0.07,134
 St. Bonaventure,Mercyhurst,St. Bonaventure,20261219,-16,0.93,134
-UCLA,Quinnipiac,Quinnipiac,20261219,28,0.01,144
-UCLA,Quinnipiac,UCLA,20261219,-28,0.99,144
+UCLA,Quinnipiac,Quinnipiac,20261219,28,0.01,146
+UCLA,Quinnipiac,UCLA,20261219,-28,0.99,146
 Saint Joseph's,Coppin St.,Coppin St.,20261219,19,0.05,133
 Saint Joseph's,Coppin St.,Saint Joseph's,20261219,-19,0.95,133
 Texas St.,Texas Southern,Texas Southern,20261219,24,0.02,148
 Texas St.,Texas Southern,Texas St.,20261219,-24,0.98,148
 TCU,Holy Cross,Holy Cross,20261219,36,0.0009999999999999432,144
 TCU,Holy Cross,TCU,20261219,-36,0.9990000000000001,144
+Connecticut,Virginia,Virginia,20261220,-1,0.52,147
+Connecticut,Virginia,Connecticut,20261220,1,0.48,147
+Florida St.,Houston,Houston,20261220,-11,0.83,153
+Florida St.,Houston,Florida St.,20261220,11,0.17,153
+Missouri,Illinois,Illinois,20261220,-16,0.92,170
+Missouri,Illinois,Missouri,20261220,16,0.08,170
+Florida Atlantic,Colorado St.,Colorado St.,20261220,-3,0.61,159
+Florida Atlantic,Colorado St.,Florida Atlantic,20261220,3,0.39,159
+Nevada,Loyola Chicago,Loyola Chicago,20261220,7,0.28,139
+Nevada,Loyola Chicago,Nevada,20261220,-7,0.72,139
+Hawaii,UC Irvine,UC Irvine,20261220,-2,0.58,138
+Hawaii,UC Irvine,Hawaii,20261220,2,0.42,138
+Arizona St.,San Diego,San Diego,20261220,8,0.25,140
+Arizona St.,San Diego,Arizona St.,20261220,-8,0.75,140
+Colgate,Siena,Siena,20261220,-1,0.52,163
+Colgate,Siena,Colgate,20261220,1,0.48,163
+UMass Lowell,Boston University,Boston University,20261220,2,0.46,140
+UMass Lowell,Boston University,UMass Lowell,20261220,-2,0.54,140
+UTEP,Howard,Howard,20261220,6,0.28,140
+UTEP,Howard,UTEP,20261220,-6,0.72,140
+Oklahoma St.,Northwestern,Northwestern,20261220,15,0.09,149
+Oklahoma St.,Northwestern,Oklahoma St.,20261220,-15,0.91,149
+Robert Morris,Vermont,Vermont,20261220,2,0.45,138
+Robert Morris,Vermont,Robert Morris,20261220,-2,0.55,138
+North Dakota St.,Idaho St.,Idaho St.,20261220,4,0.37,156
+North Dakota St.,Idaho St.,North Dakota St.,20261220,-4,0.63,156
+North Texas,Bethune Cookman,Bethune Cookman,20261220,8,0.24,144
+North Texas,Bethune Cookman,North Texas,20261220,-8,0.76,144
+Bryant,Delaware,Delaware,20261220,-5,0.67,133
+Bryant,Delaware,Bryant,20261220,5,0.33,133
+Harvard,Northern Kentucky,Northern Kentucky,20261220,4,0.35,136
+Harvard,Northern Kentucky,Harvard,20261220,-4,0.65,136
+Nebraska Omaha,Kent St.,Kent St.,20261220,-7,0.74,145
+Nebraska Omaha,Kent St.,Nebraska Omaha,20261220,7,0.26,145
+FIU,Lehigh,Lehigh,20261220,7,0.29,153
+FIU,Lehigh,FIU,20261220,-7,0.71,153
+New Hampshire,Manhattan,Manhattan,20261220,3,0.38,139
+New Hampshire,Manhattan,New Hampshire,20261220,-3,0.62,139
+Dartmouth,Sacred Heart,Sacred Heart,20261220,5,0.33,157
+Dartmouth,Sacred Heart,Dartmouth,20261220,-5,0.67,157
+Cal St. Fullerton,Utah Tech,Utah Tech,20261220,9,0.22,161
+Cal St. Fullerton,Utah Tech,Cal St. Fullerton,20261220,-9,0.78,161
+Oregon,Portland St.,Portland St.,20261220,14,0.11,154
+Oregon,Portland St.,Oregon,20261220,-14,0.89,154
+Montana St.,North Dakota,North Dakota,20261220,11,0.16,149
+Montana St.,North Dakota,Montana St.,20261220,-11,0.84,149
+Duquesne,Niagara,Niagara,20261220,15,0.08,145
+Duquesne,Niagara,Duquesne,20261220,-15,0.92,145
+Fordham,Central Connecticut,Central Connecticut,20261220,16,0.08,134
+Fordham,Central Connecticut,Fordham,20261220,-16,0.92,134
+California,Southern,Southern,20261220,20,0.04,152
+California,Southern,California,20261220,-20,0.96,152
+Nebraska,Fairleigh Dickinson,Fairleigh Dickinson,20261220,27,0.01,145
+Nebraska,Fairleigh Dickinson,Nebraska,20261220,-27,0.99,145
+Saint Louis,Jackson St.,Jackson St.,20261220,24,0.02,156
+Saint Louis,Jackson St.,Saint Louis,20261220,-24,0.98,156
+Tennessee,Marist,Marist,20261220,25,0.01,131
+Tennessee,Marist,Tennessee,20261220,-25,0.99,131
+Boston College,New Haven,New Haven,20261220,20,0.04,122
+Boston College,New Haven,Boston College,20261220,-20,0.96,122
+Rutgers,Army,Army,20261220,26,0.01,146
+Rutgers,Army,Rutgers,20261220,-26,0.99,146
+Georgia,Gardner Webb,Gardner Webb,20261220,27,0.01,149
+Georgia,Gardner Webb,Georgia,20261220,-27,0.99,149
+Minnesota,Alcorn St.,Alcorn St.,20261220,30,0.0040000000000000565,148
+Minnesota,Alcorn St.,Minnesota,20261220,-30,0.996,148
