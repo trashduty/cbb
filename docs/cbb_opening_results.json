@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T03:34:34.279116+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-14T03:42:40.652636+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -64,7 +64,7 @@
       "wins": 493,
       "losses": 468,
       "pushes": 1,
-      "pending": 50,
+      "pending": 51,
       "win_rate": 0.5130072840790842,
       "profit_units": -16.12820538235703
     },
@@ -74,7 +74,7 @@
       "wins": 102,
       "losses": 111,
       "pushes": 1,
-      "pending": 9,
+      "pending": 10,
       "win_rate": 0.4788732394366197,
       "profit_units": -17.590976600605767
     },
@@ -159,7 +159,7 @@
       "profit_units": -20.185184706836264
     }
   ],
-  "snapshots": 11054,
+  "snapshots": 11056,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -103534,6 +103534,36 @@
       "spread_consensus": "Yes",
       "total_consensus": "",
       "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "53b5a57c3ac2f03cb6a0ab19",
+      "event_id": "552f77d3391bce3b40165e8ae40f8220",
+      "game": "Howard Bison vs. Towson Tigers",
+      "home_team": "Howard Bison",
+      "away_team": "Towson Tigers",
+      "commence_time": "2026-12-15T00:00:00+00:00",
+      "game_date_et": "2026-12-14",
+      "captured_at": "2026-12-14T03:42:40.652636+00:00",
+      "book": "Caesars",
+      "bet_type": "Total",
+      "selection": "Under",
+      "line": 137.5,
+      "odds": -110.0,
+      "model_prediction": 136.0,
+      "probability": 0.5256375066113239,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.0018279828018000766,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "No",
+      "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
