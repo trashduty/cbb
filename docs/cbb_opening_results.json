@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T20:25:39.955608+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-14T20:34:04.884737+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 378,
       "losses": 674,
       "pushes": 0,
-      "pending": 86,
+      "pending": 87,
       "win_rate": 0.3593155893536122,
       "profit_units": -258.0918423458939
     },
@@ -124,7 +124,7 @@
       "wins": 110,
       "losses": 260,
       "pushes": 0,
-      "pending": 22,
+      "pending": 23,
       "win_rate": 0.2972972972972973,
       "profit_units": -171.10315292123423
     },
@@ -159,7 +159,7 @@
       "profit_units": -20.185184706836264
     }
   ],
-  "snapshots": 11258,
+  "snapshots": 11260,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -105452,6 +105452,36 @@
       "edge_tier": "6%+",
       "eligible": "yes",
       "spread_consensus": "Yes",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "23022dca7a87be06dc0f493b",
+      "event_id": "a31d737016b0911c2caf5a7b321c0ee1",
+      "game": "UConn Huskies vs. Delaware St Hornets",
+      "home_team": "UConn Huskies",
+      "away_team": "Delaware St Hornets",
+      "commence_time": "2026-12-16T00:00:00+00:00",
+      "game_date_et": "2026-12-15",
+      "captured_at": "2026-12-14T20:34:04.884737+00:00",
+      "book": "Fanatics",
+      "bet_type": "Moneyline",
+      "selection": "Delaware St Hornets",
+      "line": null,
+      "odds": 50000.0,
+      "model_prediction": 0.002868949942478145,
+      "probability": 0.002868949942478145,
+      "implied_probability": 0.001996007984031936,
+      "edge": 0.000872941958446209,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
