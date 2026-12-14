@@ -36998,5 +36998,25 @@
       }
     ],
     "last_update": "2026-12-14T16:02:28Z"
+  },
+  "ade0901d6061c1bd87c96db1f08147af": {
+    "id": "ade0901d6061c1bd87c96db1f08147af",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-14T16:00:00Z",
+    "completed": true,
+    "home_team": "Sacred Heart Pioneers",
+    "away_team": "Queens University Royals",
+    "scores": [
+      {
+        "name": "Sacred Heart Pioneers",
+        "score": "85"
+      },
+      {
+        "name": "Queens University Royals",
+        "score": "89"
+      }
+    ],
+    "last_update": "2026-12-14T18:29:19Z"
   }
 }
