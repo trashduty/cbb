@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T23:51:45.831506+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-14T00:09:49.749420+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -64,7 +64,7 @@
       "wins": 492,
       "losses": 466,
       "pushes": 1,
-      "pending": 52,
+      "pending": 53,
       "win_rate": 0.5135699373695198,
       "profit_units": -15.021062525214175
     },
@@ -84,7 +84,7 @@
       "wins": 209,
       "losses": 211,
       "pushes": 0,
-      "pending": 28,
+      "pending": 29,
       "win_rate": 0.4976190476190476,
       "profit_units": -20.012136292145136
     },
@@ -159,7 +159,7 @@
       "profit_units": -19.185184706836264
     }
   ],
-  "snapshots": 11048,
+  "snapshots": 11050,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -103444,6 +103444,36 @@
       "spread_consensus": "Yes",
       "total_consensus": "",
       "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "7d203a8ce9575d72878ab85f",
+      "event_id": "961eb66f4e44f40fb414036958624ee0",
+      "game": "Belmont Bruins vs. Charleston Cougars",
+      "home_team": "Belmont Bruins",
+      "away_team": "Charleston Cougars",
+      "commence_time": "2026-12-15T00:30:00+00:00",
+      "game_date_et": "2026-12-14",
+      "captured_at": "2026-12-14T00:09:49.749420+00:00",
+      "book": "BetMGM",
+      "bet_type": "Total",
+      "selection": "Under",
+      "line": 155.5,
+      "odds": -110.0,
+      "model_prediction": 152.5,
+      "probability": 0.5511692441577363,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.027359720348212435,
+      "edge_tier": "1\u20132.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "Yes",
+      "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
