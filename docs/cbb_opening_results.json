@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T19:52:06.605314+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-15T20:05:48.521629+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 382,
       "losses": 678,
       "pushes": 0,
-      "pending": 89,
+      "pending": 90,
       "win_rate": 0.360377358490566,
       "profit_units": -255.16196080880877
     },
@@ -124,7 +124,7 @@
       "wins": 111,
       "losses": 261,
       "pushes": 0,
-      "pending": 23,
+      "pending": 24,
       "win_rate": 0.29838709677419356,
       "profit_units": -167.90315292123424
     },
@@ -159,7 +159,7 @@
       "profit_units": -17.455303169751172
     }
   ],
-  "snapshots": 11402,
+  "snapshots": 11406,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -106654,6 +106654,36 @@
       "spread_consensus": "",
       "total_consensus": "Yes",
       "total_consensus_source": "capture",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "b095b303cbdfbaaaf008e9d6",
+      "event_id": "de93a1b1ee596699cf7908e578f4a3c9",
+      "game": "Utah Utes vs. Portland Pilots",
+      "home_team": "Utah Utes",
+      "away_team": "Portland Pilots",
+      "commence_time": "2026-12-17T02:00:00+00:00",
+      "game_date_et": "2026-12-16",
+      "captured_at": "2026-12-15T20:05:48.521629+00:00",
+      "book": "FanDuel",
+      "bet_type": "Moneyline",
+      "selection": "Portland Pilots",
+      "line": null,
+      "odds": 390.0,
+      "model_prediction": 0.20802222713421067,
+      "probability": 0.20802222713421067,
+      "implied_probability": 0.20408163265306123,
+      "edge": 0.003940594481149445,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
