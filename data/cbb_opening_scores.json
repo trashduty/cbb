@@ -37017,7 +37017,7 @@
         "score": "89"
       }
     ],
-    "last_update": "2026-12-15T02:32:31Z"
+    "last_update": "2026-12-15T02:53:21Z"
   },
   "552f77d3391bce3b40165e8ae40f8220": {
     "id": "552f77d3391bce3b40165e8ae40f8220",
@@ -37037,7 +37037,7 @@
         "score": "78"
       }
     ],
-    "last_update": "2026-12-15T02:32:31Z"
+    "last_update": "2026-12-15T02:53:21Z"
   },
   "d31ae923e22244bddf001a7903c090ea": {
     "id": "d31ae923e22244bddf001a7903c090ea",
@@ -37057,7 +37057,7 @@
         "score": "64"
       }
     ],
-    "last_update": "2026-12-15T02:32:31Z"
+    "last_update": "2026-12-15T02:53:21Z"
   },
   "88205a7c65a254c1bbb2729cd125dc05": {
     "id": "88205a7c65a254c1bbb2729cd125dc05",
@@ -37077,6 +37077,26 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-12-15T02:32:31Z"
+    "last_update": "2026-12-15T02:53:21Z"
+  },
+  "961eb66f4e44f40fb414036958624ee0": {
+    "id": "961eb66f4e44f40fb414036958624ee0",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-15T00:30:00Z",
+    "completed": true,
+    "home_team": "Belmont Bruins",
+    "away_team": "Charleston Cougars",
+    "scores": [
+      {
+        "name": "Belmont Bruins",
+        "score": "81"
+      },
+      {
+        "name": "Charleston Cougars",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-15T02:53:21Z"
   }
 }
