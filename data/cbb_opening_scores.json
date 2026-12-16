@@ -37237,7 +37237,7 @@
         "score": "78"
       }
     ],
-    "last_update": "2026-12-16T01:22:23Z"
+    "last_update": "2026-12-16T01:51:19Z"
   },
   "bda83b012e7b6af545ec102ff85c127b": {
     "id": "bda83b012e7b6af545ec102ff85c127b",
@@ -37257,7 +37257,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-16T01:22:23Z"
+    "last_update": "2026-12-16T01:51:19Z"
   },
   "8a40d0329e1294fd429bb8fb430c9979": {
     "id": "8a40d0329e1294fd429bb8fb430c9979",
@@ -37277,6 +37277,26 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-16T01:22:23Z"
+    "last_update": "2026-12-16T01:51:19Z"
+  },
+  "fd5f5cb6fa0d9816ef3d50647961fa74": {
+    "id": "fd5f5cb6fa0d9816ef3d50647961fa74",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "High Point Panthers",
+    "away_team": "North Carolina Central Eagles",
+    "scores": [
+      {
+        "name": "High Point Panthers",
+        "score": "86"
+      },
+      {
+        "name": "North Carolina Central Eagles",
+        "score": "58"
+      }
+    ],
+    "last_update": "2026-12-16T01:51:19Z"
   }
 }
