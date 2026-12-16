@@ -37237,7 +37237,7 @@
         "score": "78"
       }
     ],
-    "last_update": "2026-12-16T01:51:19Z"
+    "last_update": "2026-12-16T02:23:54Z"
   },
   "bda83b012e7b6af545ec102ff85c127b": {
     "id": "bda83b012e7b6af545ec102ff85c127b",
@@ -37257,7 +37257,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-16T01:51:19Z"
+    "last_update": "2026-12-16T02:23:54Z"
   },
   "8a40d0329e1294fd429bb8fb430c9979": {
     "id": "8a40d0329e1294fd429bb8fb430c9979",
@@ -37277,7 +37277,7 @@
         "score": "76"
       }
     ],
-    "last_update": "2026-12-16T01:51:19Z"
+    "last_update": "2026-12-16T02:23:54Z"
   },
   "fd5f5cb6fa0d9816ef3d50647961fa74": {
     "id": "fd5f5cb6fa0d9816ef3d50647961fa74",
@@ -37297,6 +37297,286 @@
         "score": "58"
       }
     ],
-    "last_update": "2026-12-16T01:51:19Z"
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "41a5a40dbc80656465c70ad23911616b": {
+    "id": "41a5a40dbc80656465c70ad23911616b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "Duke Blue Devils",
+    "away_team": "Campbell Fighting Camels",
+    "scores": [
+      {
+        "name": "Duke Blue Devils",
+        "score": "80"
+      },
+      {
+        "name": "Campbell Fighting Camels",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "05455be09bbc7da3645011bc49056f56": {
+    "id": "05455be09bbc7da3645011bc49056f56",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "VCU Rams",
+    "away_team": "Central Connecticut St Blue Devils",
+    "scores": [
+      {
+        "name": "VCU Rams",
+        "score": "67"
+      },
+      {
+        "name": "Central Connecticut St Blue Devils",
+        "score": "38"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "3064b18835423aa1923aef6b47fb8736": {
+    "id": "3064b18835423aa1923aef6b47fb8736",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "Charlotte 49ers",
+    "away_team": "Iona Gaels",
+    "scores": [
+      {
+        "name": "Charlotte 49ers",
+        "score": "84"
+      },
+      {
+        "name": "Iona Gaels",
+        "score": "71"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "798cf1352b1354c04de9b1744fefec97": {
+    "id": "798cf1352b1354c04de9b1744fefec97",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "Dayton Flyers",
+    "away_team": "UT Rio Grande Valley Vaqueros",
+    "scores": [
+      {
+        "name": "Dayton Flyers",
+        "score": "67"
+      },
+      {
+        "name": "UT Rio Grande Valley Vaqueros",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "ca7ec20063f525b9cd1503c5b4cf7957": {
+    "id": "ca7ec20063f525b9cd1503c5b4cf7957",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "Duquesne Dukes",
+    "away_team": "Delaware Blue Hens",
+    "scores": [
+      {
+        "name": "Duquesne Dukes",
+        "score": "68"
+      },
+      {
+        "name": "Delaware Blue Hens",
+        "score": "71"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "a31d737016b0911c2caf5a7b321c0ee1": {
+    "id": "a31d737016b0911c2caf5a7b321c0ee1",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "UConn Huskies",
+    "away_team": "Delaware St Hornets",
+    "scores": [
+      {
+        "name": "UConn Huskies",
+        "score": "97"
+      },
+      {
+        "name": "Delaware St Hornets",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "21eb32d28c8d9e6bbad3e98111e823dc": {
+    "id": "21eb32d28c8d9e6bbad3e98111e823dc",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "Pittsburgh Panthers",
+    "away_team": "Drexel Dragons",
+    "scores": [
+      {
+        "name": "Pittsburgh Panthers",
+        "score": "93"
+      },
+      {
+        "name": "Drexel Dragons",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "bfe30f8add3223d633f69e4ac6a5b318": {
+    "id": "bfe30f8add3223d633f69e4ac6a5b318",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "East Tennessee St Buccaneers",
+    "away_team": "Northern Kentucky Norse",
+    "scores": [
+      {
+        "name": "East Tennessee St Buccaneers",
+        "score": "84"
+      },
+      {
+        "name": "Northern Kentucky Norse",
+        "score": "66"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "400c5ba4dddddb7bd894235c8724a49b": {
+    "id": "400c5ba4dddddb7bd894235c8724a49b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "NC State Wolfpack",
+    "away_team": "North Carolina Tar Heels",
+    "scores": [
+      {
+        "name": "NC State Wolfpack",
+        "score": "84"
+      },
+      {
+        "name": "North Carolina Tar Heels",
+        "score": "86"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "d9647d3f2880b7eb8adc6d813a4ec9ce": {
+    "id": "d9647d3f2880b7eb8adc6d813a4ec9ce",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "Ole Miss Rebels",
+    "away_team": "Youngstown St Penguins",
+    "scores": [
+      {
+        "name": "Ole Miss Rebels",
+        "score": "94"
+      },
+      {
+        "name": "Youngstown St Penguins",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "9cf58a40e1dd3e408d93d17139bf7388": {
+    "id": "9cf58a40e1dd3e408d93d17139bf7388",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:00:00Z",
+    "completed": true,
+    "home_team": "Seton Hall Pirates",
+    "away_team": "UNC Greensboro Spartans",
+    "scores": [
+      {
+        "name": "Seton Hall Pirates",
+        "score": "76"
+      },
+      {
+        "name": "UNC Greensboro Spartans",
+        "score": "61"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "52d0957261de9a6b3f6e3dd561109495": {
+    "id": "52d0957261de9a6b3f6e3dd561109495",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:02:41Z",
+    "completed": true,
+    "home_team": "UIC Flames",
+    "away_team": "Indiana St Sycamores",
+    "scores": [
+      {
+        "name": "UIC Flames",
+        "score": "79"
+      },
+      {
+        "name": "Indiana St Sycamores",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "d4c028f09ba99eb6e505403b159bde53": {
+    "id": "d4c028f09ba99eb6e505403b159bde53",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:32:14Z",
+    "completed": true,
+    "home_team": "Texas Tech Red Raiders",
+    "away_team": "Incarnate Word Cardinals",
+    "scores": [
+      {
+        "name": "Texas Tech Red Raiders",
+        "score": "79"
+      },
+      {
+        "name": "Incarnate Word Cardinals",
+        "score": "35"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
+  },
+  "7c48c8b91f8ff29519edbf67699f4bd5": {
+    "id": "7c48c8b91f8ff29519edbf67699f4bd5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T00:33:40Z",
+    "completed": true,
+    "home_team": "Mississippi St Bulldogs",
+    "away_team": "Miss Valley St Delta Devils",
+    "scores": [
+      {
+        "name": "Mississippi St Bulldogs",
+        "score": "85"
+      },
+      {
+        "name": "Miss Valley St Delta Devils",
+        "score": "47"
+      }
+    ],
+    "last_update": "2026-12-16T02:23:54Z"
   }
 }
