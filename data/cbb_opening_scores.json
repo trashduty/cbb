@@ -37937,7 +37937,7 @@
         "score": "77"
       }
     ],
-    "last_update": "2026-12-17T01:22:04Z"
+    "last_update": "2026-12-17T01:51:16Z"
   },
   "0b210170c11ad79abd878cc29b80a54c": {
     "id": "0b210170c11ad79abd878cc29b80a54c",
@@ -37957,6 +37957,146 @@
         "score": "71"
       }
     ],
-    "last_update": "2026-12-17T01:22:04Z"
+    "last_update": "2026-12-17T01:51:16Z"
+  },
+  "bfcd465ce0b4f3b26eba852fddb40e69": {
+    "id": "bfcd465ce0b4f3b26eba852fddb40e69",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T23:31:31Z",
+    "completed": true,
+    "home_team": "Penn State Nittany Lions",
+    "away_team": "Tenn-Martin Skyhawks",
+    "scores": [
+      {
+        "name": "Penn State Nittany Lions",
+        "score": "85"
+      },
+      {
+        "name": "Tenn-Martin Skyhawks",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-17T01:51:16Z"
+  },
+  "99243c7f9e1dbc05fadd5f9eeef9bbca": {
+    "id": "99243c7f9e1dbc05fadd5f9eeef9bbca",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T23:32:05Z",
+    "completed": true,
+    "home_team": "Temple Owls",
+    "away_team": "Dartmouth Big Green",
+    "scores": [
+      {
+        "name": "Temple Owls",
+        "score": "81"
+      },
+      {
+        "name": "Dartmouth Big Green",
+        "score": "66"
+      }
+    ],
+    "last_update": "2026-12-17T01:51:16Z"
+  },
+  "a0650968feefaf4b43f6c466c7a44050": {
+    "id": "a0650968feefaf4b43f6c466c7a44050",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T23:32:08Z",
+    "completed": true,
+    "home_team": "Rutgers Scarlet Knights",
+    "away_team": "Saint Peter's Peacocks",
+    "scores": [
+      {
+        "name": "Rutgers Scarlet Knights",
+        "score": "85"
+      },
+      {
+        "name": "Saint Peter's Peacocks",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-17T01:51:16Z"
+  },
+  "770069fe11019e352e1d0e73da77840c": {
+    "id": "770069fe11019e352e1d0e73da77840c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T23:32:25Z",
+    "completed": true,
+    "home_team": "Buffalo Bulls",
+    "away_team": "Akron Zips",
+    "scores": [
+      {
+        "name": "Buffalo Bulls",
+        "score": "73"
+      },
+      {
+        "name": "Akron Zips",
+        "score": "85"
+      }
+    ],
+    "last_update": "2026-12-17T01:51:16Z"
+  },
+  "db1820c0f174726bfde96826d1856799": {
+    "id": "db1820c0f174726bfde96826d1856799",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T23:32:43Z",
+    "completed": true,
+    "home_team": "Georgetown Hoyas",
+    "away_team": "Sacred Heart Pioneers",
+    "scores": [
+      {
+        "name": "Georgetown Hoyas",
+        "score": "97"
+      },
+      {
+        "name": "Sacred Heart Pioneers",
+        "score": "79"
+      }
+    ],
+    "last_update": "2026-12-17T01:51:16Z"
+  },
+  "df63309ea54cf8e0f51684e047c10eab": {
+    "id": "df63309ea54cf8e0f51684e047c10eab",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-17T00:00:00Z",
+    "completed": true,
+    "home_team": "Toledo Rockets",
+    "away_team": "Oakland Golden Grizzlies",
+    "scores": [
+      {
+        "name": "Toledo Rockets",
+        "score": "84"
+      },
+      {
+        "name": "Oakland Golden Grizzlies",
+        "score": "83"
+      }
+    ],
+    "last_update": "2026-12-17T01:51:16Z"
+  },
+  "59ee9eccb57e35e8adb460ddef0a3040": {
+    "id": "59ee9eccb57e35e8adb460ddef0a3040",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-17T00:03:10Z",
+    "completed": true,
+    "home_team": "James Madison Dukes",
+    "away_team": "Georgia St Panthers",
+    "scores": [
+      {
+        "name": "James Madison Dukes",
+        "score": "71"
+      },
+      {
+        "name": "Georgia St Panthers",
+        "score": "66"
+      }
+    ],
+    "last_update": "2026-12-17T01:51:16Z"
   }
 }
