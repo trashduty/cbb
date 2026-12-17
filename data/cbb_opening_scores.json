@@ -37918,5 +37918,45 @@
       }
     ],
     "last_update": "2026-12-16T10:21:08Z"
+  },
+  "0d39c8a6c2d8f2be3fa8d9c036291135": {
+    "id": "0d39c8a6c2d8f2be3fa8d9c036291135",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T23:00:00Z",
+    "completed": true,
+    "home_team": "Columbia Lions",
+    "away_team": "Norfolk St Spartans",
+    "scores": [
+      {
+        "name": "Columbia Lions",
+        "score": "89"
+      },
+      {
+        "name": "Norfolk St Spartans",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-17T01:22:04Z"
+  },
+  "0b210170c11ad79abd878cc29b80a54c": {
+    "id": "0b210170c11ad79abd878cc29b80a54c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-16T23:00:00Z",
+    "completed": true,
+    "home_team": "Georgia Bulldogs",
+    "away_team": "West Georgia Wolves",
+    "scores": [
+      {
+        "name": "Georgia Bulldogs",
+        "score": "90"
+      },
+      {
+        "name": "West Georgia Wolves",
+        "score": "71"
+      }
+    ],
+    "last_update": "2026-12-17T01:22:04Z"
   }
 }
