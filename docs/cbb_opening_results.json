@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T17:51:56.327197+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-17T18:04:24.164757+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -64,7 +64,7 @@
       "wins": 518,
       "losses": 484,
       "pushes": 1,
-      "pending": 54,
+      "pending": 55,
       "win_rate": 0.5169660678642715,
       "profit_units": -9.385875248722563
     },
@@ -74,7 +74,7 @@
       "wins": 106,
       "losses": 116,
       "pushes": 1,
-      "pending": 12,
+      "pending": 13,
       "win_rate": 0.4774774774774775,
       "profit_units": -18.994138655941736
     },
@@ -159,7 +159,7 @@
       "profit_units": -18.7089046103274
     }
   ],
-  "snapshots": 11602,
+  "snapshots": 11608,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -108364,6 +108364,36 @@
       "spread_consensus": "",
       "total_consensus": "",
       "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "cea06172e3ca8b4bda9dafea",
+      "event_id": "b5a3f20449e902364f7a57c85db65d2e",
+      "game": "Indiana Hoosiers vs. Missouri Tigers",
+      "home_team": "Indiana Hoosiers",
+      "away_team": "Missouri Tigers",
+      "commence_time": "2026-12-18T22:30:00+00:00",
+      "game_date_et": "2026-12-18",
+      "captured_at": "2026-12-17T18:04:24.164757+00:00",
+      "book": "FanDuel",
+      "bet_type": "Total",
+      "selection": "Over",
+      "line": 150.5,
+      "odds": -110.0,
+      "model_prediction": 152.5,
+      "probability": 0.5300650431762558,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.006255519366731965,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "Yes",
+      "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
