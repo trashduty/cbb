@@ -39097,7 +39097,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-18T23:21:51Z"
+    "last_update": "2026-12-18T23:51:48Z"
   },
   "89ea7d2214178d7eeb3d66727a31ba7c": {
     "id": "89ea7d2214178d7eeb3d66727a31ba7c",
@@ -39117,6 +39117,26 @@
         "score": "50"
       }
     ],
-    "last_update": "2026-12-18T23:21:51Z"
+    "last_update": "2026-12-18T23:51:48Z"
+  },
+  "bd2c2fc8f3afd733d469c089f4ef6dec": {
+    "id": "bd2c2fc8f3afd733d469c089f4ef6dec",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T21:34:00Z",
+    "completed": true,
+    "home_team": "Nevada Wolf Pack",
+    "away_team": "Colorado St Rams",
+    "scores": [
+      {
+        "name": "Nevada Wolf Pack",
+        "score": "96"
+      },
+      {
+        "name": "Colorado St Rams",
+        "score": "83"
+      }
+    ],
+    "last_update": "2026-12-18T23:51:48Z"
   }
 }
