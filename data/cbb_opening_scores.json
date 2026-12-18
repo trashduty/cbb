@@ -39097,6 +39097,26 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-18T20:51:29Z"
+    "last_update": "2026-12-18T21:22:07Z"
+  },
+  "89ea7d2214178d7eeb3d66727a31ba7c": {
+    "id": "89ea7d2214178d7eeb3d66727a31ba7c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T19:00:00Z",
+    "completed": true,
+    "home_team": "Florida Atlantic Owls",
+    "away_team": "Loyola (Chi) Ramblers",
+    "scores": [
+      {
+        "name": "Loyola (Chi) Ramblers",
+        "score": "72"
+      },
+      {
+        "name": "Florida Atlantic Owls",
+        "score": "50"
+      }
+    ],
+    "last_update": "2026-12-18T21:22:07Z"
   }
 }
