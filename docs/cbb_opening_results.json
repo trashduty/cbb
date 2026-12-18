@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T15:22:12.764162+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-18T15:33:17.590254+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -14,7 +14,7 @@
       "wins": 691,
       "losses": 628,
       "pushes": 4,
-      "pending": 81,
+      "pending": 82,
       "win_rate": 0.5238817285822593,
       "profit_units": 3.2749732811699923
     },
@@ -44,7 +44,7 @@
       "wins": 178,
       "losses": 154,
       "pushes": 1,
-      "pending": 16,
+      "pending": 17,
       "win_rate": 0.536144578313253,
       "profit_units": 8.829664568891197
     },
@@ -159,7 +159,7 @@
       "profit_units": -18.7089046103274
     }
   ],
-  "snapshots": 11806,
+  "snapshots": 11810,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -110130,6 +110130,36 @@
       "implied_probability": 0.5238095238095238,
       "edge": 0.008233039401573605,
       "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "Yes",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "3b215df634c88e983e5772b4",
+      "event_id": "bf4c58f701a6ce380abcbfbf2ec54be1",
+      "game": "Maryland Terrapins vs. South Carolina Gamecocks",
+      "home_team": "Maryland Terrapins",
+      "away_team": "South Carolina Gamecocks",
+      "commence_time": "2026-12-19T18:00:00+00:00",
+      "game_date_et": "2026-12-19",
+      "captured_at": "2026-12-18T15:33:17.590254+00:00",
+      "book": "Caesars",
+      "bet_type": "Spread",
+      "selection": "South Carolina Gamecocks",
+      "line": 4.5,
+      "odds": -110.0,
+      "model_prediction": 2.0,
+      "probability": 0.5836603939061297,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.059850870096605835,
+      "edge_tier": "3\u20135.9%",
       "eligible": "yes",
       "spread_consensus": "Yes",
       "total_consensus": "",
