@@ -38817,6 +38817,46 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-18T01:24:25Z"
+    "last_update": "2026-12-18T01:52:03Z"
+  },
+  "a38859c528be1864b2403aa665353cda": {
+    "id": "a38859c528be1864b2403aa665353cda",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T00:00:00Z",
+    "completed": true,
+    "home_team": "Liberty Flames",
+    "away_team": "Coppin St Eagles",
+    "scores": [
+      {
+        "name": "Liberty Flames",
+        "score": "81"
+      },
+      {
+        "name": "Coppin St Eagles",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-12-18T01:52:03Z"
+  },
+  "6600bacaef64592b07b9b4ab7112e001": {
+    "id": "6600bacaef64592b07b9b4ab7112e001",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T00:00:00Z",
+    "completed": true,
+    "home_team": "Nebraska Cornhuskers",
+    "away_team": "Mt. St. Mary's Mountaineers",
+    "scores": [
+      {
+        "name": "Nebraska Cornhuskers",
+        "score": "105"
+      },
+      {
+        "name": "Mt. St. Mary's Mountaineers",
+        "score": "47"
+      }
+    ],
+    "last_update": "2026-12-18T01:52:03Z"
   }
 }
