@@ -38817,7 +38817,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-18T01:52:03Z"
+    "last_update": "2026-12-18T02:25:31Z"
   },
   "a38859c528be1864b2403aa665353cda": {
     "id": "a38859c528be1864b2403aa665353cda",
@@ -38837,7 +38837,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-18T01:52:03Z"
+    "last_update": "2026-12-18T02:25:31Z"
   },
   "6600bacaef64592b07b9b4ab7112e001": {
     "id": "6600bacaef64592b07b9b4ab7112e001",
@@ -38857,6 +38857,66 @@
         "score": "47"
       }
     ],
-    "last_update": "2026-12-18T01:52:03Z"
+    "last_update": "2026-12-18T02:25:31Z"
+  },
+  "6c152f6e11106982e42f4eb900bb70cf": {
+    "id": "6c152f6e11106982e42f4eb900bb70cf",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T00:00:00Z",
+    "completed": true,
+    "home_team": "Texas A&M Aggies",
+    "away_team": "Holy Cross Crusaders",
+    "scores": [
+      {
+        "name": "Texas A&M Aggies",
+        "score": "86"
+      },
+      {
+        "name": "Holy Cross Crusaders",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-18T02:25:31Z"
+  },
+  "b073759c046ab523e4ab20bf76781c0d": {
+    "id": "b073759c046ab523e4ab20bf76781c0d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T00:01:35Z",
+    "completed": true,
+    "home_team": "Wagner Seahawks",
+    "away_team": "Manhattan Jaspers",
+    "scores": [
+      {
+        "name": "Wagner Seahawks",
+        "score": "71"
+      },
+      {
+        "name": "Manhattan Jaspers",
+        "score": "81"
+      }
+    ],
+    "last_update": "2026-12-18T02:25:31Z"
+  },
+  "91065d73bb0760d7f2758c95207ba0bc": {
+    "id": "91065d73bb0760d7f2758c95207ba0bc",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T00:30:00Z",
+    "completed": true,
+    "home_team": "UAB Blazers",
+    "away_team": "Middle Tennessee Blue Raiders",
+    "scores": [
+      {
+        "name": "UAB Blazers",
+        "score": "70"
+      },
+      {
+        "name": "Middle Tennessee Blue Raiders",
+        "score": "83"
+      }
+    ],
+    "last_update": "2026-12-18T02:25:31Z"
   }
 }
