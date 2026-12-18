@@ -39078,5 +39078,25 @@
       }
     ],
     "last_update": "2026-12-18T10:01:58Z"
+  },
+  "040749fb60ab9423aa076072e63446ed": {
+    "id": "040749fb60ab9423aa076072e63446ed",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T17:00:00Z",
+    "completed": true,
+    "home_team": "UIC Flames",
+    "away_team": "Charlotte 49ers",
+    "scores": [
+      {
+        "name": "UIC Flames",
+        "score": "63"
+      },
+      {
+        "name": "Charlotte 49ers",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-18T19:22:05Z"
   }
 }
