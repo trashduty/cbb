@@ -38798,5 +38798,25 @@
       }
     ],
     "last_update": "2026-12-17T11:10:45Z"
+  },
+  "db43c8c03694fbf0c7db046dec911fd9": {
+    "id": "db43c8c03694fbf0c7db046dec911fd9",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-17T23:01:08Z",
+    "completed": true,
+    "home_team": "Murray St Racers",
+    "away_team": "Illinois St Redbirds",
+    "scores": [
+      {
+        "name": "Murray St Racers",
+        "score": "95"
+      },
+      {
+        "name": "Illinois St Redbirds",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-18T01:24:25Z"
   }
 }

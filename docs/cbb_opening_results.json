@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T01:04:20.660780+00:00",
-  "score_status": "Scores not requested in this run",
+  "updated_at": "2026-12-18T01:24:37.536804+00:00",
+  "score_status": "Score update successful",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -61,12 +61,12 @@
     {
       "bet_type": "Total",
       "edge_tier": "All",
-      "wins": 518,
+      "wins": 519,
       "losses": 484,
       "pushes": 1,
-      "pending": 66,
-      "win_rate": 0.5169660678642715,
-      "profit_units": -9.385875248722563
+      "pending": 65,
+      "win_rate": 0.5174476570289133,
+      "profit_units": -8.516310031331258
     },
     {
       "bet_type": "Total",
@@ -91,12 +91,12 @@
     {
       "bet_type": "Total",
       "edge_tier": "3\u20135.9%",
-      "wins": 146,
+      "wins": 147,
       "losses": 118,
       "pushes": 0,
-      "pending": 16,
-      "win_rate": 0.553030303030303,
-      "profit_units": 16.303971893806086
+      "pending": 15,
+      "win_rate": 0.5547169811320755,
+      "profit_units": 17.17353711119739
     },
     {
       "bet_type": "Total",
@@ -107645,11 +107645,11 @@
       "total_consensus": "Yes",
       "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
-      "result": "Pending",
-      "home_score": null,
-      "away_score": null,
-      "graded_at": "",
-      "profit_units": null
+      "result": "Win",
+      "home_score": 95.0,
+      "away_score": 69.0,
+      "graded_at": "2026-12-18T01:24:37.536804+00:00",
+      "profit_units": 0.8695652173913043
     },
     {
       "snapshot_id": "893cab80ef7e30be2f5450b0",
