@@ -11951,82 +11951,82 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-16,Canisius,Syracuse,home,1.0,58,87
 2026-12-16,Saint Joseph's,Maryland Eastern Shore,away,98.0,77,53
 2026-12-16,Maryland Eastern Shore,Saint Joseph's,home,2.0,53,77
-2026-12-17,Illinois St.,Murray St.,away,21.0,71,80
-2026-12-17,Murray St.,Illinois St.,home,79.0,80,71
+2026-12-17,Murray St.,Illinois St.,away,79.0,80,71
+2026-12-17,Illinois St.,Murray St.,home,21.0,71,80
 2026-12-17,Middle Tennessee,UAB,away,37.0,73,77
 2026-12-17,UAB,Middle Tennessee,home,63.0,77,73
-2026-12-17,Green Bay,North Dakota,away,50.0,77,76
-2026-12-17,North Dakota,Green Bay,home,50.0,76,77
+2026-12-17,North Dakota,Green Bay,away,50.0,76,77
+2026-12-17,Green Bay,North Dakota,home,50.0,77,76
 2026-12-17,Manhattan,Wagner,away,44.0,66,68
 2026-12-17,Wagner,Manhattan,home,56.0,68,66
-2026-12-17,Idaho St.,UC Davis,away,31.0,69,75
-2026-12-17,UC Davis,Idaho St.,home,69.0,75,69
-2026-12-17,North Carolina A&T,Howard,away,32.0,67,73
-2026-12-17,Howard,North Carolina A&T,home,68.0,73,67
-2026-12-17,Nicholls,Houston Christian,away,19.0,70,79
-2026-12-17,Houston Christian,Nicholls,home,81.0,79,70
-2026-12-17,Bethune Cookman,Iowa,away,6.0,63,81
-2026-12-17,Iowa,Bethune Cookman,home,94.0,81,63
-2026-12-17,Cleveland St.,Oregon St.,away,3.0,68,89
-2026-12-17,Oregon St.,Cleveland St.,home,97.0,89,68
-2026-12-17,Coppin St.,Liberty,away,7.0,58,75
-2026-12-17,Liberty,Coppin St.,home,93.0,75,58
-2026-12-17,Grambling St.,Duke,away,0.29999999999999716,56,87
-2026-12-17,Duke,Grambling St.,home,99.7,87,56
-2026-12-17,Jackson St.,Oklahoma,away,3.0,59,80
-2026-12-17,Oklahoma,Jackson St.,home,97.0,80,59
-2026-12-17,Holy Cross,Texas A&M,away,0.030000000000001137,59,97
-2026-12-17,Texas A&M,Holy Cross,home,99.97,97,59
-2026-12-17,Mount St. Mary's,Nebraska,away,0.09999999999999432,54,88
-2026-12-17,Nebraska,Mount St. Mary's,home,99.9,88,54
+2026-12-17,UC Davis,Idaho St.,away,69.0,75,69
+2026-12-17,Idaho St.,UC Davis,home,31.0,69,75
+2026-12-17,Howard,North Carolina A&T,away,68.0,73,67
+2026-12-17,North Carolina A&T,Howard,home,32.0,67,73
+2026-12-17,Houston Christian,Nicholls,away,81.0,79,70
+2026-12-17,Nicholls,Houston Christian,home,19.0,70,79
+2026-12-17,Iowa,Bethune Cookman,away,94.0,81,63
+2026-12-17,Bethune Cookman,Iowa,home,6.0,63,81
+2026-12-17,Oregon St.,Cleveland St.,away,97.0,89,68
+2026-12-17,Cleveland St.,Oregon St.,home,3.0,68,89
+2026-12-17,Liberty,Coppin St.,away,93.0,75,58
+2026-12-17,Coppin St.,Liberty,home,7.0,58,75
+2026-12-17,Duke,Grambling St.,away,99.7,87,56
+2026-12-17,Grambling St.,Duke,home,0.29999999999999716,56,87
+2026-12-17,Oklahoma,Jackson St.,away,97.0,80,59
+2026-12-17,Jackson St.,Oklahoma,home,3.0,59,80
+2026-12-17,Texas A&M,Holy Cross,away,99.97,97,58
+2026-12-17,Holy Cross,Texas A&M,home,0.030000000000001137,58,97
+2026-12-17,Nebraska,Mount St. Mary's,away,99.9,88,54
+2026-12-17,Mount St. Mary's,Nebraska,home,0.09999999999999432,54,88
 2026-12-18,High Point,LSU,away,22.0,72,81
 2026-12-18,LSU,High Point,home,78.0,81,72
 2026-12-18,Grand Canyon,Florida,away,19.0,71,81
 2026-12-18,Florida,Grand Canyon,home,81.0,81,71
 2026-12-18,Missouri,Indiana,away,21.0,73,82
 2026-12-18,Indiana,Missouri,home,79.0,82,73
-2026-12-18,New Mexico,UC Irvine,away,57.0,76,74
-2026-12-18,UC Irvine,New Mexico,home,43.0,74,76
+2026-12-18,New Mexico,UC Irvine,away,56.0,76,74
+2026-12-18,UC Irvine,New Mexico,home,44.0,74,76
 2026-12-18,Colorado St.,Nevada,away,35.0,72,77
 2026-12-18,Nevada,Colorado St.,home,65.0,77,72
 2026-12-18,Charlotte,Illinois Chicago,away,49.0,70,71
 2026-12-18,Illinois Chicago,Charlotte,home,51.0,71,70
-2026-12-18,Loyola Chicago,Florida Atlantic,away,52.0,75,74
-2026-12-18,Florida Atlantic,Loyola Chicago,home,48.0,74,75
+2026-12-18,Loyola Chicago,Florida Atlantic,away,53.0,75,74
+2026-12-18,Florida Atlantic,Loyola Chicago,home,47.0,74,75
 2026-12-18,Davidson,Drake,away,71.0,71,65
 2026-12-18,Drake,Davidson,home,29.0,65,71
 2026-12-18,Pepperdine,Montana,away,54.0,70,69
 2026-12-18,Montana,Pepperdine,home,46.0,69,70
 2026-12-18,William & Mary,Richmond,away,27.0,78,85
 2026-12-18,Richmond,William & Mary,home,73.0,85,78
-2026-12-18,Campbell,East Carolina,away,50.0,75,74
-2026-12-18,East Carolina,Campbell,home,50.0,74,75
+2026-12-18,Campbell,East Carolina,away,51.0,75,74
+2026-12-18,East Carolina,Campbell,home,49.0,74,75
 2026-12-18,South Dakota St.,Eastern Kentucky,away,56.0,76,74
 2026-12-18,Eastern Kentucky,South Dakota St.,home,44.0,74,76
 2026-12-18,Utah Tech,UC Riverside,away,42.0,75,77
 2026-12-18,UC Riverside,Utah Tech,home,58.0,77,75
-2026-12-18,Northern Iowa,Southern Illinois,away,26.0,77,84
-2026-12-18,Southern Illinois,Northern Iowa,home,74.0,84,77
 2026-12-18,San Jose St.,Stanford,away,18.0,66,77
 2026-12-18,Stanford,San Jose St.,home,82.0,77,66
 2026-12-18,Belmont,Bradley,away,62.0,66,62
 2026-12-18,Bradley,Belmont,home,38.0,62,66
-2026-12-18,Binghamton,Niagara,away,48.0,71,72
-2026-12-18,Niagara,Binghamton,home,52.0,72,71
-2026-12-18,Alabama St.,Air Force,away,34.0,76,81
-2026-12-18,Air Force,Alabama St.,home,66.0,81,76
+2026-12-18,Northern Iowa,Southern Illinois,away,26.0,76,84
+2026-12-18,Southern Illinois,Northern Iowa,home,74.0,84,76
+2026-12-18,Binghamton,Niagara,away,49.0,71,72
+2026-12-18,Niagara,Binghamton,home,51.0,72,71
+2026-12-18,Alabama St.,Air Force,away,35.0,76,81
+2026-12-18,Air Force,Alabama St.,home,65.0,81,76
 2026-12-18,Le Moyne,Saint Peter's,away,41.0,62,65
 2026-12-18,Saint Peter's,Le Moyne,home,59.0,65,62
-2026-12-18,Fairleigh Dickinson,Loyola MD,away,67.0,70,65
-2026-12-18,Loyola MD,Fairleigh Dickinson,home,33.0,65,70
-2026-12-18,Northern Colorado,Charleston,away,21.0,77,86
-2026-12-18,Charleston,Northern Colorado,home,79.0,86,77
+2026-12-18,Fairleigh Dickinson,Loyola MD,away,67.0,69,65
+2026-12-18,Loyola MD,Fairleigh Dickinson,home,33.0,65,69
+2026-12-18,Northern Colorado,Charleston,away,21.0,76,86
+2026-12-18,Charleston,Northern Colorado,home,79.0,86,76
 2026-12-18,SIUE,Valparaiso,away,17.0,63,74
 2026-12-18,Valparaiso,SIUE,home,83.0,74,63
 2026-12-18,Little Rock,Kansas St.,away,13.0,72,85
 2026-12-18,Kansas St.,Little Rock,home,87.0,85,72
-2026-12-18,Southern,Pacific,away,14.0,63,75
-2026-12-18,Pacific,Southern,home,86.0,75,63
+2026-12-18,Southern,Pacific,away,15.0,65,76
+2026-12-18,Pacific,Southern,home,85.0,76,65
 2026-12-18,Georgia St.,Pittsburgh,away,5.0,65,84
 2026-12-18,Pittsburgh,Georgia St.,home,95.0,84,65
 2026-12-18,Iona,Saint Mary's,away,4.0,60,80
@@ -12037,12 +12037,12 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-18,Tulane,Mississippi Valley St.,home,90.0,80,66
 2026-12-18,Weber St.,UC Santa Barbara,away,4.0,65,85
 2026-12-18,UC Santa Barbara,Weber St.,home,96.0,85,65
-2026-12-18,Missouri St.,Iowa St.,away,1.0,53,80
-2026-12-18,Iowa St.,Missouri St.,home,99.0,80,53
-2026-12-18,Southern Indiana,Vanderbilt,away,0.09999999999999432,53,89
-2026-12-18,Vanderbilt,Southern Indiana,home,99.9,89,53
-2026-12-18,South Carolina St.,Wichita St.,away,1.0,58,85
-2026-12-18,Wichita St.,South Carolina St.,home,99.0,85,58
+2026-12-18,Missouri St.,Iowa St.,away,1.0,53,79
+2026-12-18,Iowa St.,Missouri St.,home,99.0,79,53
+2026-12-18,Southern Indiana,Vanderbilt,away,0.09999999999999432,53,88
+2026-12-18,Vanderbilt,Southern Indiana,home,99.9,88,53
+2026-12-18,South Carolina St.,Wichita St.,away,1.0,58,84
+2026-12-18,Wichita St.,South Carolina St.,home,99.0,84,58
 2026-12-19,Michigan St.,Gonzaga,away,52.0,75,74
 2026-12-19,Gonzaga,Michigan St.,home,48.0,74,75
 2026-12-19,BYU,San Diego St.,away,62.0,82,79
@@ -12061,12 +12061,12 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-19,Arizona,Arkansas,home,78.0,84,75
 2026-12-19,Virginia Tech,UCF,away,62.0,81,78
 2026-12-19,UCF,Virginia Tech,home,38.0,78,81
-2026-12-19,N.C. State,Mississippi,away,26.0,71,78
-2026-12-19,Mississippi,N.C. State,home,74.0,78,71
+2026-12-19,N.C. State,Mississippi,away,27.0,71,78
+2026-12-19,Mississippi,N.C. State,home,73.0,78,71
 2026-12-19,Seton Hall,Georgetown,away,53.0,74,73
 2026-12-19,Georgetown,Seton Hall,home,47.0,73,74
-2026-12-19,Villanova,Creighton,away,29.0,70,76
-2026-12-19,Creighton,Villanova,home,71.0,76,70
+2026-12-19,Villanova,Creighton,away,28.0,70,76
+2026-12-19,Creighton,Villanova,home,72.0,76,70
 2026-12-19,Baylor,Washington,away,72.0,77,71
 2026-12-19,Washington,Baylor,home,28.0,71,77
 2026-12-19,South Carolina,Maryland,away,40.0,70,72
@@ -12083,54 +12083,54 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-19,SMU,UNLV,home,68.0,82,77
 2026-12-19,Clemson,Cincinnati,away,18.0,65,76
 2026-12-19,Cincinnati,Clemson,home,82.0,76,65
-2026-12-19,Dayton,Liberty,away,48.0,70,71
-2026-12-19,Liberty,Dayton,home,52.0,71,70
-2026-12-19,Wright St.,Temple,away,61.0,78,75
-2026-12-19,Temple,Wright St.,home,39.0,75,78
-2026-12-19,Towson,George Mason,away,37.0,62,66
-2026-12-19,George Mason,Towson,home,63.0,66,62
+2026-12-19,Dayton,Liberty,away,47.0,70,71
+2026-12-19,Liberty,Dayton,home,53.0,71,70
+2026-12-19,Wright St.,Temple,away,60.0,78,75
+2026-12-19,Temple,Wright St.,home,40.0,75,78
+2026-12-19,Towson,George Mason,away,37.0,62,65
+2026-12-19,George Mason,Towson,home,63.0,65,62
+2026-12-19,George Washington,San Francisco,away,71.0,72,66
+2026-12-19,San Francisco,George Washington,home,29.0,66,72
 2026-12-19,Washington St.,Seattle,away,32.0,68,73
 2026-12-19,Seattle,Washington St.,home,68.0,73,68
-2026-12-19,George Washington,San Francisco,away,72.0,73,66
-2026-12-19,San Francisco,George Washington,home,28.0,66,73
-2026-12-19,Utah St.,Tulsa,away,89.0,83,69
-2026-12-19,Tulsa,Utah St.,home,11.0,69,83
 2026-12-19,Sam Houston St.,Utah,away,45.0,72,73
 2026-12-19,Utah,Sam Houston St.,home,55.0,73,72
+2026-12-19,Utah St.,Tulsa,away,89.0,83,69
+2026-12-19,Tulsa,Utah St.,home,11.0,69,83
 2026-12-19,Central Arkansas,Oral Roberts,away,59.0,74,72
 2026-12-19,Oral Roberts,Central Arkansas,home,41.0,72,74
-2026-12-19,Appalachian St.,Louisiana Tech,away,48.0,65,66
-2026-12-19,Louisiana Tech,Appalachian St.,home,52.0,66,65
-2026-12-19,Lamar,Texas A&M Corpus Chris,away,46.0,78,79
-2026-12-19,Texas A&M Corpus Chris,Lamar,home,54.0,79,78
 2026-12-19,Rhode Island,Northeastern,away,63.0,78,74
 2026-12-19,Northeastern,Rhode Island,home,37.0,74,78
+2026-12-19,Appalachian St.,Louisiana Tech,away,48.0,65,66
+2026-12-19,Louisiana Tech,Appalachian St.,home,52.0,66,65
+2026-12-19,Lamar,Texas A&M Corpus Chris,away,47.0,78,79
+2026-12-19,Texas A&M Corpus Chris,Lamar,home,53.0,79,78
 2026-12-19,Georgia Tech,Butler,away,21.0,77,86
 2026-12-19,Butler,Georgia Tech,home,79.0,86,77
 2026-12-19,Rice,Denver,away,53.0,72,71
 2026-12-19,Denver,Rice,home,47.0,71,72
-2026-12-19,Stephen F. Austin,UT Rio Grande Valley,away,59.0,72,70
-2026-12-19,UT Rio Grande Valley,Stephen F. Austin,home,41.0,70,72
-2026-12-19,Buffalo,Ohio,away,33.0,75,80
-2026-12-19,Ohio,Buffalo,home,67.0,80,75
+2026-12-19,Stephen F. Austin,UT Rio Grande Valley,away,60.0,72,69
+2026-12-19,UT Rio Grande Valley,Stephen F. Austin,home,40.0,69,72
+2026-12-19,Buffalo,Ohio,away,34.0,75,80
+2026-12-19,Ohio,Buffalo,home,66.0,80,75
 2026-12-19,Mercer,Chattanooga,away,40.0,78,81
 2026-12-19,Chattanooga,Mercer,home,60.0,81,78
-2026-12-19,Old Dominion,South Alabama,away,60.0,67,64
-2026-12-19,South Alabama,Old Dominion,home,40.0,64,67
+2026-12-19,Old Dominion,South Alabama,away,60.0,66,64
+2026-12-19,South Alabama,Old Dominion,home,40.0,64,66
 2026-12-19,Tarleton St.,Florida Gulf Coast,away,44.0,72,73
 2026-12-19,Florida Gulf Coast,Tarleton St.,home,56.0,73,72
 2026-12-19,Kennesaw St.,South Florida,away,19.0,74,84
 2026-12-19,South Florida,Kennesaw St.,home,81.0,84,74
-2026-12-19,James Madison,Southern Miss,away,69.0,80,74
-2026-12-19,Southern Miss,James Madison,home,31.0,74,80
-2026-12-19,Wyoming,Portland,away,79.0,78,69
-2026-12-19,Portland,Wyoming,home,21.0,69,78
+2026-12-19,Wyoming,Portland,away,78.0,77,69
+2026-12-19,Portland,Wyoming,home,22.0,69,77
+2026-12-19,James Madison,Southern Miss,away,69.0,79,74
+2026-12-19,Southern Miss,James Madison,home,31.0,74,79
 2026-12-19,Cal St. Bakersfield,Loyola Marymount,away,34.0,72,76
 2026-12-19,Loyola Marymount,Cal St. Bakersfield,home,66.0,76,72
-2026-12-19,McNeese,Northwestern St.,away,72.0,71,65
-2026-12-19,Northwestern St.,McNeese,home,28.0,65,71
-2026-12-19,Abilene Christian,Stetson,away,56.0,77,75
-2026-12-19,Stetson,Abilene Christian,home,44.0,75,77
+2026-12-19,McNeese,Northwestern St.,away,71.0,71,65
+2026-12-19,Northwestern St.,McNeese,home,29.0,65,71
+2026-12-19,Abilene Christian,Stetson,away,55.0,77,75
+2026-12-19,Stetson,Abilene Christian,home,45.0,75,77
 2026-12-19,Queens,North Alabama,away,66.0,86,82
 2026-12-19,North Alabama,Queens,home,34.0,82,86
 2026-12-19,Western Carolina,Furman,away,28.0,72,79
@@ -12139,132 +12139,132 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-19,Akron,Bowling Green,home,77.0,78,70
 2026-12-19,Marshall,Louisiana,away,67.0,69,64
 2026-12-19,Louisiana,Marshall,home,33.0,64,69
-2026-12-19,Coastal Carolina,Troy,away,40.0,67,70
-2026-12-19,Troy,Coastal Carolina,home,60.0,70,67
+2026-12-19,Coastal Carolina,Troy,away,40.0,67,69
+2026-12-19,Troy,Coastal Carolina,home,60.0,69,67
 2026-12-19,Bellarmine,Austin Peay,away,40.0,69,72
 2026-12-19,Austin Peay,Bellarmine,home,60.0,72,69
-2026-12-19,Southeastern Louisiana,East Texas A&M,away,40.0,70,72
-2026-12-19,East Texas A&M,Southeastern Louisiana,home,60.0,72,70
-2026-12-19,North Florida,UT Arlington,away,30.0,80,86
-2026-12-19,UT Arlington,North Florida,home,70.0,86,80
+2026-12-19,Southeastern Louisiana,East Texas A&M,away,40.0,69,72
+2026-12-19,East Texas A&M,Southeastern Louisiana,home,60.0,72,69
+2026-12-19,North Florida,UT Arlington,away,30.0,80,85
+2026-12-19,UT Arlington,North Florida,home,70.0,85,80
 2026-12-19,Lindenwood,Kansas City,away,34.0,71,76
 2026-12-19,Kansas City,Lindenwood,home,66.0,76,71
-2026-12-19,West Florida,West Georgia,away,39.0,74,77
-2026-12-19,West Georgia,West Florida,home,61.0,77,74
-2026-12-19,Wofford,Samford,away,29.0,76,82
-2026-12-19,Samford,Wofford,home,71.0,82,76
-2026-12-19,Nicholls,Incarnate Word,away,38.0,69,73
-2026-12-19,Incarnate Word,Nicholls,home,62.0,73,69
+2026-12-19,Wofford,Samford,away,30.0,76,82
+2026-12-19,Samford,Wofford,home,70.0,82,76
+2026-12-19,West Florida,West Georgia,away,39.0,73,77
+2026-12-19,West Georgia,West Florida,home,61.0,77,73
 2026-12-19,Tennessee Tech,The Citadel,away,79.0,86,77
 2026-12-19,The Citadel,Tennessee Tech,home,21.0,77,86
-2026-12-19,Chicago St.,South Dakota,away,34.0,69,74
-2026-12-19,South Dakota,Chicago St.,home,66.0,74,69
 2026-12-19,Presbyterian,Navy,away,64.0,71,67
 2026-12-19,Navy,Presbyterian,home,36.0,67,71
+2026-12-19,Chicago St.,South Dakota,away,34.0,69,74
+2026-12-19,South Dakota,Chicago St.,home,66.0,74,69
 2026-12-19,Radford,UNC Wilmington,away,19.0,69,79
 2026-12-19,UNC Wilmington,Radford,home,81.0,79,69
 2026-12-19,Morehead St.,UNC Asheville,away,33.0,69,74
 2026-12-19,UNC Asheville,Morehead St.,home,67.0,74,69
+2026-12-19,Nicholls,Incarnate Word,away,35.0,68,73
+2026-12-19,Incarnate Word,Nicholls,home,65.0,73,68
 2026-12-19,Southeast Missouri,Lipscomb,away,28.0,76,82
 2026-12-19,Lipscomb,Southeast Missouri,home,72.0,82,76
-2026-12-19,Sacramento St.,Fresno St.,away,23.0,73,81
-2026-12-19,Fresno St.,Sacramento St.,home,77.0,81,73
+2026-12-19,Sacramento St.,Fresno St.,away,24.0,73,81
+2026-12-19,Fresno St.,Sacramento St.,home,76.0,81,73
 2026-12-19,UNC Greensboro,East Tennessee St.,away,26.0,68,75
 2026-12-19,East Tennessee St.,UNC Greensboro,home,74.0,75,68
-2026-12-19,LSU New Orleans,Houston Christian,away,24.0,75,83
-2026-12-19,Houston Christian,LSU New Orleans,home,76.0,83,75
 2026-12-19,Monmouth,Penn,away,19.0,71,81
 2026-12-19,Penn,Monmouth,home,81.0,81,71
-2026-12-19,Murray St.,Indiana St.,away,90.0,82,67
-2026-12-19,Indiana St.,Murray St.,home,10.0,67,82
+2026-12-19,LSU New Orleans,Houston Christian,away,22.0,74,83
+2026-12-19,Houston Christian,LSU New Orleans,home,78.0,83,74
+2026-12-19,Murray St.,Indiana St.,away,92.0,83,67
+2026-12-19,Indiana St.,Murray St.,home,8.0,67,83
 2026-12-19,Georgia Southern,Arkansas St.,away,15.0,79,90
 2026-12-19,Arkansas St.,Georgia Southern,home,85.0,90,79
-2026-12-19,Alabama A&M,Tennessee St.,away,18.0,67,78
-2026-12-19,Tennessee St.,Alabama A&M,home,82.0,78,67
+2026-12-19,Alabama A&M,Tennessee St.,away,17.0,67,78
+2026-12-19,Tennessee St.,Alabama A&M,home,83.0,78,67
 2026-12-19,Ball St.,Miami OH,away,13.0,67,80
 2026-12-19,Miami OH,Ball St.,home,87.0,80,67
 2026-12-19,Stonehill,Massachusetts,away,15.0,63,75
 2026-12-19,Massachusetts,Stonehill,home,85.0,75,63
 2026-12-19,Lafayette,Penn St.,away,10.0,67,82
 2026-12-19,Penn St.,Lafayette,home,90.0,82,67
-2026-12-19,Eastern Michigan,Louisville,away,4.0,60,79
-2026-12-19,Louisville,Eastern Michigan,home,96.0,79,60
-2026-12-19,Albany,Drexel,away,13.0,63,76
-2026-12-19,Drexel,Albany,home,87.0,76,63
-2026-12-19,Maryland Eastern Shore,Hampton,away,16.0,56,67
-2026-12-19,Hampton,Maryland Eastern Shore,home,84.0,67,56
+2026-12-19,Eastern Michigan,Louisville,away,4.0,59,79
+2026-12-19,Louisville,Eastern Michigan,home,96.0,79,59
+2026-12-19,Albany,Drexel,away,14.0,63,76
+2026-12-19,Drexel,Albany,home,86.0,76,63
+2026-12-19,Maryland Eastern Shore,Hampton,away,15.0,55,67
+2026-12-19,Hampton,Maryland Eastern Shore,home,85.0,67,55
 2026-12-19,Morgan St.,Longwood,away,10.0,72,86
 2026-12-19,Longwood,Morgan St.,home,90.0,86,72
 2026-12-19,Eastern Illinois,Northern Illinois,away,10.0,64,78
 2026-12-19,Northern Illinois,Eastern Illinois,home,90.0,78,64
 2026-12-19,Jacksonville,USC,away,2.0,61,85
 2026-12-19,USC,Jacksonville,home,98.0,85,61
-2026-12-19,Mercyhurst,St. Bonaventure,away,8.0,59,74
-2026-12-19,St. Bonaventure,Mercyhurst,home,92.0,74,59
+2026-12-19,Mercyhurst,St. Bonaventure,away,8.0,58,74
+2026-12-19,St. Bonaventure,Mercyhurst,home,92.0,74,58
 2026-12-19,Texas Southern,Texas St.,away,3.0,62,83
 2026-12-19,Texas St.,Texas Southern,home,97.0,83,62
 2026-12-19,Quinnipiac,UCLA,away,1.0,58,87
 2026-12-19,UCLA,Quinnipiac,home,99.0,87,58
-2026-12-19,Coppin St.,Saint Joseph's,away,4.0,57,76
-2026-12-19,Saint Joseph's,Coppin St.,home,96.0,76,57
-2026-12-19,Holy Cross,TCU,away,0.09999999999999432,54,90
-2026-12-19,TCU,Holy Cross,home,99.9,90,54
-2026-12-20,Virginia,Connecticut,away,45.0,73,74
-2026-12-20,Connecticut,Virginia,home,55.0,74,73
-2026-12-20,Houston,Florida St.,away,84.0,82,71
-2026-12-20,Florida St.,Houston,home,16.0,71,82
+2026-12-19,Coppin St.,Saint Joseph's,away,4.0,57,77
+2026-12-19,Saint Joseph's,Coppin St.,home,96.0,77,57
+2026-12-19,Holy Cross,TCU,away,0.09999999999999432,55,89
+2026-12-19,TCU,Holy Cross,home,99.9,89,55
+2026-12-20,Virginia,Connecticut,away,46.0,73,74
+2026-12-20,Connecticut,Virginia,home,54.0,74,73
+2026-12-20,Houston,Florida St.,away,85.0,83,71
+2026-12-20,Florida St.,Houston,home,15.0,71,83
 2026-12-20,Illinois,Missouri,away,92.0,93,77
 2026-12-20,Missouri,Illinois,home,8.0,77,93
 2026-12-20,Colorado St.,Florida Atlantic,away,61.0,81,78
 2026-12-20,Florida Atlantic,Colorado St.,home,39.0,78,81
 2026-12-20,Loyola Chicago,Nevada,away,28.0,66,73
 2026-12-20,Nevada,Loyola Chicago,home,72.0,73,66
-2026-12-20,UC Irvine,Hawaii,away,58.0,70,68
-2026-12-20,Hawaii,UC Irvine,home,42.0,68,70
+2026-12-20,UC Irvine,Hawaii,away,57.0,70,68
+2026-12-20,Hawaii,UC Irvine,home,43.0,68,70
 2026-12-20,San Diego,Arizona St.,away,24.0,66,74
 2026-12-20,Arizona St.,San Diego,home,76.0,74,66
 2026-12-20,Siena,Colgate,away,52.0,82,81
 2026-12-20,Colgate,Siena,home,48.0,81,82
 2026-12-20,Boston University,UMass Lowell,away,45.0,69,70
 2026-12-20,UMass Lowell,Boston University,home,55.0,70,69
-2026-12-20,Bethune Cookman,North Texas,away,26.0,68,75
-2026-12-20,North Texas,Bethune Cookman,home,74.0,75,68
-2026-12-20,Vermont,Robert Morris,away,45.0,68,70
-2026-12-20,Robert Morris,Vermont,home,55.0,70,68
-2026-12-20,Idaho St.,North Dakota St.,away,36.0,76,80
-2026-12-20,North Dakota St.,Idaho St.,home,64.0,80,76
+2026-12-20,Bethune Cookman,North Texas,away,28.0,67,74
+2026-12-20,North Texas,Bethune Cookman,home,72.0,74,67
+2026-12-20,Vermont,Robert Morris,away,45.0,68,69
+2026-12-20,Robert Morris,Vermont,home,55.0,69,68
 2026-12-20,Utah Tech,Cal St. Fullerton,away,24.0,77,85
 2026-12-20,Cal St. Fullerton,Utah Tech,home,76.0,85,77
 2026-12-20,Northwestern,Oklahoma St.,away,9.0,66,81
 2026-12-20,Oklahoma St.,Northwestern,home,91.0,81,66
-2026-12-20,Delaware,Bryant,away,69.0,69,64
-2026-12-20,Bryant,Delaware,home,31.0,64,69
 2026-12-20,Kent St.,Nebraska Omaha,away,73.0,75,68
 2026-12-20,Nebraska Omaha,Kent St.,home,27.0,68,75
+2026-12-20,Delaware,Bryant,away,69.0,69,64
+2026-12-20,Bryant,Delaware,home,31.0,64,69
+2026-12-20,Manhattan,New Hampshire,away,41.0,68,71
+2026-12-20,New Hampshire,Manhattan,home,59.0,71,68
 2026-12-20,Sacred Heart,Dartmouth,away,35.0,76,81
 2026-12-20,Dartmouth,Sacred Heart,home,65.0,81,76
-2026-12-20,Manhattan,New Hampshire,away,38.0,67,71
-2026-12-20,New Hampshire,Manhattan,home,62.0,71,67
-2026-12-20,Northern Kentucky,Harvard,away,33.0,66,71
-2026-12-20,Harvard,Northern Kentucky,home,67.0,71,66
-2026-12-20,Portland St.,Oregon,away,11.0,70,83
-2026-12-20,Oregon,Portland St.,home,89.0,83,70
-2026-12-20,Howard,UTEP,away,23.0,66,74
-2026-12-20,UTEP,Howard,home,77.0,74,66
+2026-12-20,Idaho St.,North Dakota St.,away,33.0,75,80
+2026-12-20,North Dakota St.,Idaho St.,home,67.0,80,75
+2026-12-20,Howard,UTEP,away,26.0,66,73
+2026-12-20,UTEP,Howard,home,74.0,73,66
+2026-12-20,Northern Kentucky,Harvard,away,32.0,66,71
+2026-12-20,Harvard,Northern Kentucky,home,68.0,71,66
+2026-12-20,Portland St.,Oregon,away,12.0,71,84
+2026-12-20,Oregon,Portland St.,home,88.0,84,71
 2026-12-20,Lehigh,FIU,away,23.0,72,81
 2026-12-20,FIU,Lehigh,home,77.0,81,72
-2026-12-20,North Dakota,Montana St.,away,16.0,68,80
-2026-12-20,Montana St.,North Dakota,home,84.0,80,68
+2026-12-20,North Dakota,Montana St.,away,17.0,69,80
+2026-12-20,Montana St.,North Dakota,home,83.0,80,69
 2026-12-20,Niagara,Duquesne,away,9.0,65,80
 2026-12-20,Duquesne,Niagara,home,91.0,80,65
+2026-12-20,Southern,California,away,4.0,67,86
+2026-12-20,California,Southern,home,96.0,86,67
 2026-12-20,Central Connecticut,Fordham,away,8.0,58,74
 2026-12-20,Fordham,Central Connecticut,home,92.0,74,58
-2026-12-20,Southern,California,away,4.0,65,85
-2026-12-20,California,Southern,home,96.0,85,65
-2026-12-20,Fairleigh Dickinson,Nebraska,away,1.0,59,86
-2026-12-20,Nebraska,Fairleigh Dickinson,home,99.0,86,59
-2026-12-20,Jackson St.,Saint Louis,away,2.0,66,90
-2026-12-20,Saint Louis,Jackson St.,home,98.0,90,66
+2026-12-20,Fairleigh Dickinson,Nebraska,away,1.0,58,86
+2026-12-20,Nebraska,Fairleigh Dickinson,home,99.0,86,58
+2026-12-20,Jackson St.,Saint Louis,away,1.0,66,90
+2026-12-20,Saint Louis,Jackson St.,home,99.0,90,66
 2026-12-20,New Haven,Boston College,away,4.0,51,71
 2026-12-20,Boston College,New Haven,home,96.0,71,51
 2026-12-20,Army,Rutgers,away,1.0,61,86
@@ -12275,56 +12275,56 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-20,Georgia,Gardner Webb,home,99.0,88,62
 2026-12-20,Alcorn St.,Minnesota,away,0.4000000000000057,59,89
 2026-12-20,Minnesota,Alcorn St.,home,99.6,89,59
-2026-12-21,Texas Tech,Duke,away,37.0,67,71
-2026-12-21,Duke,Texas Tech,home,63.0,71,67
-2026-12-21,Alabama,Iowa,away,51.0,81,80
-2026-12-21,Iowa,Alabama,home,49.0,80,81
-2026-12-21,New Mexico,Oregon St.,away,50.0,82,83
-2026-12-21,Oregon St.,New Mexico,home,50.0,83,82
-2026-12-21,Boise St.,Santa Clara,away,61.0,86,83
-2026-12-21,Santa Clara,Boise St.,home,39.0,83,86
-2026-12-21,George Washington,Utah St.,away,16.0,73,84
-2026-12-21,Utah St.,George Washington,home,84.0,84,73
-2026-12-21,San Francisco,Tulsa,away,37.0,66,69
-2026-12-21,Tulsa,San Francisco,home,63.0,69,66
-2026-12-21,Stephen F. Austin,Texas A&M Corpus Chris,away,53.0,73,72
-2026-12-21,Texas A&M Corpus Chris,Stephen F. Austin,home,47.0,72,73
-2026-12-21,Lamar,UT Rio Grande Valley,away,53.0,78,77
-2026-12-21,UT Rio Grande Valley,Lamar,home,47.0,77,78
-2026-12-21,Cornell,Monmouth,away,56.0,77,76
-2026-12-21,Monmouth,Cornell,home,44.0,76,77
-2026-12-21,Green Bay,South Dakota St.,away,36.0,73,77
-2026-12-21,South Dakota St.,Green Bay,home,64.0,77,73
+2026-12-21,Texas Tech,Duke,away,36.0,67,71
+2026-12-21,Duke,Texas Tech,home,64.0,71,67
+2026-12-21,Alabama,Iowa,away,53.0,80,79
+2026-12-21,Iowa,Alabama,home,47.0,79,80
+2026-12-21,New Mexico,Oregon St.,away,48.0,82,83
+2026-12-21,Oregon St.,New Mexico,home,52.0,83,82
+2026-12-21,Boise St.,Santa Clara,away,60.0,86,83
+2026-12-21,Santa Clara,Boise St.,home,40.0,83,86
+2026-12-21,George Washington,Utah St.,away,16.0,72,84
+2026-12-21,Utah St.,George Washington,home,84.0,84,72
+2026-12-21,San Francisco,Tulsa,away,38.0,66,69
+2026-12-21,Tulsa,San Francisco,home,62.0,69,66
+2026-12-21,Stephen F. Austin,Texas A&M Corpus Chris,away,54.0,73,72
+2026-12-21,Texas A&M Corpus Chris,Stephen F. Austin,home,46.0,72,73
+2026-12-21,Lamar,UT Rio Grande Valley,away,53.0,77,76
+2026-12-21,UT Rio Grande Valley,Lamar,home,47.0,76,77
+2026-12-21,Cornell,Monmouth,away,56.0,77,75
+2026-12-21,Monmouth,Cornell,home,44.0,75,77
+2026-12-21,Belmont,Illinois St.,away,25.0,67,74
+2026-12-21,Illinois St.,Belmont,home,75.0,74,67
+2026-12-21,Green Bay,South Dakota St.,away,35.0,73,77
+2026-12-21,South Dakota St.,Green Bay,home,65.0,77,73
 2026-12-21,Abilene Christian,Florida Gulf Coast,away,38.0,73,77
 2026-12-21,Florida Gulf Coast,Abilene Christian,home,62.0,77,73
-2026-12-21,Eastern Kentucky,Air Force,away,43.0,79,81
-2026-12-21,Air Force,Eastern Kentucky,home,57.0,81,79
+2026-12-21,Eastern Kentucky,Air Force,away,44.0,79,81
+2026-12-21,Air Force,Eastern Kentucky,home,56.0,81,79
 2026-12-21,Lipscomb,Austin Peay,away,39.0,76,79
 2026-12-21,Austin Peay,Lipscomb,home,61.0,79,76
-2026-12-21,Belmont,Illinois St.,away,23.0,66,74
-2026-12-21,Illinois St.,Belmont,home,77.0,74,66
-2026-12-21,Tarleton St.,Stetson,away,62.0,75,72
-2026-12-21,Stetson,Tarleton St.,home,38.0,72,75
+2026-12-21,Tarleton St.,Stetson,away,61.0,75,72
+2026-12-21,Stetson,Tarleton St.,home,39.0,72,75
 2026-12-21,Appalachian St.,Grambling St.,away,67.0,70,65
 2026-12-21,Grambling St.,Appalachian St.,home,33.0,65,70
 2026-12-21,LSU New Orleans,Incarnate Word,away,45.0,74,76
 2026-12-21,Incarnate Word,LSU New Orleans,home,55.0,76,74
-2026-12-21,McNeese,East Texas A&M,away,76.0,77,69
-2026-12-21,East Texas A&M,McNeese,home,24.0,69,77
-2026-12-21,SIUE,Kansas City,away,34.0,67,71
-2026-12-21,Kansas City,SIUE,home,66.0,71,67
+2026-12-21,McNeese,East Texas A&M,away,76.0,76,68
+2026-12-21,East Texas A&M,McNeese,home,24.0,68,76
+2026-12-21,SIUE,Kansas City,away,35.0,67,71
+2026-12-21,Kansas City,SIUE,home,65.0,71,67
 2026-12-21,Southeastern Louisiana,Northwestern St.,away,36.0,64,68
 2026-12-21,Northwestern St.,Southeastern Louisiana,home,64.0,68,64
 2026-12-21,Illinois Chicago,Missouri St.,away,73.0,70,63
 2026-12-21,Missouri St.,Illinois Chicago,home,27.0,63,70
-2026-12-21,Merrimack,Maine,away,66.0,66,62
-2026-12-21,Maine,Merrimack,home,34.0,62,66
-2026-12-21,West Florida,North Alabama,away,30.0,73,79
-2026-12-21,North Alabama,West Florida,home,70.0,79,73
+2026-12-21,UNC Asheville,UAB,away,27.0,72,79
+2026-12-21,UAB,UNC Asheville,home,73.0,79,72
+2026-12-21,Merrimack,Maine,away,66.0,66,61
+2026-12-21,Maine,Merrimack,home,34.0,61,66
 2026-12-21,Queens,West Georgia,away,76.0,87,79
 2026-12-21,West Georgia,Queens,home,24.0,79,87
-2026-12-21,UNC Asheville,UAB,away,23.0,71,79
-2026-12-21,UAB,UNC Asheville,home,77.0,79,71
+2026-12-21,West Florida,North Alabama,away,30.0,73,79
+2026-12-21,North Alabama,West Florida,home,70.0,79,73
 2026-12-21,Bradley,Northern Iowa,away,25.0,65,73
 2026-12-21,Northern Iowa,Bradley,home,75.0,73,65
 2026-12-21,Bucknell,Hofstra,away,25.0,60,68
@@ -12335,24 +12335,24 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-21,Richmond,Lafayette,home,85.0,80,68
 2026-12-21,Northern Illinois,Arizona,away,1.0,65,90
 2026-12-21,Arizona,Northern Illinois,home,99.0,90,65
-2026-12-21,Jacksonville St.,Wichita St.,away,6.0,64,82
-2026-12-21,Wichita St.,Jacksonville St.,home,94.0,82,64
+2026-12-21,Jacksonville St.,Wichita St.,away,6.0,64,81
+2026-12-21,Wichita St.,Jacksonville St.,home,94.0,81,64
 2026-12-21,Lindenwood,Kansas St.,away,10.0,66,80
 2026-12-21,Kansas St.,Lindenwood,home,90.0,80,66
 2026-12-21,Northern Arizona,Iowa St.,away,2.0,58,82
 2026-12-21,Iowa St.,Northern Arizona,home,98.0,82,58
-2026-12-21,North Florida,Texas A&M,away,0.4000000000000057,72,102
-2026-12-21,Texas A&M,North Florida,home,99.6,102,72
-2026-12-21,Cal Baptist,Purdue,away,3.0,57,77
-2026-12-21,Purdue,Cal Baptist,home,97.0,77,57
+2026-12-21,North Florida,Texas A&M,away,1.0,73,101
+2026-12-21,Texas A&M,North Florida,home,99.0,101,73
+2026-12-21,Cal Baptist,Purdue,away,4.0,57,77
+2026-12-21,Purdue,Cal Baptist,home,96.0,77,57
 2026-12-21,VMI,Virginia Tech,away,2.0,64,87
 2026-12-21,Virginia Tech,VMI,home,98.0,87,64
 2026-12-21,The Citadel,North Carolina,away,2.0,61,84
 2026-12-21,North Carolina,The Citadel,home,98.0,84,61
-2026-12-21,Cleveland St.,Pittsburgh,away,2.0,61,85
-2026-12-21,Pittsburgh,Cleveland St.,home,98.0,85,61
 2026-12-21,Milwaukee,Vanderbilt,away,0.20000000000000284,58,91
 2026-12-21,Vanderbilt,Milwaukee,home,99.8,91,58
+2026-12-21,Cleveland St.,Pittsburgh,away,1.0,61,86
+2026-12-21,Pittsburgh,Cleveland St.,home,99.0,86,61
 2026-12-21,Le Moyne,Notre Dame,away,1.0,61,86
 2026-12-21,Notre Dame,Le Moyne,home,99.0,86,61
 2026-12-21,Prairie View A&M,Texas,away,0.20000000000000284,56,89
@@ -12363,26 +12363,26 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-21,Miami FL,USC Upstate,home,99.9,90,54
 2026-12-21,Loyola MD,High Point,away,1.0,55,83
 2026-12-21,High Point,Loyola MD,home,99.0,83,55
-2026-12-21,South Carolina St.,West Virginia,away,0.20000000000000284,51,85
-2026-12-21,West Virginia,South Carolina St.,home,99.8,85,51
-2026-12-21,Florida A&M,Florida,away,0.010000000000005116,53,94
-2026-12-21,Florida,Florida A&M,home,99.99,94,53
-2026-12-22,Creighton,Xavier,away,48.0,79,80
-2026-12-22,Xavier,Creighton,home,52.0,80,79
-2026-12-22,Providence,Villanova,away,42.0,67,69
-2026-12-22,Villanova,Providence,home,58.0,69,67
-2026-12-22,Oklahoma,SMU,away,35.0,72,76
-2026-12-22,SMU,Oklahoma,home,65.0,76,72
+2026-12-21,South Carolina St.,West Virginia,away,0.09999999999999432,51,85
+2026-12-21,West Virginia,South Carolina St.,home,99.9,85,51
+2026-12-21,Florida A&M,Florida,away,0.010000000000005116,52,93
+2026-12-21,Florida,Florida A&M,home,99.99,93,52
+2026-12-22,Creighton,Xavier,away,48.0,80,81
+2026-12-22,Xavier,Creighton,home,52.0,81,80
+2026-12-22,Providence,Villanova,away,43.0,67,69
+2026-12-22,Villanova,Providence,home,57.0,69,67
+2026-12-22,Oklahoma,SMU,away,37.0,72,76
+2026-12-22,SMU,Oklahoma,home,63.0,76,72
 2026-12-22,Wright St.,Miami OH,away,46.0,78,79
 2026-12-22,Miami OH,Wright St.,home,54.0,79,78
-2026-12-22,Saint Joseph's,Penn St.,away,42.0,74,76
-2026-12-22,Penn St.,Saint Joseph's,home,58.0,76,74
+2026-12-22,Saint Joseph's,Penn St.,away,43.0,74,76
+2026-12-22,Penn St.,Saint Joseph's,home,57.0,76,74
 2026-12-22,South Florida,Charleston,away,66.0,87,82
 2026-12-22,Charleston,South Florida,home,34.0,82,87
-2026-12-22,Wyoming,Loyola Marymount,away,69.0,74,68
-2026-12-22,Loyola Marymount,Wyoming,home,31.0,68,74
 2026-12-22,UC Santa Barbara,Fresno St.,away,72.0,76,69
 2026-12-22,Fresno St.,UC Santa Barbara,home,28.0,69,76
+2026-12-22,Wyoming,Loyola Marymount,away,69.0,74,68
+2026-12-22,Loyola Marymount,Wyoming,home,31.0,68,74
 2026-12-22,Southern Illinois,Drake,away,42.0,75,78
 2026-12-22,Drake,Southern Illinois,home,58.0,78,75
 2026-12-22,Furman,East Tennessee St.,away,53.0,74,73
@@ -12391,86 +12391,86 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-22,Princeton,Temple,home,60.0,75,72
 2026-12-22,American,Penn,away,35.0,75,80
 2026-12-22,Penn,American,home,65.0,80,75
-2026-12-22,Eastern Washington,Washington St.,away,33.0,73,78
-2026-12-22,Washington St.,Eastern Washington,home,67.0,78,73
-2026-12-22,Western Kentucky,Tulane,away,76.0,81,73
-2026-12-22,Tulane,Western Kentucky,home,24.0,73,81
+2026-12-22,Eastern Washington,Washington St.,away,33.0,72,77
+2026-12-22,Washington St.,Eastern Washington,home,67.0,77,72
 2026-12-22,Samford,Chattanooga,away,40.0,76,79
 2026-12-22,Chattanooga,Samford,home,60.0,79,76
 2026-12-22,Elon,Radford,away,44.0,70,72
 2026-12-22,Radford,Elon,home,56.0,72,70
-2026-12-22,Portland,Long Beach St.,away,46.0,73,74
-2026-12-22,Long Beach St.,Portland,home,54.0,74,73
-2026-12-22,Towson,UCF,away,18.0,67,77
-2026-12-22,UCF,Towson,home,82.0,77,67
+2026-12-22,Western Kentucky,Tulane,away,76.0,81,73
+2026-12-22,Tulane,Western Kentucky,home,24.0,73,81
+2026-12-22,Towson,UCF,away,19.0,67,77
+2026-12-22,UCF,Towson,home,81.0,77,67
+2026-12-22,Portland,Long Beach St.,away,47.0,73,74
+2026-12-22,Long Beach St.,Portland,home,53.0,74,73
 2026-12-22,Western Carolina,Wofford,away,56.0,77,76
 2026-12-22,Wofford,Western Carolina,home,44.0,76,77
-2026-12-22,UC San Diego,San Jose St.,away,30.0,77,83
-2026-12-22,San Jose St.,UC San Diego,home,70.0,83,77
+2026-12-22,UC San Diego,San Jose St.,away,30.0,76,83
+2026-12-22,San Jose St.,UC San Diego,home,70.0,83,76
 2026-12-22,Buffalo,Rhode Island,away,26.0,68,75
 2026-12-22,Rhode Island,Buffalo,home,74.0,75,68
-2026-12-22,Charleston Southern,IU Indy,away,41.0,76,78
-2026-12-22,IU Indy,Charleston Southern,home,59.0,78,76
 2026-12-22,Pacific,Sacramento St.,away,68.0,72,67
 2026-12-22,Sacramento St.,Pacific,home,32.0,67,72
+2026-12-22,Charleston Southern,IU Indy,away,41.0,76,78
+2026-12-22,IU Indy,Charleston Southern,home,59.0,78,76
 2026-12-22,St. Thomas,Stanford,away,18.0,66,77
 2026-12-22,Stanford,St. Thomas,home,82.0,77,66
 2026-12-22,Fairfield,New Hampshire,away,54.0,67,66
 2026-12-22,New Hampshire,Fairfield,home,46.0,66,67
-2026-12-22,Evansville,Valparaiso,away,26.0,70,78
-2026-12-22,Valparaiso,Evansville,home,74.0,78,70
-2026-12-22,North Dakota St.,CSUN,away,27.0,81,88
-2026-12-22,CSUN,North Dakota St.,home,73.0,88,81
+2026-12-22,Evansville,Valparaiso,away,27.0,70,78
+2026-12-22,Valparaiso,Evansville,home,73.0,78,70
+2026-12-22,North Dakota St.,CSUN,away,27.0,80,88
+2026-12-22,CSUN,North Dakota St.,home,73.0,88,80
 2026-12-22,Coastal Carolina,William & Mary,away,27.0,73,80
 2026-12-22,William & Mary,Coastal Carolina,home,73.0,80,73
 2026-12-22,Tennessee Martin,Davidson,away,18.0,62,72
 2026-12-22,Davidson,Tennessee Martin,home,82.0,72,62
 2026-12-22,Stony Brook,Brown,away,70.0,70,64
 2026-12-22,Brown,Stony Brook,home,30.0,64,70
-2026-12-22,Mercer,Tennessee Tech,away,18.0,82,93
-2026-12-22,Tennessee Tech,Mercer,home,82.0,93,82
+2026-12-22,Mercer,Tennessee Tech,away,17.0,82,93
+2026-12-22,Tennessee Tech,Mercer,home,83.0,93,82
 2026-12-22,Cal St. Bakersfield,San Diego,away,19.0,68,78
 2026-12-22,San Diego,Cal St. Bakersfield,home,81.0,78,68
 2026-12-22,Longwood,Georgia Tech,away,21.0,79,88
 2026-12-22,Georgia Tech,Longwood,home,79.0,88,79
+2026-12-22,UC Davis,Seattle,away,15.0,63,75
+2026-12-22,Seattle,UC Davis,home,85.0,75,63
 2026-12-22,Colgate,Clemson,away,16.0,61,72
 2026-12-22,Clemson,Colgate,home,84.0,72,61
 2026-12-22,Cal Poly,UNLV,away,14.0,74,86
 2026-12-22,UNLV,Cal Poly,home,86.0,86,74
-2026-12-22,UC Davis,Seattle,away,13.0,63,76
-2026-12-22,Seattle,UC Davis,home,87.0,76,63
+2026-12-22,Bethune Cookman,Florida St.,away,8.0,72,88
+2026-12-22,Florida St.,Bethune Cookman,home,92.0,88,72
 2026-12-22,Western Michigan,USC,away,4.0,63,83
 2026-12-22,USC,Western Michigan,home,96.0,83,63
-2026-12-22,Bethune Cookman,Florida St.,away,7.0,72,89
-2026-12-22,Florida St.,Bethune Cookman,home,93.0,89,72
 2026-12-22,Northeastern,California,away,9.0,70,85
 2026-12-22,California,Northeastern,home,91.0,85,70
-2026-12-22,Jackson St.,Louisiana Tech,away,18.0,63,73
-2026-12-22,Louisiana Tech,Jackson St.,home,82.0,73,63
 2026-12-22,Norfolk St.,Drexel,away,18.0,65,76
 2026-12-22,Drexel,Norfolk St.,home,82.0,76,65
+2026-12-22,Jackson St.,Louisiana Tech,away,16.0,63,74
+2026-12-22,Louisiana Tech,Jackson St.,home,84.0,74,63
 2026-12-22,Alabama St.,Hawaii,away,15.0,62,74
 2026-12-22,Hawaii,Alabama St.,home,85.0,74,62
-2026-12-22,North Carolina A&T,Charlotte,away,11.0,64,78
-2026-12-22,Charlotte,North Carolina A&T,home,89.0,78,64
 2026-12-22,Harvard,Saint Mary's,away,6.0,62,80
 2026-12-22,Saint Mary's,Harvard,home,94.0,80,62
-2026-12-22,Southern Utah,Utah,away,12.0,66,79
-2026-12-22,Utah,Southern Utah,home,88.0,79,66
-2026-12-22,Texas Southern,Rice,away,10.0,68,82
-2026-12-22,Rice,Texas Southern,home,90.0,82,68
 2026-12-22,Houston Christian,TCU,away,3.0,66,87
 2026-12-22,TCU,Houston Christian,home,97.0,87,66
-2026-12-22,Southern Miss,Mississippi,away,1.0,62,87
-2026-12-22,Mississippi,Southern Miss,home,99.0,87,62
+2026-12-22,Southern Utah,Utah,away,12.0,66,79
+2026-12-22,Utah,Southern Utah,home,88.0,79,66
+2026-12-22,Texas Southern,Rice,away,11.0,68,82
+2026-12-22,Rice,Texas Southern,home,89.0,82,68
+2026-12-22,North Carolina A&T,Charlotte,away,9.0,63,78
+2026-12-22,Charlotte,North Carolina A&T,home,91.0,78,63
 2026-12-22,Little Rock,Memphis,away,4.0,72,92
 2026-12-22,Memphis,Little Rock,home,96.0,92,72
+2026-12-22,Southern Miss,Mississippi,away,1.0,62,87
+2026-12-22,Mississippi,Southern Miss,home,99.0,87,62
 2026-12-22,Presbyterian,Wake Forest,away,4.0,65,85
 2026-12-22,Wake Forest,Presbyterian,home,96.0,85,65
-2026-12-22,North Dakota,Colorado,away,5.0,66,84
-2026-12-22,Colorado,North Dakota,home,95.0,84,66
-2026-12-22,Bryant,George Mason,away,7.0,56,73
-2026-12-22,George Mason,Bryant,home,93.0,73,56
+2026-12-22,North Dakota,Colorado,away,6.0,66,84
+2026-12-22,Colorado,North Dakota,home,94.0,84,66
+2026-12-22,Bryant,George Mason,away,8.0,56,73
+2026-12-22,George Mason,Bryant,home,92.0,73,56
 2026-12-22,La Salle,BYU,away,1.0,69,94
 2026-12-22,BYU,La Salle,home,99.0,94,69
 2026-12-22,UC Riverside,UCLA,away,1.0,61,87
@@ -12483,22 +12483,22 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-22,N.C. State,Alabama A&M,home,97.0,86,64
 2026-12-22,Central Michigan,Arkansas,away,1.0,65,90
 2026-12-22,Arkansas,Central Michigan,home,99.0,90,65
-2026-12-22,Indiana St.,Kansas,away,0.20000000000000284,60,93
-2026-12-22,Kansas,Indiana St.,home,99.8,93,60
+2026-12-22,Indiana St.,Kansas,away,0.20000000000000284,59,92
+2026-12-22,Kansas,Indiana St.,home,99.8,92,59
+2026-12-22,Stonehill,Boston College,away,5.0,57,75
+2026-12-22,Boston College,Stonehill,home,95.0,75,57
 2026-12-22,LIU,San Diego St.,away,2.0,62,85
 2026-12-22,San Diego St.,LIU,home,98.0,85,62
 2026-12-22,Louisiana,LSU,away,1.0,55,81
 2026-12-22,LSU,Louisiana,home,99.0,81,55
-2026-12-22,Stonehill,Boston College,away,5.0,57,75
-2026-12-22,Boston College,Stonehill,home,95.0,75,57
 2026-12-22,Purdue Fort Wayne,Wisconsin,away,4.0,62,82
 2026-12-22,Wisconsin,Purdue Fort Wayne,home,96.0,82,62
 2026-12-22,Lehigh,Auburn,away,1.0,59,86
 2026-12-22,Auburn,Lehigh,home,99.0,86,59
 2026-12-22,Chicago St.,Missouri,away,2.0,60,83
 2026-12-22,Missouri,Chicago St.,home,98.0,83,60
-2026-12-22,Coppin St.,James Madison,away,6.0,59,76
-2026-12-22,James Madison,Coppin St.,home,94.0,76,59
+2026-12-22,Coppin St.,James Madison,away,6.0,59,77
+2026-12-22,James Madison,Coppin St.,home,94.0,77,59
 2026-12-22,Binghamton,Syracuse,away,3.0,59,81
 2026-12-22,Syracuse,Binghamton,home,97.0,81,59
 2026-12-22,Sacred Heart,Kentucky,away,1.0,65,90
@@ -12517,3 +12517,21 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2026-12-22,VCU,Morgan St.,home,99.6,89,58
 2026-12-22,Canisius,DePaul,away,0.29999999999999716,53,84
 2026-12-22,DePaul,Canisius,home,99.7,84,53
+2026-12-23,St. John's,Seton Hall,away,65.0,73,69
+2026-12-23,Seton Hall,St. John's,home,35.0,69,73
+2026-12-23,New Mexico,Boise St.,away,47.0,81,82
+2026-12-23,Boise St.,New Mexico,home,53.0,82,81
+2026-12-23,Marquette,Butler,away,68.0,74,69
+2026-12-23,Butler,Marquette,home,32.0,69,74
+2026-12-23,Oregon St.,Santa Clara,away,51.0,87,86
+2026-12-23,Santa Clara,Oregon St.,home,49.0,86,87
+2026-12-23,Georgetown,Connecticut,away,10.0,71,85
+2026-12-23,Connecticut,Georgetown,home,90.0,85,71
+2026-12-23,Ohio,Robert Morris,away,68.0,76,71
+2026-12-23,Robert Morris,Ohio,home,32.0,71,76
+2026-12-23,NJIT,Wagner,away,36.0,62,66
+2026-12-23,Wagner,NJIT,home,64.0,66,62
+2026-12-23,Idaho,Arizona St.,away,8.0,64,80
+2026-12-23,Arizona St.,Idaho,home,92.0,80,64
+2026-12-23,Southeastern Louisiana,Dayton,away,12.0,63,76
+2026-12-23,Dayton,Southeastern Louisiana,home,88.0,76,63
