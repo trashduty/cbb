@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:51:39.484110+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-18T15:03:55.864877+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -14,7 +14,7 @@
       "wins": 691,
       "losses": 628,
       "pushes": 4,
-      "pending": 80,
+      "pending": 81,
       "win_rate": 0.5238817285822593,
       "profit_units": 3.2749732811699923
     },
@@ -24,7 +24,7 @@
       "wins": 115,
       "losses": 123,
       "pushes": 0,
-      "pending": 18,
+      "pending": 19,
       "win_rate": 0.4831932773109244,
       "profit_units": -18.343348535198132
     },
@@ -159,7 +159,7 @@
       "profit_units": -18.7089046103274
     }
   ],
-  "snapshots": 11794,
+  "snapshots": 11806,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -110102,6 +110102,36 @@
       "edge_tier": "0\u20130.9%",
       "eligible": "yes",
       "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "b71cdea3b65816abb41daa79",
+      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
+      "game": "Michigan St Spartans vs. Gonzaga Bulldogs",
+      "home_team": "Michigan St Spartans",
+      "away_team": "Gonzaga Bulldogs",
+      "commence_time": "2026-12-19T22:00:00+00:00",
+      "game_date_et": "2026-12-19",
+      "captured_at": "2026-12-18T15:03:55.864877+00:00",
+      "book": "Caesars",
+      "bet_type": "Spread",
+      "selection": "Gonzaga Bulldogs",
+      "line": 2.0,
+      "odds": -110.0,
+      "model_prediction": 1.0,
+      "probability": 0.5320425632110974,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.008233039401573605,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "Yes",
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
