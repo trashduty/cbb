@@ -38817,7 +38817,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-18T02:51:30Z"
+    "last_update": "2026-12-18T03:24:16Z"
   },
   "a38859c528be1864b2403aa665353cda": {
     "id": "a38859c528be1864b2403aa665353cda",
@@ -38837,7 +38837,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-18T02:51:30Z"
+    "last_update": "2026-12-18T03:24:16Z"
   },
   "6600bacaef64592b07b9b4ab7112e001": {
     "id": "6600bacaef64592b07b9b4ab7112e001",
@@ -38857,7 +38857,7 @@
         "score": "47"
       }
     ],
-    "last_update": "2026-12-18T02:51:30Z"
+    "last_update": "2026-12-18T03:24:16Z"
   },
   "6c152f6e11106982e42f4eb900bb70cf": {
     "id": "6c152f6e11106982e42f4eb900bb70cf",
@@ -38877,7 +38877,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-18T02:51:30Z"
+    "last_update": "2026-12-18T03:24:16Z"
   },
   "b073759c046ab523e4ab20bf76781c0d": {
     "id": "b073759c046ab523e4ab20bf76781c0d",
@@ -38897,7 +38897,7 @@
         "score": "81"
       }
     ],
-    "last_update": "2026-12-18T02:51:30Z"
+    "last_update": "2026-12-18T03:24:16Z"
   },
   "91065d73bb0760d7f2758c95207ba0bc": {
     "id": "91065d73bb0760d7f2758c95207ba0bc",
@@ -38917,6 +38917,86 @@
         "score": "83"
       }
     ],
-    "last_update": "2026-12-18T02:51:30Z"
+    "last_update": "2026-12-18T03:24:16Z"
+  },
+  "1c0eebde831ae38f4f0f4fefc3ad108c": {
+    "id": "1c0eebde831ae38f4f0f4fefc3ad108c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T01:00:00Z",
+    "completed": true,
+    "home_team": "Duke Blue Devils",
+    "away_team": "Grambling St Tigers",
+    "scores": [
+      {
+        "name": "Duke Blue Devils",
+        "score": "99"
+      },
+      {
+        "name": "Grambling St Tigers",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-18T03:24:16Z"
+  },
+  "5dc483657b85ab36080abe90f40b9672": {
+    "id": "5dc483657b85ab36080abe90f40b9672",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T01:00:00Z",
+    "completed": true,
+    "home_team": "North Dakota Fighting Hawks",
+    "away_team": "Green Bay Phoenix",
+    "scores": [
+      {
+        "name": "North Dakota Fighting Hawks",
+        "score": "87"
+      },
+      {
+        "name": "Green Bay Phoenix",
+        "score": "80"
+      }
+    ],
+    "last_update": "2026-12-18T03:24:16Z"
+  },
+  "c52ccafedcf0cd491e822e00775c5f08": {
+    "id": "c52ccafedcf0cd491e822e00775c5f08",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T01:07:17Z",
+    "completed": true,
+    "home_team": "Howard Bison",
+    "away_team": "North Carolina A&T Aggies",
+    "scores": [
+      {
+        "name": "Howard Bison",
+        "score": "82"
+      },
+      {
+        "name": "North Carolina A&T Aggies",
+        "score": "56"
+      }
+    ],
+    "last_update": "2026-12-18T03:24:16Z"
+  },
+  "9b72e676273c1fcced1a1edf8cc8996f": {
+    "id": "9b72e676273c1fcced1a1edf8cc8996f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-18T01:30:00Z",
+    "completed": true,
+    "home_team": "Houston Christian Huskies",
+    "away_team": "Nicholls St Colonels",
+    "scores": [
+      {
+        "name": "Houston Christian Huskies",
+        "score": "85"
+      },
+      {
+        "name": "Nicholls St Colonels",
+        "score": "61"
+      }
+    ],
+    "last_update": "2026-12-18T03:24:16Z"
   }
 }
