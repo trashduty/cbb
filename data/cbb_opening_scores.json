@@ -39718,5 +39718,105 @@
       }
     ],
     "last_update": "2026-12-19T11:25:45Z"
+  },
+  "78868b5e71e58e68c662ab9dc52d42b2": {
+    "id": "78868b5e71e58e68c662ab9dc52d42b2",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T17:00:00Z",
+    "completed": true,
+    "home_team": "Georgetown Hoyas",
+    "away_team": "Seton Hall Pirates",
+    "scores": [
+      {
+        "name": "Georgetown Hoyas",
+        "score": "66"
+      },
+      {
+        "name": "Seton Hall Pirates",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-19T19:21:30Z"
+  },
+  "5d3d49570f7137b366a798678e5a21f8": {
+    "id": "5d3d49570f7137b366a798678e5a21f8",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T17:00:00Z",
+    "completed": true,
+    "home_team": "Kansas Jayhawks",
+    "away_team": "Ohio State Buckeyes",
+    "scores": [
+      {
+        "name": "Ohio State Buckeyes",
+        "score": "82"
+      },
+      {
+        "name": "Kansas Jayhawks",
+        "score": "90"
+      }
+    ],
+    "last_update": "2026-12-19T19:21:30Z"
+  },
+  "fbc2bcaffd01d479afb884f3733751f3": {
+    "id": "fbc2bcaffd01d479afb884f3733751f3",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T17:00:00Z",
+    "completed": true,
+    "home_team": "St. Bonaventure Bonnies",
+    "away_team": "Mercyhurst Lakers",
+    "scores": [
+      {
+        "name": "St. Bonaventure Bonnies",
+        "score": "64"
+      },
+      {
+        "name": "Mercyhurst Lakers",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-19T19:21:30Z"
+  },
+  "a503b7c827881d85703090a3fb671f05": {
+    "id": "a503b7c827881d85703090a3fb671f05",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T17:00:00Z",
+    "completed": true,
+    "home_team": "Providence Friars",
+    "away_team": "Syracuse Orange",
+    "scores": [
+      {
+        "name": "Syracuse Orange",
+        "score": "80"
+      },
+      {
+        "name": "Providence Friars",
+        "score": "60"
+      }
+    ],
+    "last_update": "2026-12-19T19:21:30Z"
+  },
+  "ef90de3df4a4b3c58b51edf394ad1367": {
+    "id": "ef90de3df4a4b3c58b51edf394ad1367",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T17:05:27Z",
+    "completed": true,
+    "home_team": "South Dakota Coyotes",
+    "away_team": "Chicago St Cougars",
+    "scores": [
+      {
+        "name": "South Dakota Coyotes",
+        "score": "71"
+      },
+      {
+        "name": "Chicago St Cougars",
+        "score": "53"
+      }
+    ],
+    "last_update": "2026-12-19T19:21:30Z"
   }
 }
