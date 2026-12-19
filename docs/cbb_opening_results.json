@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T21:51:34.371318+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-19T22:03:18.505686+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -14,7 +14,7 @@
       "wins": 722,
       "losses": 640,
       "pushes": 4,
-      "pending": 99,
+      "pending": 100,
       "win_rate": 0.5301027900146843,
       "profit_units": 19.66288199290141
     },
@@ -24,7 +24,7 @@
       "wins": 124,
       "losses": 126,
       "pushes": 0,
-      "pending": 27,
+      "pending": 28,
       "win_rate": 0.496,
       "profit_units": -13.16153035337995
     },
@@ -159,7 +159,7 @@
       "profit_units": -15.678904610327402
     }
   ],
-  "snapshots": 12298,
+  "snapshots": 12302,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -114754,6 +114754,36 @@
       "spread_consensus": "",
       "total_consensus": "Yes",
       "total_consensus_source": "capture",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "c98b38d86ebfca874313128c",
+      "event_id": "236e15ad1b14f8dd1b0641cedc8d363c",
+      "game": "Virginia Cavaliers vs. UConn Huskies",
+      "home_team": "Virginia Cavaliers",
+      "away_team": "UConn Huskies",
+      "commence_time": "2026-12-20T20:00:00+00:00",
+      "game_date_et": "2026-12-20",
+      "captured_at": "2026-12-19T22:03:18.505686+00:00",
+      "book": "DraftKings",
+      "bet_type": "Spread",
+      "selection": "Virginia Cavaliers",
+      "line": 2.5,
+      "odds": -119.0,
+      "model_prediction": 1.0,
+      "probability": 0.5504348160326231,
+      "implied_probability": 0.54337899543379,
+      "edge": 0.00705582059883314,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "Yes",
+      "total_consensus": "",
+      "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
