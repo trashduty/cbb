@@ -39737,7 +39737,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-19T19:21:30Z"
+    "last_update": "2026-12-19T19:51:32Z"
   },
   "5d3d49570f7137b366a798678e5a21f8": {
     "id": "5d3d49570f7137b366a798678e5a21f8",
@@ -39757,7 +39757,7 @@
         "score": "90"
       }
     ],
-    "last_update": "2026-12-19T19:21:30Z"
+    "last_update": "2026-12-19T19:51:32Z"
   },
   "fbc2bcaffd01d479afb884f3733751f3": {
     "id": "fbc2bcaffd01d479afb884f3733751f3",
@@ -39777,7 +39777,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-19T19:21:30Z"
+    "last_update": "2026-12-19T19:51:32Z"
   },
   "a503b7c827881d85703090a3fb671f05": {
     "id": "a503b7c827881d85703090a3fb671f05",
@@ -39797,7 +39797,7 @@
         "score": "60"
       }
     ],
-    "last_update": "2026-12-19T19:21:30Z"
+    "last_update": "2026-12-19T19:51:32Z"
   },
   "ef90de3df4a4b3c58b51edf394ad1367": {
     "id": "ef90de3df4a4b3c58b51edf394ad1367",
@@ -39817,6 +39817,26 @@
         "score": "53"
       }
     ],
-    "last_update": "2026-12-19T19:21:30Z"
+    "last_update": "2026-12-19T19:51:32Z"
+  },
+  "a6d283888fb621fd7f9a42feeb5aa621": {
+    "id": "a6d283888fb621fd7f9a42feeb5aa621",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T18:00:00Z",
+    "completed": true,
+    "home_team": "Massachusetts Minutemen",
+    "away_team": "Stonehill Skyhawks",
+    "scores": [
+      {
+        "name": "Massachusetts Minutemen",
+        "score": "69"
+      },
+      {
+        "name": "Stonehill Skyhawks",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-19T19:51:32Z"
   }
 }
