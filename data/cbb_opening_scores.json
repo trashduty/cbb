@@ -39737,7 +39737,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "5d3d49570f7137b366a798678e5a21f8": {
     "id": "5d3d49570f7137b366a798678e5a21f8",
@@ -39757,7 +39757,7 @@
         "score": "90"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "fbc2bcaffd01d479afb884f3733751f3": {
     "id": "fbc2bcaffd01d479afb884f3733751f3",
@@ -39777,7 +39777,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "a503b7c827881d85703090a3fb671f05": {
     "id": "a503b7c827881d85703090a3fb671f05",
@@ -39797,7 +39797,7 @@
         "score": "60"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "ef90de3df4a4b3c58b51edf394ad1367": {
     "id": "ef90de3df4a4b3c58b51edf394ad1367",
@@ -39817,7 +39817,7 @@
         "score": "53"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "a6d283888fb621fd7f9a42feeb5aa621": {
     "id": "a6d283888fb621fd7f9a42feeb5aa621",
@@ -39837,7 +39837,7 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "cd3a6619f97789db1a693b5863bf892c": {
     "id": "cd3a6619f97789db1a693b5863bf892c",
@@ -39857,7 +39857,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "80c63d1c5bf4994d5150749bb0b92885": {
     "id": "80c63d1c5bf4994d5150749bb0b92885",
@@ -39877,7 +39877,7 @@
         "score": "99"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "bf4c58f701a6ce380abcbfbf2ec54be1": {
     "id": "bf4c58f701a6ce380abcbfbf2ec54be1",
@@ -39897,7 +39897,7 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "8a25f13e54678f0f20a3de11dbd91b6b": {
     "id": "8a25f13e54678f0f20a3de11dbd91b6b",
@@ -39917,7 +39917,7 @@
         "score": "59"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "196a7ef8299d841014dbdbc938adbffa": {
     "id": "196a7ef8299d841014dbdbc938adbffa",
@@ -39937,7 +39937,7 @@
         "score": "87"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "d128e2c2e0a3ab1a9f062da79f4529b1": {
     "id": "d128e2c2e0a3ab1a9f062da79f4529b1",
@@ -39957,7 +39957,7 @@
         "score": "109"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
   },
   "aa37ee00eed37ca7cd89810031746a79": {
     "id": "aa37ee00eed37ca7cd89810031746a79",
@@ -39977,6 +39977,266 @@
         "score": "55"
       }
     ],
-    "last_update": "2026-12-19T20:52:20Z"
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "650b2d232d5b3d74f132c3d348229c03": {
+    "id": "650b2d232d5b3d74f132c3d348229c03",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:00:00Z",
+    "completed": true,
+    "home_team": "Akron Zips",
+    "away_team": "Bowling Green Falcons",
+    "scores": [
+      {
+        "name": "Akron Zips",
+        "score": "91"
+      },
+      {
+        "name": "Bowling Green Falcons",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "a91ee4e7f6c93ef5e922192555db1b6d": {
+    "id": "a91ee4e7f6c93ef5e922192555db1b6d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:00:00Z",
+    "completed": true,
+    "home_team": "Ohio Bobcats",
+    "away_team": "Buffalo Bulls",
+    "scores": [
+      {
+        "name": "Ohio Bobcats",
+        "score": "79"
+      },
+      {
+        "name": "Buffalo Bulls",
+        "score": "73"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "4d41bdd667cca71b8228eff68a413218": {
+    "id": "4d41bdd667cca71b8228eff68a413218",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:00:00Z",
+    "completed": true,
+    "home_team": "South Florida Bulls",
+    "away_team": "Kennesaw St Owls",
+    "scores": [
+      {
+        "name": "South Florida Bulls",
+        "score": "82"
+      },
+      {
+        "name": "Kennesaw St Owls",
+        "score": "90"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "83ea7f29067bec7ddd2f680acd14e543": {
+    "id": "83ea7f29067bec7ddd2f680acd14e543",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:00:00Z",
+    "completed": true,
+    "home_team": "UNC Wilmington Seahawks",
+    "away_team": "Radford Highlanders",
+    "scores": [
+      {
+        "name": "UNC Wilmington Seahawks",
+        "score": "92"
+      },
+      {
+        "name": "Radford Highlanders",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "50b6701c2c366db1e02af9d72961d0e8": {
+    "id": "50b6701c2c366db1e02af9d72961d0e8",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:00:00Z",
+    "completed": true,
+    "home_team": "Temple Owls",
+    "away_team": "Wright St Raiders",
+    "scores": [
+      {
+        "name": "Temple Owls",
+        "score": "85"
+      },
+      {
+        "name": "Wright St Raiders",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "83cc97ecefcdf9ec705b9483e04f40d2": {
+    "id": "83cc97ecefcdf9ec705b9483e04f40d2",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:00:00Z",
+    "completed": true,
+    "home_team": "West Georgia Wolves",
+    "away_team": "West Florida Argonauts",
+    "scores": [
+      {
+        "name": "West Georgia Wolves",
+        "score": "74"
+      },
+      {
+        "name": "West Florida Argonauts",
+        "score": "66"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "8537affaed6deebb0e35738efbca6251": {
+    "id": "8537affaed6deebb0e35738efbca6251",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:02:00Z",
+    "completed": true,
+    "home_team": "Stetson Hatters",
+    "away_team": "Abilene Christian Wildcats",
+    "scores": [
+      {
+        "name": "Stetson Hatters",
+        "score": "87"
+      },
+      {
+        "name": "Abilene Christian Wildcats",
+        "score": "84"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "5c0f781189234f465ff6ef071176b766": {
+    "id": "5c0f781189234f465ff6ef071176b766",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:02:52Z",
+    "completed": true,
+    "home_team": "Chattanooga Mocs",
+    "away_team": "Mercer Bears",
+    "scores": [
+      {
+        "name": "Chattanooga Mocs",
+        "score": "73"
+      },
+      {
+        "name": "Mercer Bears",
+        "score": "79"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "fca830eba87c2a47efc590b5c3eb47cd": {
+    "id": "fca830eba87c2a47efc590b5c3eb47cd",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:02:53Z",
+    "completed": true,
+    "home_team": "Hampton Pirates",
+    "away_team": "Maryland-Eastern Shore Hawks",
+    "scores": [
+      {
+        "name": "Hampton Pirates",
+        "score": "58"
+      },
+      {
+        "name": "Maryland-Eastern Shore Hawks",
+        "score": "49"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "f2ff78313739cadf8cd3675941469086": {
+    "id": "f2ff78313739cadf8cd3675941469086",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:03:38Z",
+    "completed": true,
+    "home_team": "Florida Gulf Coast Eagles",
+    "away_team": "Tarleton State Texans",
+    "scores": [
+      {
+        "name": "Florida Gulf Coast Eagles",
+        "score": "99"
+      },
+      {
+        "name": "Tarleton State Texans",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "71c8e6a6e7177fc39fc883ecf931907c": {
+    "id": "71c8e6a6e7177fc39fc883ecf931907c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:03:48Z",
+    "completed": true,
+    "home_team": "Navy Midshipmen",
+    "away_team": "Presbyterian Blue Hose",
+    "scores": [
+      {
+        "name": "Navy Midshipmen",
+        "score": "60"
+      },
+      {
+        "name": "Presbyterian Blue Hose",
+        "score": "71"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "f0d07276755e3c77f8c952564964b10f": {
+    "id": "f0d07276755e3c77f8c952564964b10f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:05:08Z",
+    "completed": true,
+    "home_team": "Saint Joseph's Hawks",
+    "away_team": "Coppin St Eagles",
+    "scores": [
+      {
+        "name": "Saint Joseph's Hawks",
+        "score": "72"
+      },
+      {
+        "name": "Coppin St Eagles",
+        "score": "56"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
+  },
+  "9031124e8f7b176349661ceee40d5369": {
+    "id": "9031124e8f7b176349661ceee40d5369",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T19:30:00Z",
+    "completed": true,
+    "home_team": "Penn State Nittany Lions",
+    "away_team": "Lafayette Leopards",
+    "scores": [
+      {
+        "name": "Penn State Nittany Lions",
+        "score": "68"
+      },
+      {
+        "name": "Lafayette Leopards",
+        "score": "45"
+      }
+    ],
+    "last_update": "2026-12-19T21:22:05Z"
   }
 }
