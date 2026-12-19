@@ -39737,7 +39737,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "5d3d49570f7137b366a798678e5a21f8": {
     "id": "5d3d49570f7137b366a798678e5a21f8",
@@ -39757,7 +39757,7 @@
         "score": "90"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "fbc2bcaffd01d479afb884f3733751f3": {
     "id": "fbc2bcaffd01d479afb884f3733751f3",
@@ -39777,7 +39777,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "a503b7c827881d85703090a3fb671f05": {
     "id": "a503b7c827881d85703090a3fb671f05",
@@ -39797,7 +39797,7 @@
         "score": "60"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "ef90de3df4a4b3c58b51edf394ad1367": {
     "id": "ef90de3df4a4b3c58b51edf394ad1367",
@@ -39817,7 +39817,7 @@
         "score": "53"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "a6d283888fb621fd7f9a42feeb5aa621": {
     "id": "a6d283888fb621fd7f9a42feeb5aa621",
@@ -39837,7 +39837,7 @@
         "score": "57"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "cd3a6619f97789db1a693b5863bf892c": {
     "id": "cd3a6619f97789db1a693b5863bf892c",
@@ -39857,7 +39857,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "80c63d1c5bf4994d5150749bb0b92885": {
     "id": "80c63d1c5bf4994d5150749bb0b92885",
@@ -39877,7 +39877,7 @@
         "score": "99"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "bf4c58f701a6ce380abcbfbf2ec54be1": {
     "id": "bf4c58f701a6ce380abcbfbf2ec54be1",
@@ -39897,7 +39897,7 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "8a25f13e54678f0f20a3de11dbd91b6b": {
     "id": "8a25f13e54678f0f20a3de11dbd91b6b",
@@ -39917,7 +39917,7 @@
         "score": "59"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "196a7ef8299d841014dbdbc938adbffa": {
     "id": "196a7ef8299d841014dbdbc938adbffa",
@@ -39937,7 +39937,7 @@
         "score": "87"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
   },
   "d128e2c2e0a3ab1a9f062da79f4529b1": {
     "id": "d128e2c2e0a3ab1a9f062da79f4529b1",
@@ -39957,6 +39957,26 @@
         "score": "109"
       }
     ],
-    "last_update": "2026-12-19T20:23:00Z"
+    "last_update": "2026-12-19T20:52:20Z"
+  },
+  "aa37ee00eed37ca7cd89810031746a79": {
+    "id": "aa37ee00eed37ca7cd89810031746a79",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-19T18:30:00Z",
+    "completed": true,
+    "home_team": "Louisville Cardinals",
+    "away_team": "Eastern Michigan Eagles",
+    "scores": [
+      {
+        "name": "Louisville Cardinals",
+        "score": "61"
+      },
+      {
+        "name": "Eastern Michigan Eagles",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-19T20:52:20Z"
   }
 }
