@@ -41397,7 +41397,7 @@
         "score": "82"
       }
     ],
-    "last_update": "2026-12-20T19:51:46Z"
+    "last_update": "2026-12-20T20:25:22Z"
   },
   "f5517d1d967bd6d1d706b268340eb128": {
     "id": "f5517d1d967bd6d1d706b268340eb128",
@@ -41417,7 +41417,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-20T19:51:46Z"
+    "last_update": "2026-12-20T20:25:22Z"
   },
   "d6b9178ecd24447f55d27c67afa72de8": {
     "id": "d6b9178ecd24447f55d27c67afa72de8",
@@ -41437,7 +41437,7 @@
         "score": "46"
       }
     ],
-    "last_update": "2026-12-20T19:51:46Z"
+    "last_update": "2026-12-20T20:25:22Z"
   },
   "ac0730cb82de8d0cbd5cb294ac1813a1": {
     "id": "ac0730cb82de8d0cbd5cb294ac1813a1",
@@ -41457,6 +41457,66 @@
         "score": "84"
       }
     ],
-    "last_update": "2026-12-20T19:51:46Z"
+    "last_update": "2026-12-20T20:25:22Z"
+  },
+  "47756232234ebaa20f75b8594e18a3a5": {
+    "id": "47756232234ebaa20f75b8594e18a3a5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T18:01:34Z",
+    "completed": true,
+    "home_team": "Florida St Seminoles",
+    "away_team": "Houston Cougars",
+    "scores": [
+      {
+        "name": "Florida St Seminoles",
+        "score": "70"
+      },
+      {
+        "name": "Houston Cougars",
+        "score": "81"
+      }
+    ],
+    "last_update": "2026-12-20T20:25:22Z"
+  },
+  "ad2793c4c155c70740b41e34a0e2761b": {
+    "id": "ad2793c4c155c70740b41e34a0e2761b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T18:01:37Z",
+    "completed": true,
+    "home_team": "Oklahoma St Cowboys",
+    "away_team": "Northwestern Wildcats",
+    "scores": [
+      {
+        "name": "Oklahoma St Cowboys",
+        "score": "96"
+      },
+      {
+        "name": "Northwestern Wildcats",
+        "score": "71"
+      }
+    ],
+    "last_update": "2026-12-20T20:25:22Z"
+  },
+  "303300ec1c3c832259f8751b1fddf075": {
+    "id": "303300ec1c3c832259f8751b1fddf075",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T18:03:47Z",
+    "completed": true,
+    "home_team": "New Hampshire Wildcats",
+    "away_team": "Manhattan Jaspers",
+    "scores": [
+      {
+        "name": "New Hampshire Wildcats",
+        "score": "55"
+      },
+      {
+        "name": "Manhattan Jaspers",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-20T20:25:22Z"
   }
 }
