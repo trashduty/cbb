@@ -41378,5 +41378,25 @@
       }
     ],
     "last_update": "2026-12-20T10:50:08Z"
+  },
+  "60e7e52be7e482cdd76b83aa556d8f51": {
+    "id": "60e7e52be7e482cdd76b83aa556d8f51",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T17:00:00Z",
+    "completed": true,
+    "home_team": "Colgate Raiders",
+    "away_team": "Siena Saints",
+    "scores": [
+      {
+        "name": "Colgate Raiders",
+        "score": "102"
+      },
+      {
+        "name": "Siena Saints",
+        "score": "82"
+      }
+    ],
+    "last_update": "2026-12-20T18:53:29Z"
   }
 }
