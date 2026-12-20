@@ -41397,7 +41397,7 @@
         "score": "82"
       }
     ],
-    "last_update": "2026-12-20T19:23:10Z"
+    "last_update": "2026-12-20T19:51:46Z"
   },
   "f5517d1d967bd6d1d706b268340eb128": {
     "id": "f5517d1d967bd6d1d706b268340eb128",
@@ -41417,7 +41417,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-20T19:23:10Z"
+    "last_update": "2026-12-20T19:51:46Z"
   },
   "d6b9178ecd24447f55d27c67afa72de8": {
     "id": "d6b9178ecd24447f55d27c67afa72de8",
@@ -41437,6 +41437,26 @@
         "score": "46"
       }
     ],
-    "last_update": "2026-12-20T19:23:10Z"
+    "last_update": "2026-12-20T19:51:46Z"
+  },
+  "ac0730cb82de8d0cbd5cb294ac1813a1": {
+    "id": "ac0730cb82de8d0cbd5cb294ac1813a1",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T18:02:58Z",
+    "completed": true,
+    "home_team": "UMass Lowell River Hawks",
+    "away_team": "Boston Univ. Terriers",
+    "scores": [
+      {
+        "name": "UMass Lowell River Hawks",
+        "score": "61"
+      },
+      {
+        "name": "Boston Univ. Terriers",
+        "score": "84"
+      }
+    ],
+    "last_update": "2026-12-20T19:51:46Z"
   }
 }
