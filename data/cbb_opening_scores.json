@@ -41397,7 +41397,7 @@
         "score": "82"
       }
     ],
-    "last_update": "2026-12-20T20:25:22Z"
+    "last_update": "2026-12-20T20:52:36Z"
   },
   "f5517d1d967bd6d1d706b268340eb128": {
     "id": "f5517d1d967bd6d1d706b268340eb128",
@@ -41417,7 +41417,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-20T20:25:22Z"
+    "last_update": "2026-12-20T20:52:36Z"
   },
   "d6b9178ecd24447f55d27c67afa72de8": {
     "id": "d6b9178ecd24447f55d27c67afa72de8",
@@ -41437,7 +41437,7 @@
         "score": "46"
       }
     ],
-    "last_update": "2026-12-20T20:25:22Z"
+    "last_update": "2026-12-20T20:52:36Z"
   },
   "ac0730cb82de8d0cbd5cb294ac1813a1": {
     "id": "ac0730cb82de8d0cbd5cb294ac1813a1",
@@ -41457,7 +41457,7 @@
         "score": "84"
       }
     ],
-    "last_update": "2026-12-20T20:25:22Z"
+    "last_update": "2026-12-20T20:52:36Z"
   },
   "47756232234ebaa20f75b8594e18a3a5": {
     "id": "47756232234ebaa20f75b8594e18a3a5",
@@ -41477,7 +41477,7 @@
         "score": "81"
       }
     ],
-    "last_update": "2026-12-20T20:25:22Z"
+    "last_update": "2026-12-20T20:52:36Z"
   },
   "ad2793c4c155c70740b41e34a0e2761b": {
     "id": "ad2793c4c155c70740b41e34a0e2761b",
@@ -41497,7 +41497,7 @@
         "score": "71"
       }
     ],
-    "last_update": "2026-12-20T20:25:22Z"
+    "last_update": "2026-12-20T20:52:36Z"
   },
   "303300ec1c3c832259f8751b1fddf075": {
     "id": "303300ec1c3c832259f8751b1fddf075",
@@ -41517,6 +41517,86 @@
         "score": "64"
       }
     ],
-    "last_update": "2026-12-20T20:25:22Z"
+    "last_update": "2026-12-20T20:52:36Z"
+  },
+  "37c703451a95daf55f049520ba3d1f49": {
+    "id": "37c703451a95daf55f049520ba3d1f49",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T18:02:17Z",
+    "completed": true,
+    "home_team": "Bryant Bulldogs",
+    "away_team": "Delaware Blue Hens",
+    "scores": [
+      {
+        "name": "Bryant Bulldogs",
+        "score": "99"
+      },
+      {
+        "name": "Delaware Blue Hens",
+        "score": "94"
+      }
+    ],
+    "last_update": "2026-12-20T20:52:36Z"
+  },
+  "b2ef9c3d81a908f6eff76166e4c65370": {
+    "id": "b2ef9c3d81a908f6eff76166e4c65370",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T19:00:00Z",
+    "completed": true,
+    "home_team": "Fordham Rams",
+    "away_team": "Central Connecticut St Blue Devils",
+    "scores": [
+      {
+        "name": "Fordham Rams",
+        "score": "75"
+      },
+      {
+        "name": "Central Connecticut St Blue Devils",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-20T20:52:36Z"
+  },
+  "942b4f153f95b8070bcf3e3251755c54": {
+    "id": "942b4f153f95b8070bcf3e3251755c54",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T19:00:00Z",
+    "completed": true,
+    "home_team": "North Dakota St Bison",
+    "away_team": "Idaho State Bengals",
+    "scores": [
+      {
+        "name": "North Dakota St Bison",
+        "score": "89"
+      },
+      {
+        "name": "Idaho State Bengals",
+        "score": "68"
+      }
+    ],
+    "last_update": "2026-12-20T20:52:36Z"
+  },
+  "c9e9b904abc5274c67d24446fce4607a": {
+    "id": "c9e9b904abc5274c67d24446fce4607a",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T19:00:00Z",
+    "completed": true,
+    "home_team": "Robert Morris Colonials",
+    "away_team": "Vermont Catamounts",
+    "scores": [
+      {
+        "name": "Robert Morris Colonials",
+        "score": "43"
+      },
+      {
+        "name": "Vermont Catamounts",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-20T20:52:36Z"
   }
 }
