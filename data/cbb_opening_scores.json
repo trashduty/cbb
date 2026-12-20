@@ -41397,6 +41397,46 @@
         "score": "82"
       }
     ],
-    "last_update": "2026-12-20T18:53:29Z"
+    "last_update": "2026-12-20T19:23:10Z"
+  },
+  "f5517d1d967bd6d1d706b268340eb128": {
+    "id": "f5517d1d967bd6d1d706b268340eb128",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T17:00:00Z",
+    "completed": true,
+    "home_team": "Rutgers Scarlet Knights",
+    "away_team": "Army Knights",
+    "scores": [
+      {
+        "name": "Rutgers Scarlet Knights",
+        "score": "85"
+      },
+      {
+        "name": "Army Knights",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-20T19:23:10Z"
+  },
+  "d6b9178ecd24447f55d27c67afa72de8": {
+    "id": "d6b9178ecd24447f55d27c67afa72de8",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-20T17:00:00Z",
+    "completed": true,
+    "home_team": "Boston College Eagles",
+    "away_team": "New Haven Chargers",
+    "scores": [
+      {
+        "name": "Boston College Eagles",
+        "score": "82"
+      },
+      {
+        "name": "New Haven Chargers",
+        "score": "46"
+      }
+    ],
+    "last_update": "2026-12-20T19:23:10Z"
   }
 }
