@@ -42057,7 +42057,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-21T20:23:17Z"
+    "last_update": "2026-12-21T20:51:41Z"
   },
   "cc75f89143bb8556b49c4a69659182ab": {
     "id": "cc75f89143bb8556b49c4a69659182ab",
@@ -42077,6 +42077,26 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-21T20:23:17Z"
+    "last_update": "2026-12-21T20:51:41Z"
+  },
+  "5f1427cee3f77e6b6566a1774b5f2101": {
+    "id": "5f1427cee3f77e6b6566a1774b5f2101",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T19:00:00Z",
+    "completed": true,
+    "home_team": "Grambling St Tigers",
+    "away_team": "Appalachian St Mountaineers",
+    "scores": [
+      {
+        "name": "Grambling St Tigers",
+        "score": "68"
+      },
+      {
+        "name": "Appalachian St Mountaineers",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-12-21T20:51:41Z"
   }
 }
