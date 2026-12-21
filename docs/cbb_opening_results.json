@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T03:04:52.005583+00:00",
-  "score_status": "Scores not requested in this run",
+  "updated_at": "2026-12-21T03:26:59.749754+00:00",
+  "score_status": "Score update successful",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -11,22 +11,22 @@
     {
       "bet_type": "Spread",
       "edge_tier": "All",
-      "wins": 750,
+      "wins": 751,
       "losses": 674,
       "pushes": 5,
-      "pending": 102,
-      "win_rate": 0.526685393258427,
-      "profit_units": 11.381951878211709
+      "pending": 101,
+      "win_rate": 0.5270175438596492,
+      "profit_units": 12.291042787302619
     },
     {
       "bet_type": "Spread",
       "edge_tier": "0\u20130.9%",
-      "wins": 128,
+      "wins": 129,
       "losses": 132,
       "pushes": 1,
-      "pending": 21,
-      "win_rate": 0.49230769230769234,
-      "profit_units": -15.550631448363395
+      "pending": 20,
+      "win_rate": 0.4942528735632184,
+      "profit_units": -14.641540539272485
     },
     {
       "bet_type": "Spread",
@@ -62,11 +62,11 @@
       "bet_type": "Total",
       "edge_tier": "All",
       "wins": 560,
-      "losses": 528,
+      "losses": 529,
       "pushes": 1,
-      "pending": 75,
-      "win_rate": 0.5147058823529411,
-      "profit_units": -15.094890870781667
+      "pending": 74,
+      "win_rate": 0.5142332415059688,
+      "profit_units": -16.094890870781665
     },
     {
       "bet_type": "Total",
@@ -82,11 +82,11 @@
       "bet_type": "Total",
       "edge_tier": "1\u20132.9%",
       "wins": 244,
-      "losses": 240,
+      "losses": 241,
       "pushes": 0,
-      "pending": 38,
-      "win_rate": 0.5041322314049587,
-      "profit_units": -17.191366482244888
+      "pending": 37,
+      "win_rate": 0.5030927835051546,
+      "profit_units": -18.191366482244884
     },
     {
       "bet_type": "Total",
@@ -112,11 +112,11 @@
       "bet_type": "Moneyline",
       "edge_tier": "All",
       "wins": 438,
-      "losses": 755,
+      "losses": 756,
       "pushes": 0,
-      "pending": 92,
-      "win_rate": 0.3671416596814753,
-      "profit_units": -270.87168361097554
+      "pending": 91,
+      "win_rate": 0.36683417085427134,
+      "profit_units": -271.87168361097554
     },
     {
       "bet_type": "Moneyline",
@@ -132,11 +132,11 @@
       "bet_type": "Moneyline",
       "edge_tier": "1\u20132.9%",
       "wins": 140,
-      "losses": 228,
+      "losses": 229,
       "pushes": 0,
-      "pending": 29,
-      "win_rate": 0.3804347826086957,
-      "profit_units": -47.34815914209336
+      "pending": 28,
+      "win_rate": 0.3794037940379404,
+      "profit_units": -48.34815914209336
     },
     {
       "bet_type": "Moneyline",
@@ -114605,11 +114605,11 @@
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
-      "result": "Pending",
-      "home_score": null,
-      "away_score": null,
-      "graded_at": "",
-      "profit_units": null
+      "result": "Loss",
+      "home_score": 91.0,
+      "away_score": 103.0,
+      "graded_at": "2026-12-21T03:26:59.749754+00:00",
+      "profit_units": -1.0
     },
     {
       "snapshot_id": "dce517207c8318d6be37b550",
@@ -114635,11 +114635,11 @@
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
-      "result": "Pending",
-      "home_score": null,
-      "away_score": null,
-      "graded_at": "",
-      "profit_units": null
+      "result": "Win",
+      "home_score": 91.0,
+      "away_score": 103.0,
+      "graded_at": "2026-12-21T03:26:59.749754+00:00",
+      "profit_units": 0.9090909090909091
     },
     {
       "snapshot_id": "6a0c0eb30f3488e7c21c855a",
@@ -114665,11 +114665,11 @@
       "total_consensus": "No",
       "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
-      "result": "Pending",
-      "home_score": null,
-      "away_score": null,
-      "graded_at": "",
-      "profit_units": null
+      "result": "Loss",
+      "home_score": 91.0,
+      "away_score": 103.0,
+      "graded_at": "2026-12-21T03:26:59.749754+00:00",
+      "profit_units": -1.0
     },
     {
       "snapshot_id": "556f68e095c35ae448db900c",
