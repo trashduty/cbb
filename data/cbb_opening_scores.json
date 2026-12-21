@@ -42038,5 +42038,25 @@
       }
     ],
     "last_update": "2026-12-21T10:18:49Z"
+  },
+  "fda9e69560253698754f691f96731520": {
+    "id": "fda9e69560253698754f691f96731520",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T17:00:00Z",
+    "completed": true,
+    "home_team": "Incarnate Word Cardinals",
+    "away_team": "New Orleans Privateers",
+    "scores": [
+      {
+        "name": "Incarnate Word Cardinals",
+        "score": "68"
+      },
+      {
+        "name": "New Orleans Privateers",
+        "score": "62"
+      }
+    ],
+    "last_update": "2026-12-21T19:22:30Z"
   }
 }
