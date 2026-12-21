@@ -42057,6 +42057,26 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-21T19:51:34Z"
+    "last_update": "2026-12-21T20:23:17Z"
+  },
+  "cc75f89143bb8556b49c4a69659182ab": {
+    "id": "cc75f89143bb8556b49c4a69659182ab",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T18:00:00Z",
+    "completed": true,
+    "home_team": "Miami Hurricanes",
+    "away_team": "South Carolina Upstate Spartans",
+    "scores": [
+      {
+        "name": "Miami Hurricanes",
+        "score": "97"
+      },
+      {
+        "name": "South Carolina Upstate Spartans",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-21T20:23:17Z"
   }
 }
