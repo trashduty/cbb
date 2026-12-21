@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T21:22:33.728160+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-21T21:33:11.872087+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 440,
       "losses": 761,
       "pushes": 0,
-      "pending": 93,
+      "pending": 94,
       "win_rate": 0.36636136552872606,
       "profit_units": -275.9183026585946
     },
@@ -144,7 +144,7 @@
       "wins": 127,
       "losses": 173,
       "pushes": 0,
-      "pending": 28,
+      "pending": 29,
       "win_rate": 0.42333333333333334,
       "profit_units": -34.55468382678795
     },
@@ -159,7 +159,7 @@
       "profit_units": -16.793948858115016
     }
   ],
-  "snapshots": 12980,
+  "snapshots": 12982,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -121772,6 +121772,36 @@
       "edge_tier": "1\u20132.9%",
       "eligible": "yes",
       "spread_consensus": "Yes",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "8246ca28cea7ed2660d646bd",
+      "event_id": "8f737a82e2d8ae728675798fc66d635f",
+      "game": "Rhode Island Rams vs. Buffalo Bulls",
+      "home_team": "Rhode Island Rams",
+      "away_team": "Buffalo Bulls",
+      "commence_time": "2026-12-22T23:00:00+00:00",
+      "game_date_et": "2026-12-22",
+      "captured_at": "2026-12-21T21:33:11.872087+00:00",
+      "book": "FanDuel",
+      "bet_type": "Moneyline",
+      "selection": "Rhode Island Rams",
+      "line": null,
+      "odds": -295.0,
+      "model_prediction": 0.7890945868590524,
+      "probability": 0.7890945868590524,
+      "implied_probability": 0.7468354430379747,
+      "edge": 0.04225914382107776,
+      "edge_tier": "3\u20135.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
