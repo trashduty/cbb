@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T23:55:30.010937+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-21T00:07:55.845466+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 438,
       "losses": 754,
       "pushes": 0,
-      "pending": 87,
+      "pending": 88,
       "win_rate": 0.3674496644295302,
       "profit_units": -269.87168361097554
     },
@@ -124,7 +124,7 @@
       "wins": 128,
       "losses": 289,
       "pushes": 0,
-      "pending": 16,
+      "pending": 17,
       "win_rate": 0.3069544364508393,
       "profit_units": -175.17489178397915
     },
@@ -159,7 +159,7 @@
       "profit_units": -16.793948858115016
     }
   ],
-  "snapshots": 12714,
+  "snapshots": 12718,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -119164,6 +119164,36 @@
       "spread_consensus": "",
       "total_consensus": "No",
       "total_consensus_source": "capture",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "4ded4dd7d456afd363dca5c0",
+      "event_id": "a137f026d39febc9fc608fcc12b9d884",
+      "game": "Florida Gators vs. Florida A&M Rattlers",
+      "home_team": "Florida Gators",
+      "away_team": "Florida A&M Rattlers",
+      "commence_time": "2026-12-22T00:00:00+00:00",
+      "game_date_et": "2026-12-21",
+      "captured_at": "2026-12-21T00:07:55.845466+00:00",
+      "book": "Fanatics",
+      "bet_type": "Moneyline",
+      "selection": "Florida Gators",
+      "line": null,
+      "odds": -100000.0,
+      "model_prediction": 0.9999421718814772,
+      "probability": 0.9999421718814772,
+      "implied_probability": 0.999000999000999,
+      "edge": 0.000941172880478125,
+      "edge_tier": "0\u20130.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
