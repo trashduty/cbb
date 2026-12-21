@@ -42057,7 +42057,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-21T20:51:41Z"
+    "last_update": "2026-12-21T21:22:30Z"
   },
   "cc75f89143bb8556b49c4a69659182ab": {
     "id": "cc75f89143bb8556b49c4a69659182ab",
@@ -42077,7 +42077,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-21T20:51:41Z"
+    "last_update": "2026-12-21T21:22:30Z"
   },
   "5f1427cee3f77e6b6566a1774b5f2101": {
     "id": "5f1427cee3f77e6b6566a1774b5f2101",
@@ -42097,6 +42097,66 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-21T20:51:41Z"
+    "last_update": "2026-12-21T21:22:30Z"
+  },
+  "40df4735baf00831af34766c8073631c": {
+    "id": "40df4735baf00831af34766c8073631c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T19:00:00Z",
+    "completed": true,
+    "home_team": "Notre Dame Fighting Irish",
+    "away_team": "Le Moyne Dolphins",
+    "scores": [
+      {
+        "name": "Notre Dame Fighting Irish",
+        "score": "81"
+      },
+      {
+        "name": "Le Moyne Dolphins",
+        "score": "66"
+      }
+    ],
+    "last_update": "2026-12-21T21:22:30Z"
+  },
+  "d12d4fa0476ba95ba7eb18ab2df931fa": {
+    "id": "d12d4fa0476ba95ba7eb18ab2df931fa",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T19:00:00Z",
+    "completed": true,
+    "home_team": "Maine Black Bears",
+    "away_team": "Merrimack Warriors",
+    "scores": [
+      {
+        "name": "Maine Black Bears",
+        "score": "56"
+      },
+      {
+        "name": "Merrimack Warriors",
+        "score": "72"
+      }
+    ],
+    "last_update": "2026-12-21T21:22:30Z"
+  },
+  "aa4accbf52abff860086010c8354c8c1": {
+    "id": "aa4accbf52abff860086010c8354c8c1",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T19:00:00Z",
+    "completed": true,
+    "home_team": "Texas A&M Aggies",
+    "away_team": "North Florida Ospreys",
+    "scores": [
+      {
+        "name": "Texas A&M Aggies",
+        "score": "95"
+      },
+      {
+        "name": "North Florida Ospreys",
+        "score": "73"
+      }
+    ],
+    "last_update": "2026-12-21T21:22:30Z"
   }
 }
