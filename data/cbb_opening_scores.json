@@ -42057,7 +42057,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "cc75f89143bb8556b49c4a69659182ab": {
     "id": "cc75f89143bb8556b49c4a69659182ab",
@@ -42077,7 +42077,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "5f1427cee3f77e6b6566a1774b5f2101": {
     "id": "5f1427cee3f77e6b6566a1774b5f2101",
@@ -42097,7 +42097,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "40df4735baf00831af34766c8073631c": {
     "id": "40df4735baf00831af34766c8073631c",
@@ -42117,7 +42117,7 @@
         "score": "66"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "d12d4fa0476ba95ba7eb18ab2df931fa": {
     "id": "d12d4fa0476ba95ba7eb18ab2df931fa",
@@ -42137,7 +42137,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "aa4accbf52abff860086010c8354c8c1": {
     "id": "aa4accbf52abff860086010c8354c8c1",
@@ -42157,7 +42157,7 @@
         "score": "73"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "20dbaf424b47ec93aa4ec5bcaac01132": {
     "id": "20dbaf424b47ec93aa4ec5bcaac01132",
@@ -42177,7 +42177,7 @@
         "score": "95"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "a8f23ce19902d7ca683dcf884c9dc224": {
     "id": "a8f23ce19902d7ca683dcf884c9dc224",
@@ -42197,7 +42197,7 @@
         "score": "71"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "ba8a20670cede68084092385823a849d": {
     "id": "ba8a20670cede68084092385823a849d",
@@ -42217,7 +42217,7 @@
         "score": "55"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "3e48f84f17c0d6adc0a35983b132050d": {
     "id": "3e48f84f17c0d6adc0a35983b132050d",
@@ -42237,7 +42237,7 @@
         "score": "60"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "df94ab97c6a78e8605b0e588804acb56": {
     "id": "df94ab97c6a78e8605b0e588804acb56",
@@ -42257,7 +42257,7 @@
         "score": "74"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "d0b5a707047e2ef7bcce00dced8fc3cc": {
     "id": "d0b5a707047e2ef7bcce00dced8fc3cc",
@@ -42277,7 +42277,7 @@
         "score": "48"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "42d00afd08ec89349126d5dd99ab4f1c": {
     "id": "42d00afd08ec89349126d5dd99ab4f1c",
@@ -42297,7 +42297,7 @@
         "score": "62"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
   },
   "b061824a6248d7b8fd42d605ad0a625c": {
     "id": "b061824a6248d7b8fd42d605ad0a625c",
@@ -42317,6 +42317,66 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-22T00:53:45Z"
+    "last_update": "2026-12-22T01:23:07Z"
+  },
+  "3d7b30b849379a226c2e2d6f4194bd28": {
+    "id": "3d7b30b849379a226c2e2d6f4194bd28",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T23:01:16Z",
+    "completed": true,
+    "home_team": "Iowa State Cyclones",
+    "away_team": "Northern Arizona Lumberjacks",
+    "scores": [
+      {
+        "name": "Iowa State Cyclones",
+        "score": "75"
+      },
+      {
+        "name": "Northern Arizona Lumberjacks",
+        "score": "52"
+      }
+    ],
+    "last_update": "2026-12-22T01:23:07Z"
+  },
+  "6d98a0b108d056f2c16f8dff09a61030": {
+    "id": "6d98a0b108d056f2c16f8dff09a61030",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T23:01:19Z",
+    "completed": true,
+    "home_team": "Virginia Tech Hokies",
+    "away_team": "VMI Keydets",
+    "scores": [
+      {
+        "name": "Virginia Tech Hokies",
+        "score": "77"
+      },
+      {
+        "name": "VMI Keydets",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-22T01:23:07Z"
+  },
+  "a916181cac8ca1d981a86903d0852918": {
+    "id": "a916181cac8ca1d981a86903d0852918",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-21T23:10:00Z",
+    "completed": true,
+    "home_team": "Purdue Boilermakers",
+    "away_team": "Cal Baptist Lancers",
+    "scores": [
+      {
+        "name": "Purdue Boilermakers",
+        "score": "108"
+      },
+      {
+        "name": "Cal Baptist Lancers",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-22T01:23:07Z"
   }
 }
