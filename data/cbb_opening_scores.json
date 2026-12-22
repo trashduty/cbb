@@ -43017,7 +43017,7 @@
         "score": "78"
       }
     ],
-    "last_update": "2026-12-22T19:23:06Z"
+    "last_update": "2026-12-22T19:51:33Z"
   },
   "0a055cc3d38959534684e761e8ca917c": {
     "id": "0a055cc3d38959534684e761e8ca917c",
@@ -43037,7 +43037,7 @@
         "score": "80"
       }
     ],
-    "last_update": "2026-12-22T19:23:06Z"
+    "last_update": "2026-12-22T19:51:33Z"
   },
   "ea5bb06dbb96e24fae3a2b222ebf511a": {
     "id": "ea5bb06dbb96e24fae3a2b222ebf511a",
@@ -43057,6 +43057,26 @@
         "score": "93"
       }
     ],
-    "last_update": "2026-12-22T19:23:06Z"
+    "last_update": "2026-12-22T19:51:33Z"
+  },
+  "72477ea48532018217ec1ec961b39373": {
+    "id": "72477ea48532018217ec1ec961b39373",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-22T18:00:00Z",
+    "completed": true,
+    "home_team": "New Hampshire Wildcats",
+    "away_team": "Fairfield Stags",
+    "scores": [
+      {
+        "name": "New Hampshire Wildcats",
+        "score": "66"
+      },
+      {
+        "name": "Fairfield Stags",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-22T19:51:33Z"
   }
 }
