@@ -43017,7 +43017,7 @@
         "score": "78"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "0a055cc3d38959534684e761e8ca917c": {
     "id": "0a055cc3d38959534684e761e8ca917c",
@@ -43037,7 +43037,7 @@
         "score": "80"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "ea5bb06dbb96e24fae3a2b222ebf511a": {
     "id": "ea5bb06dbb96e24fae3a2b222ebf511a",
@@ -43057,7 +43057,7 @@
         "score": "93"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "72477ea48532018217ec1ec961b39373": {
     "id": "72477ea48532018217ec1ec961b39373",
@@ -43077,7 +43077,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "a8e2ed100ef6209344689cca2ab6f463": {
     "id": "a8e2ed100ef6209344689cca2ab6f463",
@@ -43097,7 +43097,7 @@
         "score": "42"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "46af094c061406d91a7e59b32673bec3": {
     "id": "46af094c061406d91a7e59b32673bec3",
@@ -43117,7 +43117,7 @@
         "score": "66"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "0205d1971e76e1fa126dfc22413d0700": {
     "id": "0205d1971e76e1fa126dfc22413d0700",
@@ -43137,7 +43137,7 @@
         "score": "48"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "bffc10c95321bd75907836f258e1a307": {
     "id": "bffc10c95321bd75907836f258e1a307",
@@ -43157,7 +43157,7 @@
         "score": "61"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "1aa18f4d688382ac9ffef3adb8cb30d5": {
     "id": "1aa18f4d688382ac9ffef3adb8cb30d5",
@@ -43177,7 +43177,7 @@
         "score": "79"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
   },
   "bf22758383fe397933f5dbe2af08bd74": {
     "id": "bf22758383fe397933f5dbe2af08bd74",
@@ -43197,6 +43197,66 @@
         "score": "83"
       }
     ],
-    "last_update": "2026-12-22T21:51:50Z"
+    "last_update": "2026-12-22T22:22:08Z"
+  },
+  "470738df00bae475a5a1d8025306ba94": {
+    "id": "470738df00bae475a5a1d8025306ba94",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-22T20:00:00Z",
+    "completed": true,
+    "home_team": "James Madison Dukes",
+    "away_team": "Coppin St Eagles",
+    "scores": [
+      {
+        "name": "James Madison Dukes",
+        "score": "70"
+      },
+      {
+        "name": "Coppin St Eagles",
+        "score": "57"
+      }
+    ],
+    "last_update": "2026-12-22T22:22:08Z"
+  },
+  "f190d4047c9ca5dc5733ea8e8817b723": {
+    "id": "f190d4047c9ca5dc5733ea8e8817b723",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-22T20:00:00Z",
+    "completed": true,
+    "home_team": "Louisiana Tech Bulldogs",
+    "away_team": "Jackson St Tigers",
+    "scores": [
+      {
+        "name": "Louisiana Tech Bulldogs",
+        "score": "65"
+      },
+      {
+        "name": "Jackson St Tigers",
+        "score": "52"
+      }
+    ],
+    "last_update": "2026-12-22T22:22:08Z"
+  },
+  "5ecc19f68f8a4c792b1c7f18d5228aaa": {
+    "id": "5ecc19f68f8a4c792b1c7f18d5228aaa",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-22T20:01:41Z",
+    "completed": true,
+    "home_team": "Colorado Buffaloes",
+    "away_team": "North Dakota Fighting Hawks",
+    "scores": [
+      {
+        "name": "Colorado Buffaloes",
+        "score": "106"
+      },
+      {
+        "name": "North Dakota Fighting Hawks",
+        "score": "58"
+      }
+    ],
+    "last_update": "2026-12-22T22:22:08Z"
   }
 }
