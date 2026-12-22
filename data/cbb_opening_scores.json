@@ -43017,7 +43017,7 @@
         "score": "78"
       }
     ],
-    "last_update": "2026-12-22T20:51:29Z"
+    "last_update": "2026-12-22T21:22:21Z"
   },
   "0a055cc3d38959534684e761e8ca917c": {
     "id": "0a055cc3d38959534684e761e8ca917c",
@@ -43037,7 +43037,7 @@
         "score": "80"
       }
     ],
-    "last_update": "2026-12-22T20:51:29Z"
+    "last_update": "2026-12-22T21:22:21Z"
   },
   "ea5bb06dbb96e24fae3a2b222ebf511a": {
     "id": "ea5bb06dbb96e24fae3a2b222ebf511a",
@@ -43057,7 +43057,7 @@
         "score": "93"
       }
     ],
-    "last_update": "2026-12-22T20:51:29Z"
+    "last_update": "2026-12-22T21:22:21Z"
   },
   "72477ea48532018217ec1ec961b39373": {
     "id": "72477ea48532018217ec1ec961b39373",
@@ -43077,7 +43077,7 @@
         "score": "70"
       }
     ],
-    "last_update": "2026-12-22T20:51:29Z"
+    "last_update": "2026-12-22T21:22:21Z"
   },
   "a8e2ed100ef6209344689cca2ab6f463": {
     "id": "a8e2ed100ef6209344689cca2ab6f463",
@@ -43097,7 +43097,7 @@
         "score": "42"
       }
     ],
-    "last_update": "2026-12-22T20:51:29Z"
+    "last_update": "2026-12-22T21:22:21Z"
   },
   "46af094c061406d91a7e59b32673bec3": {
     "id": "46af094c061406d91a7e59b32673bec3",
@@ -43117,7 +43117,7 @@
         "score": "66"
       }
     ],
-    "last_update": "2026-12-22T20:51:29Z"
+    "last_update": "2026-12-22T21:22:21Z"
   },
   "0205d1971e76e1fa126dfc22413d0700": {
     "id": "0205d1971e76e1fa126dfc22413d0700",
@@ -43137,6 +43137,46 @@
         "score": "48"
       }
     ],
-    "last_update": "2026-12-22T20:51:29Z"
+    "last_update": "2026-12-22T21:22:21Z"
+  },
+  "bffc10c95321bd75907836f258e1a307": {
+    "id": "bffc10c95321bd75907836f258e1a307",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-22T19:00:00Z",
+    "completed": true,
+    "home_team": "Clemson Tigers",
+    "away_team": "Colgate Raiders",
+    "scores": [
+      {
+        "name": "Clemson Tigers",
+        "score": "72"
+      },
+      {
+        "name": "Colgate Raiders",
+        "score": "61"
+      }
+    ],
+    "last_update": "2026-12-22T21:22:21Z"
+  },
+  "1aa18f4d688382ac9ffef3adb8cb30d5": {
+    "id": "1aa18f4d688382ac9ffef3adb8cb30d5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-22T19:03:57Z",
+    "completed": true,
+    "home_team": "Davidson Wildcats",
+    "away_team": "Tenn-Martin Skyhawks",
+    "scores": [
+      {
+        "name": "Davidson Wildcats",
+        "score": "98"
+      },
+      {
+        "name": "Tenn-Martin Skyhawks",
+        "score": "79"
+      }
+    ],
+    "last_update": "2026-12-22T21:22:21Z"
   }
 }
