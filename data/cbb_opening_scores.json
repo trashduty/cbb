@@ -44517,7 +44517,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-23T21:51:52Z"
+    "last_update": "2026-12-23T22:22:28Z"
   },
   "cd2bcb6ae9f9859c55a181aef0ea047d": {
     "id": "cd2bcb6ae9f9859c55a181aef0ea047d",
@@ -44537,6 +44537,26 @@
         "score": "92"
       }
     ],
-    "last_update": "2026-12-23T21:51:52Z"
+    "last_update": "2026-12-23T22:22:28Z"
+  },
+  "421553b70393fe0baa93a7183df6d592": {
+    "id": "421553b70393fe0baa93a7183df6d592",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-23T20:00:00Z",
+    "completed": true,
+    "home_team": "UConn Huskies",
+    "away_team": "Georgetown Hoyas",
+    "scores": [
+      {
+        "name": "UConn Huskies",
+        "score": "87"
+      },
+      {
+        "name": "Georgetown Hoyas",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-23T22:22:28Z"
   }
 }
