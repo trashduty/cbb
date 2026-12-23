@@ -44517,6 +44517,26 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-23T20:51:19Z"
+    "last_update": "2026-12-23T21:22:36Z"
+  },
+  "cd2bcb6ae9f9859c55a181aef0ea047d": {
+    "id": "cd2bcb6ae9f9859c55a181aef0ea047d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-23T19:00:00Z",
+    "completed": true,
+    "home_team": "Robert Morris Colonials",
+    "away_team": "Ohio Bobcats",
+    "scores": [
+      {
+        "name": "Robert Morris Colonials",
+        "score": "74"
+      },
+      {
+        "name": "Ohio Bobcats",
+        "score": "92"
+      }
+    ],
+    "last_update": "2026-12-23T21:22:36Z"
   }
 }
