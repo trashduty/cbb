@@ -44517,7 +44517,7 @@
         "score": "69"
       }
     ],
-    "last_update": "2026-12-23T22:22:28Z"
+    "last_update": "2026-12-23T22:52:13Z"
   },
   "cd2bcb6ae9f9859c55a181aef0ea047d": {
     "id": "cd2bcb6ae9f9859c55a181aef0ea047d",
@@ -44537,7 +44537,7 @@
         "score": "92"
       }
     ],
-    "last_update": "2026-12-23T22:22:28Z"
+    "last_update": "2026-12-23T22:52:13Z"
   },
   "421553b70393fe0baa93a7183df6d592": {
     "id": "421553b70393fe0baa93a7183df6d592",
@@ -44557,6 +44557,26 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-23T22:22:28Z"
+    "last_update": "2026-12-23T22:52:13Z"
+  },
+  "f90ab791968432700ab792d579fad387": {
+    "id": "f90ab791968432700ab792d579fad387",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-23T20:30:00Z",
+    "completed": true,
+    "home_team": "New Mexico Lobos",
+    "away_team": "Boise State Broncos",
+    "scores": [
+      {
+        "name": "Boise State Broncos",
+        "score": "61"
+      },
+      {
+        "name": "New Mexico Lobos",
+        "score": "73"
+      }
+    ],
+    "last_update": "2026-12-23T22:52:13Z"
   }
 }
