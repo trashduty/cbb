@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T20:04:17.104487+00:00",
-  "score_status": "Scores not requested in this run",
+  "updated_at": "2026-12-23T20:23:51.916721+00:00",
+  "score_status": "Score update successful",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -13,8 +13,8 @@
       "edge_tier": "All",
       "wins": 805,
       "losses": 717,
-      "pushes": 6,
-      "pending": 71,
+      "pushes": 7,
+      "pending": 70,
       "win_rate": 0.5289093298291722,
       "profit_units": 18.990076089486404
     },
@@ -33,8 +33,8 @@
       "edge_tier": "1\u20132.9%",
       "wins": 223,
       "losses": 182,
-      "pushes": 2,
-      "pending": 22,
+      "pushes": 3,
+      "pending": 21,
       "win_rate": 0.5506172839506173,
       "profit_units": 21.171411510968614
     },
@@ -62,21 +62,21 @@
       "bet_type": "Total",
       "edge_tier": "All",
       "wins": 595,
-      "losses": 562,
+      "losses": 563,
       "pushes": 1,
-      "pending": 53,
-      "win_rate": 0.5142610198789974,
-      "profit_units": -17.107892926022597
+      "pending": 52,
+      "win_rate": 0.5138169257340242,
+      "profit_units": -18.107892926022597
     },
     {
       "bet_type": "Total",
       "edge_tier": "0\u20130.9%",
       "wins": 128,
-      "losses": 134,
+      "losses": 135,
       "pushes": 1,
-      "pending": 11,
-      "win_rate": 0.48854961832061067,
-      "profit_units": -16.848399539321072
+      "pending": 10,
+      "win_rate": 0.4866920152091255,
+      "profit_units": -17.848399539321072
     },
     {
       "bet_type": "Total",
@@ -111,12 +111,12 @@
     {
       "bet_type": "Moneyline",
       "edge_tier": "All",
-      "wins": 465,
+      "wins": 466,
       "losses": 796,
       "pushes": 0,
-      "pending": 67,
-      "win_rate": 0.3687549563838224,
-      "profit_units": -293.93990297562215
+      "pending": 66,
+      "win_rate": 0.3692551505546751,
+      "profit_units": -293.20997596832285
     },
     {
       "bet_type": "Moneyline",
@@ -141,12 +141,12 @@
     {
       "bet_type": "Moneyline",
       "edge_tier": "3\u20135.9%",
-      "wins": 134,
+      "wins": 135,
       "losses": 183,
       "pushes": 0,
-      "pending": 23,
-      "win_rate": 0.4227129337539432,
-      "profit_units": -40.43661342493533
+      "pending": 22,
+      "win_rate": 0.42452830188679247,
+      "profit_units": -39.706686417636064
     },
     {
       "bet_type": "Moneyline",
@@ -124025,11 +124025,11 @@
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
-      "result": "Pending",
-      "home_score": null,
-      "away_score": null,
-      "graded_at": "",
-      "profit_units": null
+      "result": "Win",
+      "home_score": 71.0,
+      "away_score": 69.0,
+      "graded_at": "2026-12-23T20:23:51.916721+00:00",
+      "profit_units": 0.7299270072992701
     },
     {
       "snapshot_id": "5ecc75e801c934508d317e44",
@@ -124055,11 +124055,11 @@
       "total_consensus": "",
       "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
-      "result": "Pending",
-      "home_score": null,
-      "away_score": null,
-      "graded_at": "",
-      "profit_units": null
+      "result": "Push",
+      "home_score": 71.0,
+      "away_score": 69.0,
+      "graded_at": "2026-12-23T20:23:51.916721+00:00",
+      "profit_units": 0.0
     },
     {
       "snapshot_id": "460fdfca4b2eb60fed90d6a3",
@@ -124085,11 +124085,11 @@
       "total_consensus": "No",
       "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
-      "result": "Pending",
-      "home_score": null,
-      "away_score": null,
-      "graded_at": "",
-      "profit_units": null
+      "result": "Loss",
+      "home_score": 71.0,
+      "away_score": 69.0,
+      "graded_at": "2026-12-23T20:23:51.916721+00:00",
+      "profit_units": -1.0
     },
     {
       "snapshot_id": "5f6b042ea4a5e39f7e8df744",

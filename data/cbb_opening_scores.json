@@ -44498,5 +44498,25 @@
       }
     ],
     "last_update": "2026-12-23T12:31:51Z"
+  },
+  "c5b1174bdca532ceb0d71703e9d99fcb": {
+    "id": "c5b1174bdca532ceb0d71703e9d99fcb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-23T18:01:46Z",
+    "completed": true,
+    "home_team": "Wagner Seahawks",
+    "away_team": "NJIT Highlanders",
+    "scores": [
+      {
+        "name": "Wagner Seahawks",
+        "score": "71"
+      },
+      {
+        "name": "NJIT Highlanders",
+        "score": "69"
+      }
+    ],
+    "last_update": "2026-12-23T20:23:43Z"
   }
 }
