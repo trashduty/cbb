@@ -44917,6 +44917,26 @@
         "score": "74"
       }
     ],
-    "last_update": "2026-12-29T20:23:37Z"
+    "last_update": "2026-12-29T20:51:50Z"
+  },
+  "80cf1893365d9d6196176172432033cb": {
+    "id": "80cf1893365d9d6196176172432033cb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T19:02:18Z",
+    "completed": true,
+    "home_team": "Bryant Bulldogs",
+    "away_team": "Harvard Crimson",
+    "scores": [
+      {
+        "name": "Bryant Bulldogs",
+        "score": "51"
+      },
+      {
+        "name": "Harvard Crimson",
+        "score": "75"
+      }
+    ],
+    "last_update": "2026-12-29T20:51:50Z"
   }
 }
