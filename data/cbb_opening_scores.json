@@ -44898,5 +44898,25 @@
       }
     ],
     "last_update": "2026-12-29T10:25:38Z"
+  },
+  "a510424cdc0771e98b35466d95527fb2": {
+    "id": "a510424cdc0771e98b35466d95527fb2",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T17:01:18Z",
+    "completed": true,
+    "home_team": "Clemson Tigers",
+    "away_team": "Virginia Cavaliers",
+    "scores": [
+      {
+        "name": "Clemson Tigers",
+        "score": "65"
+      },
+      {
+        "name": "Virginia Cavaliers",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-29T19:22:43Z"
   }
 }
