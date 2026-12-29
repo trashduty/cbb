@@ -44678,5 +44678,25 @@
       }
     ],
     "last_update": "2026-12-24T08:57:16Z"
+  },
+  "b0d271e9ede8a6cbda8abe843811259f": {
+    "id": "b0d271e9ede8a6cbda8abe843811259f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-28T22:02:50Z",
+    "completed": true,
+    "home_team": "Old Dominion Monarchs",
+    "away_team": "Charleston Southern Buccaneers",
+    "scores": [
+      {
+        "name": "Old Dominion Monarchs",
+        "score": "84"
+      },
+      {
+        "name": "Charleston Southern Buccaneers",
+        "score": "83"
+      }
+    ],
+    "last_update": "2026-12-29T00:05:57Z"
   }
 }
