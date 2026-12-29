@@ -44697,7 +44697,7 @@
         "score": "83"
       }
     ],
-    "last_update": "2026-12-29T01:57:51Z"
+    "last_update": "2026-12-29T02:39:05Z"
   },
   "d326057374497f1602ae8d72ef618254": {
     "id": "d326057374497f1602ae8d72ef618254",
@@ -44717,6 +44717,86 @@
         "score": "60"
       }
     ],
-    "last_update": "2026-12-29T01:57:51Z"
+    "last_update": "2026-12-29T02:39:05Z"
+  },
+  "1c01d567fb86e496895ccc9337c1f16f": {
+    "id": "1c01d567fb86e496895ccc9337c1f16f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T00:01:10Z",
+    "completed": true,
+    "home_team": "Ole Miss Rebels",
+    "away_team": "Jackson St Tigers",
+    "scores": [
+      {
+        "name": "Ole Miss Rebels",
+        "score": "94"
+      },
+      {
+        "name": "Jackson St Tigers",
+        "score": "49"
+      }
+    ],
+    "last_update": "2026-12-29T02:39:05Z"
+  },
+  "8bd1b32adc46d36cd86f9811570feed0": {
+    "id": "8bd1b32adc46d36cd86f9811570feed0",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T00:30:00Z",
+    "completed": true,
+    "home_team": "Texas Tech Red Raiders",
+    "away_team": "Miss Valley St Delta Devils",
+    "scores": [
+      {
+        "name": "Texas Tech Red Raiders",
+        "score": "93"
+      },
+      {
+        "name": "Miss Valley St Delta Devils",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-29T02:39:05Z"
+  },
+  "6e25088f50cd8557f2fbf145a870ad55": {
+    "id": "6e25088f50cd8557f2fbf145a870ad55",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T00:31:48Z",
+    "completed": true,
+    "home_team": "Mississippi St Bulldogs",
+    "away_team": "Campbell Fighting Camels",
+    "scores": [
+      {
+        "name": "Mississippi St Bulldogs",
+        "score": "89"
+      },
+      {
+        "name": "Campbell Fighting Camels",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-29T02:39:05Z"
+  },
+  "a356d27c94681d440ff9b7d7b815acdf": {
+    "id": "a356d27c94681d440ff9b7d7b815acdf",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T00:33:36Z",
+    "completed": true,
+    "home_team": "Central Arkansas Bears",
+    "away_team": "Stetson Hatters",
+    "scores": [
+      {
+        "name": "Central Arkansas Bears",
+        "score": "79"
+      },
+      {
+        "name": "Stetson Hatters",
+        "score": "77"
+      }
+    ],
+    "last_update": "2026-12-29T02:39:05Z"
   }
 }
