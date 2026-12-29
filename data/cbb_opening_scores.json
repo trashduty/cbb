@@ -44697,7 +44697,7 @@
         "score": "83"
       }
     ],
-    "last_update": "2026-12-29T02:39:05Z"
+    "last_update": "2026-12-29T02:58:47Z"
   },
   "d326057374497f1602ae8d72ef618254": {
     "id": "d326057374497f1602ae8d72ef618254",
@@ -44717,7 +44717,7 @@
         "score": "60"
       }
     ],
-    "last_update": "2026-12-29T02:39:05Z"
+    "last_update": "2026-12-29T02:58:47Z"
   },
   "1c01d567fb86e496895ccc9337c1f16f": {
     "id": "1c01d567fb86e496895ccc9337c1f16f",
@@ -44737,7 +44737,7 @@
         "score": "49"
       }
     ],
-    "last_update": "2026-12-29T02:39:05Z"
+    "last_update": "2026-12-29T02:58:47Z"
   },
   "8bd1b32adc46d36cd86f9811570feed0": {
     "id": "8bd1b32adc46d36cd86f9811570feed0",
@@ -44757,7 +44757,7 @@
         "score": "55"
       }
     ],
-    "last_update": "2026-12-29T02:39:05Z"
+    "last_update": "2026-12-29T02:58:47Z"
   },
   "6e25088f50cd8557f2fbf145a870ad55": {
     "id": "6e25088f50cd8557f2fbf145a870ad55",
@@ -44777,7 +44777,7 @@
         "score": "67"
       }
     ],
-    "last_update": "2026-12-29T02:39:05Z"
+    "last_update": "2026-12-29T02:58:47Z"
   },
   "a356d27c94681d440ff9b7d7b815acdf": {
     "id": "a356d27c94681d440ff9b7d7b815acdf",
@@ -44797,6 +44797,26 @@
         "score": "77"
       }
     ],
-    "last_update": "2026-12-29T02:39:05Z"
+    "last_update": "2026-12-29T02:58:47Z"
+  },
+  "5842eba937740ae02ed257b67881dc26": {
+    "id": "5842eba937740ae02ed257b67881dc26",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T01:01:27Z",
+    "completed": true,
+    "home_team": "LSU Tigers",
+    "away_team": "Washington St Cougars",
+    "scores": [
+      {
+        "name": "LSU Tigers",
+        "score": "86"
+      },
+      {
+        "name": "Washington St Cougars",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-29T02:58:47Z"
   }
 }
