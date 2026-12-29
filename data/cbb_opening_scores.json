@@ -44697,6 +44697,26 @@
         "score": "83"
       }
     ],
-    "last_update": "2026-12-29T01:33:18Z"
+    "last_update": "2026-12-29T01:57:51Z"
+  },
+  "d326057374497f1602ae8d72ef618254": {
+    "id": "d326057374497f1602ae8d72ef618254",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T00:01:27Z",
+    "completed": true,
+    "home_team": "Kentucky Wildcats",
+    "away_team": "Gardner-Webb Bulldogs",
+    "scores": [
+      {
+        "name": "Kentucky Wildcats",
+        "score": "73"
+      },
+      {
+        "name": "Gardner-Webb Bulldogs",
+        "score": "60"
+      }
+    ],
+    "last_update": "2026-12-29T01:57:51Z"
   }
 }
