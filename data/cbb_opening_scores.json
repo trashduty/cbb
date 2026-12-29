@@ -44917,7 +44917,7 @@
         "score": "74"
       }
     ],
-    "last_update": "2026-12-29T20:51:50Z"
+    "last_update": "2026-12-29T21:22:33Z"
   },
   "80cf1893365d9d6196176172432033cb": {
     "id": "80cf1893365d9d6196176172432033cb",
@@ -44937,6 +44937,66 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-29T20:51:50Z"
+    "last_update": "2026-12-29T21:22:33Z"
+  },
+  "3a3b379e031c1e28f7d952f6aa9daaae": {
+    "id": "3a3b379e031c1e28f7d952f6aa9daaae",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T19:01:19Z",
+    "completed": true,
+    "home_team": "Oklahoma St Cowboys",
+    "away_team": "Houston Christian Huskies",
+    "scores": [
+      {
+        "name": "Oklahoma St Cowboys",
+        "score": "87"
+      },
+      {
+        "name": "Houston Christian Huskies",
+        "score": "52"
+      }
+    ],
+    "last_update": "2026-12-29T21:22:33Z"
+  },
+  "7e928129c7a4b7e375bd7eebc21b1e65": {
+    "id": "7e928129c7a4b7e375bd7eebc21b1e65",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T19:02:55Z",
+    "completed": true,
+    "home_team": "Houston Cougars",
+    "away_team": "Texas A&M-CC Islanders",
+    "scores": [
+      {
+        "name": "Houston Cougars",
+        "score": "95"
+      },
+      {
+        "name": "Texas A&M-CC Islanders",
+        "score": "58"
+      }
+    ],
+    "last_update": "2026-12-29T21:22:33Z"
+  },
+  "2241d9004e3a0d3aa31368ee8d222aa1": {
+    "id": "2241d9004e3a0d3aa31368ee8d222aa1",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T19:03:39Z",
+    "completed": true,
+    "home_team": "Dartmouth Big Green",
+    "away_team": "Stonehill Skyhawks",
+    "scores": [
+      {
+        "name": "Dartmouth Big Green",
+        "score": "47"
+      },
+      {
+        "name": "Stonehill Skyhawks",
+        "score": "55"
+      }
+    ],
+    "last_update": "2026-12-29T21:22:33Z"
   }
 }
