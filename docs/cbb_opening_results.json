@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T21:52:15.609888+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-30T22:04:19.603331+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -64,7 +64,7 @@
       "wins": 615,
       "losses": 590,
       "pushes": 1,
-      "pending": 88,
+      "pending": 89,
       "win_rate": 0.5103734439834025,
       "profit_units": -26.56450800649088
     },
@@ -94,7 +94,7 @@
       "wins": 170,
       "losses": 135,
       "pushes": 0,
-      "pending": 20,
+      "pending": 21,
       "win_rate": 0.5573770491803278,
       "profit_units": 21.50439317037206
     },
@@ -159,7 +159,7 @@
       "profit_units": -13.944620612438381
     }
   ],
-  "snapshots": 14084,
+  "snapshots": 14086,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -132664,6 +132664,36 @@
       "spread_consensus": "",
       "total_consensus": "",
       "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "c81c2e506d8aab4e885c5807",
+      "event_id": "590204d89fcaa813a7cbdd5f27df4465",
+      "game": "Jacksonville St Gamecocks vs. Middle Tennessee Blue Raiders",
+      "home_team": "Jacksonville St Gamecocks",
+      "away_team": "Middle Tennessee Blue Raiders",
+      "commence_time": "2026-12-31T22:00:00+00:00",
+      "game_date_et": "2026-12-31",
+      "captured_at": "2026-12-30T22:04:19.603331+00:00",
+      "book": "FanDuel",
+      "bet_type": "Total",
+      "selection": "Over",
+      "line": 138.5,
+      "odds": -110.0,
+      "model_prediction": 142.5,
+      "probability": 0.5680799631230895,
+      "implied_probability": 0.5238095238095238,
+      "edge": 0.04427043931356567,
+      "edge_tier": "3\u20135.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "Yes",
+      "total_consensus_source": "capture",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
