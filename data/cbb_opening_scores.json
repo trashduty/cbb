@@ -44917,7 +44917,7 @@
         "score": "74"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "80cf1893365d9d6196176172432033cb": {
     "id": "80cf1893365d9d6196176172432033cb",
@@ -44937,7 +44937,7 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "3a3b379e031c1e28f7d952f6aa9daaae": {
     "id": "3a3b379e031c1e28f7d952f6aa9daaae",
@@ -44957,7 +44957,7 @@
         "score": "52"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "7e928129c7a4b7e375bd7eebc21b1e65": {
     "id": "7e928129c7a4b7e375bd7eebc21b1e65",
@@ -44977,7 +44977,7 @@
         "score": "58"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "2241d9004e3a0d3aa31368ee8d222aa1": {
     "id": "2241d9004e3a0d3aa31368ee8d222aa1",
@@ -44997,7 +44997,7 @@
         "score": "55"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "0b8173b1fe345d3ee0f3a8527d357455": {
     "id": "0b8173b1fe345d3ee0f3a8527d357455",
@@ -45017,7 +45017,7 @@
         "score": "59"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "35931a43d787307ffa531a7a3e48c54f": {
     "id": "35931a43d787307ffa531a7a3e48c54f",
@@ -45037,7 +45037,7 @@
         "score": "51"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "601b196e9b664b194e2ec3718a77dbfb": {
     "id": "601b196e9b664b194e2ec3718a77dbfb",
@@ -45057,7 +45057,7 @@
         "score": "63"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "6dd0539bcb9f818dbb4662981615c3c5": {
     "id": "6dd0539bcb9f818dbb4662981615c3c5",
@@ -45077,7 +45077,7 @@
         "score": "48"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "32b9775f096e2a7e0f7c41d7e35d20de": {
     "id": "32b9775f096e2a7e0f7c41d7e35d20de",
@@ -45097,7 +45097,7 @@
         "score": "53"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "2e3854e1509bb52a433c352e3d493560": {
     "id": "2e3854e1509bb52a433c352e3d493560",
@@ -45117,7 +45117,7 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
   },
   "789fc672a7e1bc02e67870a13c325d88": {
     "id": "789fc672a7e1bc02e67870a13c325d88",
@@ -45137,6 +45137,46 @@
         "score": "46"
       }
     ],
-    "last_update": "2026-12-30T01:23:06Z"
+    "last_update": "2026-12-30T01:51:43Z"
+  },
+  "ad3fc7deb612309e97a2a69a9e70594c": {
+    "id": "ad3fc7deb612309e97a2a69a9e70594c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T23:31:27Z",
+    "completed": true,
+    "home_team": "Maryland Terrapins",
+    "away_team": "Radford Highlanders",
+    "scores": [
+      {
+        "name": "Maryland Terrapins",
+        "score": "70"
+      },
+      {
+        "name": "Radford Highlanders",
+        "score": "53"
+      }
+    ],
+    "last_update": "2026-12-30T01:51:43Z"
+  },
+  "869b6bd4addbc48bf1444c216ccffe09": {
+    "id": "869b6bd4addbc48bf1444c216ccffe09",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T23:32:40Z",
+    "completed": true,
+    "home_team": "Albany Great Danes",
+    "away_team": "Columbia Lions",
+    "scores": [
+      {
+        "name": "Albany Great Danes",
+        "score": "75"
+      },
+      {
+        "name": "Columbia Lions",
+        "score": "80"
+      }
+    ],
+    "last_update": "2026-12-30T01:51:43Z"
   }
 }
