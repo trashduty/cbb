@@ -45998,5 +45998,25 @@
       }
     ],
     "last_update": "2026-12-30T11:16:39Z"
+  },
+  "b0732a47646e91d377edad67fded109c": {
+    "id": "b0732a47646e91d377edad67fded109c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-30T17:03:00Z",
+    "completed": true,
+    "home_team": "Michigan Wolverines",
+    "away_team": "Toledo Rockets",
+    "scores": [
+      {
+        "name": "Michigan Wolverines",
+        "score": "86"
+      },
+      {
+        "name": "Toledo Rockets",
+        "score": "61"
+      }
+    ],
+    "last_update": "2026-12-30T19:22:59Z"
   }
 }
