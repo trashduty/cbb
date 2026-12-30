@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T21:23:16.818727+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-30T21:33:17.501783+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 479,
       "losses": 824,
       "pushes": 0,
-      "pending": 107,
+      "pending": 108,
       "win_rate": 0.36761320030698386,
       "profit_units": -314.04567179576014
     },
@@ -134,7 +134,7 @@
       "wins": 147,
       "losses": 252,
       "pushes": 0,
-      "pending": 34,
+      "pending": 35,
       "win_rate": 0.3684210526315789,
       "profit_units": -65.0073705189518
     },
@@ -159,7 +159,7 @@
       "profit_units": -13.944620612438381
     }
   ],
-  "snapshots": 14082,
+  "snapshots": 14084,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -132629,6 +132629,36 @@
       "probability": 0.33178192011251834,
       "implied_probability": 0.3215434083601286,
       "edge": 0.010238511752389712,
+      "edge_tier": "1\u20132.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "fdedd2366d11216352bc8fcd",
+      "event_id": "97701826fb0b87b001f928fae465c632",
+      "game": "Eastern Illinois Panthers vs. SE Missouri St Redhawks",
+      "home_team": "Eastern Illinois Panthers",
+      "away_team": "SE Missouri St Redhawks",
+      "commence_time": "2026-12-31T21:30:00+00:00",
+      "game_date_et": "2026-12-31",
+      "captured_at": "2026-12-30T21:33:17.501783+00:00",
+      "book": "Fanatics",
+      "bet_type": "Moneyline",
+      "selection": "Eastern Illinois Panthers",
+      "line": null,
+      "odds": 155.0,
+      "model_prediction": 0.4146094996560948,
+      "probability": 0.4146094996560948,
+      "implied_probability": 0.39215686274509803,
+      "edge": 0.02245263691099675,
       "edge_tier": "1\u20132.9%",
       "eligible": "yes",
       "spread_consensus": "",
