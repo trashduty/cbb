@@ -46017,7 +46017,7 @@
         "score": "61"
       }
     ],
-    "last_update": "2026-12-30T20:23:11Z"
+    "last_update": "2026-12-30T20:51:13Z"
   },
   "b5684e4149607193eb33e9e7e5197796": {
     "id": "b5684e4149607193eb33e9e7e5197796",
@@ -46037,6 +46037,46 @@
         "score": "72"
       }
     ],
-    "last_update": "2026-12-30T20:23:11Z"
+    "last_update": "2026-12-30T20:51:13Z"
+  },
+  "566d7d86ba42b5b95fb279546ff39e19": {
+    "id": "566d7d86ba42b5b95fb279546ff39e19",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-30T19:00:00Z",
+    "completed": true,
+    "home_team": "Nebraska Cornhuskers",
+    "away_team": "New Haven Chargers",
+    "scores": [
+      {
+        "name": "Nebraska Cornhuskers",
+        "score": "93"
+      },
+      {
+        "name": "New Haven Chargers",
+        "score": "53"
+      }
+    ],
+    "last_update": "2026-12-30T20:51:13Z"
+  },
+  "3bf5567076eaaa5d77a8cb018669847b": {
+    "id": "3bf5567076eaaa5d77a8cb018669847b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-30T19:00:00Z",
+    "completed": true,
+    "home_team": "Notre Dame Fighting Irish",
+    "away_team": "Stanford Cardinal",
+    "scores": [
+      {
+        "name": "Notre Dame Fighting Irish",
+        "score": "60"
+      },
+      {
+        "name": "Stanford Cardinal",
+        "score": "49"
+      }
+    ],
+    "last_update": "2026-12-30T20:51:13Z"
   }
 }
