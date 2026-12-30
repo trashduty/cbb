@@ -44917,7 +44917,7 @@
         "score": "74"
       }
     ],
-    "last_update": "2026-12-30T00:54:39Z"
+    "last_update": "2026-12-30T01:23:06Z"
   },
   "80cf1893365d9d6196176172432033cb": {
     "id": "80cf1893365d9d6196176172432033cb",
@@ -44937,7 +44937,7 @@
         "score": "75"
       }
     ],
-    "last_update": "2026-12-30T00:54:39Z"
+    "last_update": "2026-12-30T01:23:06Z"
   },
   "3a3b379e031c1e28f7d952f6aa9daaae": {
     "id": "3a3b379e031c1e28f7d952f6aa9daaae",
@@ -44957,7 +44957,7 @@
         "score": "52"
       }
     ],
-    "last_update": "2026-12-30T00:54:39Z"
+    "last_update": "2026-12-30T01:23:06Z"
   },
   "7e928129c7a4b7e375bd7eebc21b1e65": {
     "id": "7e928129c7a4b7e375bd7eebc21b1e65",
@@ -44977,7 +44977,7 @@
         "score": "58"
       }
     ],
-    "last_update": "2026-12-30T00:54:39Z"
+    "last_update": "2026-12-30T01:23:06Z"
   },
   "2241d9004e3a0d3aa31368ee8d222aa1": {
     "id": "2241d9004e3a0d3aa31368ee8d222aa1",
@@ -44997,7 +44997,7 @@
         "score": "55"
       }
     ],
-    "last_update": "2026-12-30T00:54:39Z"
+    "last_update": "2026-12-30T01:23:06Z"
   },
   "0b8173b1fe345d3ee0f3a8527d357455": {
     "id": "0b8173b1fe345d3ee0f3a8527d357455",
@@ -45017,7 +45017,7 @@
         "score": "59"
       }
     ],
-    "last_update": "2026-12-30T00:54:39Z"
+    "last_update": "2026-12-30T01:23:06Z"
   },
   "35931a43d787307ffa531a7a3e48c54f": {
     "id": "35931a43d787307ffa531a7a3e48c54f",
@@ -45037,6 +45037,106 @@
         "score": "51"
       }
     ],
-    "last_update": "2026-12-30T00:54:39Z"
+    "last_update": "2026-12-30T01:23:06Z"
+  },
+  "601b196e9b664b194e2ec3718a77dbfb": {
+    "id": "601b196e9b664b194e2ec3718a77dbfb",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T23:01:13Z",
+    "completed": true,
+    "home_team": "South Carolina Gamecocks",
+    "away_team": "South Carolina St Bulldogs",
+    "scores": [
+      {
+        "name": "South Carolina Gamecocks",
+        "score": "99"
+      },
+      {
+        "name": "South Carolina St Bulldogs",
+        "score": "63"
+      }
+    ],
+    "last_update": "2026-12-30T01:23:06Z"
+  },
+  "6dd0539bcb9f818dbb4662981615c3c5": {
+    "id": "6dd0539bcb9f818dbb4662981615c3c5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T23:01:36Z",
+    "completed": true,
+    "home_team": "Florida Gators",
+    "away_team": "LIU Sharks",
+    "scores": [
+      {
+        "name": "Florida Gators",
+        "score": "77"
+      },
+      {
+        "name": "LIU Sharks",
+        "score": "48"
+      }
+    ],
+    "last_update": "2026-12-30T01:23:06Z"
+  },
+  "32b9775f096e2a7e0f7c41d7e35d20de": {
+    "id": "32b9775f096e2a7e0f7c41d7e35d20de",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T23:01:37Z",
+    "completed": true,
+    "home_team": "Florida St Seminoles",
+    "away_team": "Syracuse Orange",
+    "scores": [
+      {
+        "name": "Florida St Seminoles",
+        "score": "67"
+      },
+      {
+        "name": "Syracuse Orange",
+        "score": "53"
+      }
+    ],
+    "last_update": "2026-12-30T01:23:06Z"
+  },
+  "2e3854e1509bb52a433c352e3d493560": {
+    "id": "2e3854e1509bb52a433c352e3d493560",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T23:02:23Z",
+    "completed": true,
+    "home_team": "UMBC Retrievers",
+    "away_team": "Coppin St Eagles",
+    "scores": [
+      {
+        "name": "UMBC Retrievers",
+        "score": "63"
+      },
+      {
+        "name": "Coppin St Eagles",
+        "score": "75"
+      }
+    ],
+    "last_update": "2026-12-30T01:23:06Z"
+  },
+  "789fc672a7e1bc02e67870a13c325d88": {
+    "id": "789fc672a7e1bc02e67870a13c325d88",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-29T23:03:36Z",
+    "completed": true,
+    "home_team": "Brown Bears",
+    "away_team": "Maine Black Bears",
+    "scores": [
+      {
+        "name": "Brown Bears",
+        "score": "62"
+      },
+      {
+        "name": "Maine Black Bears",
+        "score": "46"
+      }
+    ],
+    "last_update": "2026-12-30T01:23:06Z"
   }
 }
