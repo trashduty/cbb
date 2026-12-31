@@ -46877,7 +46877,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2026-12-31T20:51:42Z"
+    "last_update": "2026-12-31T21:22:44Z"
   },
   "179d3867fda46f575ed3f59f5714b6d6": {
     "id": "179d3867fda46f575ed3f59f5714b6d6",
@@ -46897,7 +46897,7 @@
         "score": "64"
       }
     ],
-    "last_update": "2026-12-31T20:51:42Z"
+    "last_update": "2026-12-31T21:22:44Z"
   },
   "585deb2b0a8024a5720abcaec350c64c": {
     "id": "585deb2b0a8024a5720abcaec350c64c",
@@ -46917,6 +46917,146 @@
         "score": "85"
       }
     ],
-    "last_update": "2026-12-31T20:51:42Z"
+    "last_update": "2026-12-31T21:22:44Z"
+  },
+  "0015c915bd4e0c5250aa71140c3ef148": {
+    "id": "0015c915bd4e0c5250aa71140c3ef148",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T19:00:00Z",
+    "completed": true,
+    "home_team": "Queens University Royals",
+    "away_team": "Austin Peay Governors",
+    "scores": [
+      {
+        "name": "Queens University Royals",
+        "score": "86"
+      },
+      {
+        "name": "Austin Peay Governors",
+        "score": "70"
+      }
+    ],
+    "last_update": "2026-12-31T21:22:44Z"
+  },
+  "2958af830f32a2a42e59cd8e7cc1e643": {
+    "id": "2958af830f32a2a42e59cd8e7cc1e643",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T19:00:00Z",
+    "completed": true,
+    "home_team": "Bellarmine Knights",
+    "away_team": "North Alabama Lions",
+    "scores": [
+      {
+        "name": "Bellarmine Knights",
+        "score": "63"
+      },
+      {
+        "name": "North Alabama Lions",
+        "score": "73"
+      }
+    ],
+    "last_update": "2026-12-31T21:22:44Z"
+  },
+  "c9e00c69a90563d4531b5f964427bde6": {
+    "id": "c9e00c69a90563d4531b5f964427bde6",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T19:00:00Z",
+    "completed": true,
+    "home_team": "UNC Wilmington Seahawks",
+    "away_team": "Campbell Fighting Camels",
+    "scores": [
+      {
+        "name": "UNC Wilmington Seahawks",
+        "score": "85"
+      },
+      {
+        "name": "Campbell Fighting Camels",
+        "score": "78"
+      }
+    ],
+    "last_update": "2026-12-31T21:22:44Z"
+  },
+  "89571dd94cac8926c43436c39203a73c": {
+    "id": "89571dd94cac8926c43436c39203a73c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T19:00:00Z",
+    "completed": true,
+    "home_team": "William & Mary Tribe",
+    "away_team": "Drexel Dragons",
+    "scores": [
+      {
+        "name": "William & Mary Tribe",
+        "score": "90"
+      },
+      {
+        "name": "Drexel Dragons",
+        "score": "76"
+      }
+    ],
+    "last_update": "2026-12-31T21:22:44Z"
+  },
+  "97730fb83023e1b378cbd0b44b0a85a4": {
+    "id": "97730fb83023e1b378cbd0b44b0a85a4",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T19:00:00Z",
+    "completed": true,
+    "home_team": "Elon Phoenix",
+    "away_team": "North Carolina A&T Aggies",
+    "scores": [
+      {
+        "name": "Elon Phoenix",
+        "score": "65"
+      },
+      {
+        "name": "North Carolina A&T Aggies",
+        "score": "74"
+      }
+    ],
+    "last_update": "2026-12-31T21:22:44Z"
+  },
+  "263f3330353075c54ec4819e0e756f02": {
+    "id": "263f3330353075c54ec4819e0e756f02",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T19:00:00Z",
+    "completed": true,
+    "home_team": "Old Dominion Monarchs",
+    "away_team": "UL Monroe Warhawks",
+    "scores": [
+      {
+        "name": "Old Dominion Monarchs",
+        "score": "68"
+      },
+      {
+        "name": "UL Monroe Warhawks",
+        "score": "61"
+      }
+    ],
+    "last_update": "2026-12-31T21:22:44Z"
+  },
+  "f52db1f71b4d7adc75f1feab11cb95c0": {
+    "id": "f52db1f71b4d7adc75f1feab11cb95c0",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T19:04:06Z",
+    "completed": true,
+    "home_team": "Central Arkansas Bears",
+    "away_team": "Florida Gulf Coast Eagles",
+    "scores": [
+      {
+        "name": "Central Arkansas Bears",
+        "score": "64"
+      },
+      {
+        "name": "Florida Gulf Coast Eagles",
+        "score": "67"
+      }
+    ],
+    "last_update": "2026-12-31T21:22:44Z"
   }
 }
