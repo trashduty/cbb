@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T02:51:37.888320+00:00",
-  "score_status": "Score update successful",
+  "updated_at": "2026-12-31T03:04:14.836260+00:00",
+  "score_status": "Scores not requested in this run",
   "tiers": [
     "0\u20130.9%",
     "1\u20132.9%",
@@ -114,7 +114,7 @@
       "wins": 487,
       "losses": 833,
       "pushes": 0,
-      "pending": 96,
+      "pending": 97,
       "win_rate": 0.36893939393939396,
       "profit_units": -315.453472058618
     },
@@ -134,7 +134,7 @@
       "wins": 150,
       "losses": 254,
       "pushes": 0,
-      "pending": 32,
+      "pending": 33,
       "win_rate": 0.3712871287128713,
       "profit_units": -63.881938576263224
     },
@@ -159,7 +159,7 @@
       "profit_units": -13.277953945771715
     }
   ],
-  "snapshots": 14126,
+  "snapshots": 14128,
   "ledger": [
     {
       "snapshot_id": "dbc62d853a1e34ae818fcd2a",
@@ -133144,6 +133144,36 @@
       "spread_consensus": "",
       "total_consensus": "Yes",
       "total_consensus_source": "capture",
+      "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
+      "result": "Pending",
+      "home_score": null,
+      "away_score": null,
+      "graded_at": "",
+      "profit_units": null
+    },
+    {
+      "snapshot_id": "ea4591017fa8923d734b303b",
+      "event_id": "c104514a0d5a1f1723eb1c6e13410a96",
+      "game": "West Florida Argonauts vs. Eastern Kentucky Colonels",
+      "home_team": "West Florida Argonauts",
+      "away_team": "Eastern Kentucky Colonels",
+      "commence_time": "2026-12-31T22:00:00+00:00",
+      "game_date_et": "2026-12-31",
+      "captured_at": "2026-12-31T03:04:14.836260+00:00",
+      "book": "BetMGM",
+      "bet_type": "Moneyline",
+      "selection": "Eastern Kentucky Colonels",
+      "line": null,
+      "odds": 100.0,
+      "model_prediction": 0.5227605098999594,
+      "probability": 0.5227605098999594,
+      "implied_probability": 0.5,
+      "edge": 0.02276050989995937,
+      "edge_tier": "1\u20132.9%",
+      "eligible": "yes",
+      "spread_consensus": "",
+      "total_consensus": "",
+      "total_consensus_source": "",
       "snapshot_note": "First evaluable Best Book snapshot; highest edge across available tracked books",
       "result": "Pending",
       "home_score": null,
