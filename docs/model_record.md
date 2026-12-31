@@ -1,10 +1,10 @@
 # CBB Model Record
 
-**Last Updated:** December 30, 2026 at 10:04 PM ET
+**Last Updated:** December 30, 2026 at 10:33 PM ET
 
 **Season Record Period:** 2025-11-04 to 2026-12-31
 
-**Total Games Graded:** 6292 games (12584 team-rows)
+**Total Games Graded:** 6298 games (12596 team-rows)
 
 ---
 
@@ -16,41 +16,41 @@ The opening edge is calculated when a game first appears in our system, comparin
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 688-658 | 51.1% | -32.61 |
+| 0-1.9% | 689-658 | 51.2% | -31.70 |
 | 2-3.9% | 197-233 | 45.8% | -53.93 |
 | 4-5.9% | 98-93 | 51.3% | -3.92 |
 | 6%+ | 31-37 | 45.6% | -8.82 |
-| **Total** | **1014-1021** | **49.8%** | **-99.28** |
+| **Total** | **1015-1021** | **49.9%** | **-98.37** |
 
 ### Spread Bets - Consensus Only
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 148-175 | 45.8% | -40.47 |
+| 0-1.9% | 149-175 | 46.0% | -39.56 |
 | 2-3.9% | 42-52 | 44.7% | -13.82 |
 | 4-5.9% | 8-13 | 38.1% | -5.73 |
 | 6%+ | 2-8 | 20.0% | -6.18 |
-| **Total** | **200-248** | **44.6%** | **-66.20** |
+| **Total** | **201-248** | **44.8%** | **-65.29** |
 
 ### Moneyline Bets - All
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 514-846 | 37.8% | -378.77 |
+| 0-1.9% | 515-847 | 37.8% | -378.86 |
 | 2-3.9% | 134-195 | 40.7% | -73.19 |
 | 4-5.9% | 31-57 | 35.2% | -28.82 |
 | 6%+ | 11-32 | 25.6% | -22.00 |
-| **Total** | **690-1130** | **37.9%** | **-502.78** |
+| **Total** | **691-1131** | **37.9%** | **-502.87** |
 
 ### Moneyline Bets - Consensus Only
 
 | Edge Tier | Record | Win Rate | Profit (Units) |
 |-----------|--------|----------|----------------|
-| 0-1.9% | 311-510 | 37.9% | -227.30 |
+| 0-1.9% | 312-511 | 37.9% | -227.39 |
 | 2-3.9% | 71-110 | 39.2% | -45.46 |
 | 4-5.9% | 15-29 | 34.1% | -15.36 |
 | 6%+ | 5-25 | 16.7% | -20.45 |
-| **Total** | **402-674** | **37.4%** | **-308.57** |
+| **Total** | **403-675** | **37.4%** | **-308.66** |
 
 ### Over Bets - All
 
@@ -102,36 +102,36 @@ Performance of each individual predictive model, calculated across all games reg
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5782-5588 | 50.9% | -332.16 |
-| Bart Torvik | 4545-4600 | 49.7% | -468.60 |
-| Evan Miya | 5956-6236 | 48.9% | -822.00 |
-| Haslametrics | 3974-4158 | 48.9% | -545.63 |
+| KenPom | 5790-5592 | 50.9% | -328.89 |
+| Bart Torvik | 4551-4606 | 49.7% | -469.14 |
+| Evan Miya | 5962-6242 | 48.9% | -822.54 |
+| Haslametrics | 3980-4160 | 48.9% | -542.18 |
 
 ### Individual Model Performance - Moneyline Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 8204-3508 | 70.0% | +3949.44 |
-| Bart Torvik | 6746-2738 | 71.1% | +3394.11 |
-| Evan Miya | 8764-3818 | 69.7% | +4148.48 |
+| KenPom | 8212-3512 | 70.0% | +3952.71 |
+| Bart Torvik | 6754-2742 | 71.1% | +3397.39 |
+| Evan Miya | 8772-3822 | 69.7% | +4151.75 |
 
 ### Individual Model Performance - Over Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5534-5764 | 49.0% | -733.59 |
-| Bart Torvik | 4444-4626 | 49.0% | -586.40 |
-| Evan Miya | 5932-6184 | 49.0% | -791.81 |
-| Haslametrics | 3996-4114 | 49.3% | -481.64 |
+| KenPom | 5542-5768 | 49.0% | -730.32 |
+| Bart Torvik | 4452-4630 | 49.0% | -583.13 |
+| Evan Miya | 5940-6188 | 49.0% | -788.54 |
+| Haslametrics | 4002-4116 | 49.3% | -478.18 |
 
 ### Individual Model Performance - Under Bets
 
 | Model | Record | Win Rate | Profit (Units) |
 |-------|--------|----------|----------------|
-| KenPom | 5764-5534 | 51.0% | -294.52 |
-| Bart Torvik | 4626-4444 | 51.0% | -238.97 |
-| Evan Miya | 6184-5932 | 51.0% | -310.74 |
-| Haslametrics | 4114-3996 | 50.7% | -256.37 |
+| KenPom | 5768-5542 | 51.0% | -298.89 |
+| Bart Torvik | 4630-4452 | 51.0% | -243.33 |
+| Evan Miya | 6188-5940 | 51.0% | -315.11 |
+| Haslametrics | 4116-4002 | 50.7% | -260.56 |
 
 ---
 
