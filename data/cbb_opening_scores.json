@@ -46858,5 +46858,65 @@
       }
     ],
     "last_update": "2026-12-31T10:25:05Z"
+  },
+  "03cb08c26d41dbec6d1661db77685caa": {
+    "id": "03cb08c26d41dbec6d1661db77685caa",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T18:01:53Z",
+    "completed": true,
+    "home_team": "Stony Brook Seawolves",
+    "away_team": "Monmouth Hawks",
+    "scores": [
+      {
+        "name": "Stony Brook Seawolves",
+        "score": "56"
+      },
+      {
+        "name": "Monmouth Hawks",
+        "score": "54"
+      }
+    ],
+    "last_update": "2026-12-31T20:23:25Z"
+  },
+  "179d3867fda46f575ed3f59f5714b6d6": {
+    "id": "179d3867fda46f575ed3f59f5714b6d6",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T18:02:05Z",
+    "completed": true,
+    "home_team": "Georgia St Panthers",
+    "away_team": "Southern Miss Golden Eagles",
+    "scores": [
+      {
+        "name": "Georgia St Panthers",
+        "score": "82"
+      },
+      {
+        "name": "Southern Miss Golden Eagles",
+        "score": "64"
+      }
+    ],
+    "last_update": "2026-12-31T20:23:25Z"
+  },
+  "585deb2b0a8024a5720abcaec350c64c": {
+    "id": "585deb2b0a8024a5720abcaec350c64c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2026-12-31T18:02:19Z",
+    "completed": true,
+    "home_team": "Appalachian St Mountaineers",
+    "away_team": "Troy Trojans",
+    "scores": [
+      {
+        "name": "Appalachian St Mountaineers",
+        "score": "75"
+      },
+      {
+        "name": "Troy Trojans",
+        "score": "85"
+      }
+    ],
+    "last_update": "2026-12-31T20:23:25Z"
   }
 }
