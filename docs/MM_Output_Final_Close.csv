@@ -1,4 +1,4 @@
 Game,Game Time,Game Time UTC,Opening Odds Time,Team,total_category,market_spread,model_spread,Predicted Outcome,Spread Cover Probability,Opening Spread,Edge For Covering Spread,Opening Spread Edge,Moneyline Win Probability,Opening Moneyline,Current Moneyline,Devigged Probability,Moneyline Edge,Opening Moneyline Edge,spread_category,market_total,model_total,average_total,Opening Total,theoddsapi_total,Over Cover Probability,Under Cover Probability,Over Total Edge,Under Total Edge,Opening Over Edge,Opening Under Edge
-Michigan Wolverines vs. Washington Huskies,Jan 02 02:00PM ET,2027-01-02T19:00:00Z,2027-01-01 19:33:13 UTC,Michigan Wolverines,3.0,-12.5,-3.0,-9.5,0.4046938383182106,,-0.1002566567312943,,0.604962,,-850.0,0.857035364936042,-0.2897748421052631,,3.0,162.5,147.5,158.0,,162.5,0.4326131783459364,0.5673868216540636,-0.0911963454635874,0.0435772978445397,,
-,,,2027-01-01 20:33:01 UTC,UConn Huskies,,,3.0,,,,,,0.395038,,,,,,,,147.5,147.5,,,,,,,,
-,,,2027-01-01 20:33:01 UTC,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Michigan Wolverines vs. Washington Huskies,Jan 02 02:00PM ET,2027-01-02T19:00:00Z,2027-01-01 19:33:13 UTC,Michigan Wolverines,3.0,-12.0,-3.0,-9.5,0.420344059833398,-11.5,-0.1034654639761258,-0.1034654639761258,0.604962,,-750.0,0.8465011286681716,-0.2773909411764705,,3.0,162.5,147.5,158.0,162.5,162.5,0.4326131783459364,0.5673868216540636,-0.0911963454635874,0.0435772978445397,-0.0911963454635874,0.0435772978445397
+,,,2027-01-01 21:03:46 UTC,UConn Huskies,,,3.0,,,,,,0.395038,,,,,,,,147.5,147.5,,,,,,,,
+,,,2027-01-01 21:03:46 UTC,,,,,,,,,,,,,,,,,,,,,,,,,,,
