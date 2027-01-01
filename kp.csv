@@ -12845,8 +12845,8 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2027-01-01,Manhattan,Merrimack,home,39.0,66,69
 2027-01-01,Niagara,Sacred Heart,away,41.0,79,82
 2027-01-01,Sacred Heart,Niagara,home,59.0,82,79
-2027-01-01,Iona,Siena,away,26.0,75,83
-2027-01-01,Siena,Iona,home,74.0,83,75
+2027-01-01,Iona,Siena,away,26.0,76,83
+2027-01-01,Siena,Iona,home,74.0,83,76
 2027-01-01,UNC Asheville,USC Upstate,away,51.0,71,70
 2027-01-01,USC Upstate,UNC Asheville,home,49.0,70,71
 2027-01-01,Gardner Webb,Winthrop,away,28.0,77,83
@@ -12857,439 +12857,653 @@ date,team,opponent,side,win_prob,team_score,opp_score
 2027-01-01,Rider,Fairfield,home,24.0,65,73
 2027-01-01,Drake,Murray St.,away,5.0,67,85
 2027-01-01,Murray St.,Drake,home,95.0,85,67
-2027-01-01,Canisius,Marist,away,22.0,62,71
-2027-01-01,Marist,Canisius,home,78.0,71,62
-2027-01-02,Arizona,Iowa St.,away,47.0,73,74
-2027-01-02,Iowa St.,Arizona,home,53.0,74,73
-2027-01-02,Florida,Texas,away,39.0,76,79
-2027-01-02,Texas,Florida,home,61.0,79,76
-2027-01-02,Michigan St.,Nebraska,away,40.0,73,76
-2027-01-02,Nebraska,Michigan St.,home,60.0,76,73
-2027-01-02,Auburn,Texas A&M,away,41.0,81,83
-2027-01-02,Texas A&M,Auburn,home,59.0,83,81
+2027-01-01,Canisius,Marist,away,21.0,62,71
+2027-01-01,Marist,Canisius,home,79.0,71,62
+2027-01-02,Arizona,Iowa St.,away,48.0,74,75
+2027-01-02,Iowa St.,Arizona,home,52.0,75,74
+2027-01-02,Florida,Texas,away,40.0,76,79
+2027-01-02,Texas,Florida,home,60.0,79,76
+2027-01-02,Michigan St.,Nebraska,away,39.0,73,77
+2027-01-02,Nebraska,Michigan St.,home,61.0,77,73
+2027-01-02,Auburn,Texas A&M,away,42.0,81,83
+2027-01-02,Texas A&M,Auburn,home,58.0,83,81
 2027-01-02,Miami FL,Pittsburgh,away,64.0,78,74
 2027-01-02,Pittsburgh,Miami FL,home,36.0,74,78
-2027-01-02,Vanderbilt,Tennessee,away,69.0,75,70
-2027-01-02,Tennessee,Vanderbilt,home,31.0,70,75
-2027-01-02,Alabama,Mississippi St.,away,51.0,83,82
-2027-01-02,Mississippi St.,Alabama,home,49.0,82,83
-2027-01-02,BYU,Arizona St.,away,57.0,77,75
-2027-01-02,Arizona St.,BYU,home,43.0,75,77
+2027-01-02,Vanderbilt,Tennessee,away,68.0,75,70
+2027-01-02,Tennessee,Vanderbilt,home,32.0,70,75
+2027-01-02,Alabama,Mississippi St.,away,52.0,83,82
+2027-01-02,Mississippi St.,Alabama,home,48.0,82,83
+2027-01-02,BYU,Arizona St.,away,56.0,77,75
+2027-01-02,Arizona St.,BYU,home,44.0,75,77
 2027-01-02,West Virginia,Kansas,away,27.0,73,80
 2027-01-02,Kansas,West Virginia,home,73.0,80,73
 2027-01-02,Texas Tech,Cincinnati,away,39.0,67,70
 2027-01-02,Cincinnati,Texas Tech,home,61.0,70,67
-2027-01-02,USC,Indiana,away,29.0,74,81
-2027-01-02,Indiana,USC,home,71.0,81,74
-2027-01-02,Ohio St.,Iowa,away,37.0,71,75
-2027-01-02,Iowa,Ohio St.,home,63.0,75,71
-2027-01-02,Virginia Tech,Wake Forest,away,43.0,76,78
-2027-01-02,Wake Forest,Virginia Tech,home,57.0,78,76
+2027-01-02,Ohio St.,Iowa,away,39.0,72,75
+2027-01-02,Iowa,Ohio St.,home,61.0,75,72
+2027-01-02,USC,Indiana,away,27.0,75,82
+2027-01-02,Indiana,USC,home,73.0,82,75
+2027-01-02,Virginia Tech,Wake Forest,away,42.0,76,79
+2027-01-02,Wake Forest,Virginia Tech,home,58.0,79,76
 2027-01-02,Kentucky,Oklahoma,away,55.0,71,70
 2027-01-02,Oklahoma,Kentucky,home,45.0,70,71
 2027-01-02,UCLA,Maryland,away,72.0,78,71
 2027-01-02,Maryland,UCLA,home,28.0,71,78
+2027-01-02,Providence,DePaul,away,37.0,64,68
+2027-01-02,DePaul,Providence,home,63.0,68,64
+2027-01-02,Rutgers,Purdue,away,32.0,72,77
+2027-01-02,Purdue,Rutgers,home,68.0,77,72
 2027-01-02,Seton Hall,Xavier,away,39.0,69,72
 2027-01-02,Xavier,Seton Hall,home,61.0,72,69
-2027-01-02,Rutgers,Purdue,away,33.0,72,77
-2027-01-02,Purdue,Rutgers,home,67.0,77,72
+2027-01-02,North Carolina,Boston College,away,53.0,72,71
+2027-01-02,Boston College,North Carolina,home,47.0,71,72
 2027-01-02,Nevada,Wyoming,away,49.0,73,74
 2027-01-02,Wyoming,Nevada,home,51.0,74,73
-2027-01-02,North Carolina,Boston College,away,51.0,73,72
-2027-01-02,Boston College,North Carolina,home,49.0,72,73
-2027-01-02,Providence,DePaul,away,34.0,64,69
-2027-01-02,DePaul,Providence,home,66.0,69,64
-2027-01-02,Missouri,Arkansas,away,27.0,72,79
-2027-01-02,Arkansas,Missouri,home,73.0,79,72
-2027-01-02,Oregon,Penn St.,away,54.0,77,76
-2027-01-02,Penn St.,Oregon,home,46.0,76,77
-2027-01-02,Illinois,Wisconsin,away,90.0,90,75
-2027-01-02,Wisconsin,Illinois,home,10.0,75,90
-2027-01-02,Georgia,Mississippi,away,17.0,67,78
-2027-01-02,Mississippi,Georgia,home,83.0,78,67
+2027-01-02,Missouri,Arkansas,away,26.0,72,79
+2027-01-02,Arkansas,Missouri,home,74.0,79,72
+2027-01-02,Oregon,Penn St.,away,51.0,78,77
+2027-01-02,Penn St.,Oregon,home,49.0,77,78
+2027-01-02,Georgia,Mississippi,away,17.0,68,78
+2027-01-02,Mississippi,Georgia,home,83.0,78,68
+2027-01-02,Illinois,Wisconsin,away,90.0,89,74
+2027-01-02,Wisconsin,Illinois,home,10.0,74,89
 2027-01-02,TCU,Houston,away,12.0,67,80
 2027-01-02,Houston,TCU,home,88.0,80,67
-2027-01-02,Tennessee Tech,Furman,away,53.0,88,87
-2027-01-02,Furman,Tennessee Tech,home,47.0,87,88
-2027-01-02,UC Irvine,Cal St. Fullerton,away,61.0,81,78
-2027-01-02,Cal St. Fullerton,UC Irvine,home,39.0,78,81
-2027-01-02,George Mason,Rhode Island,away,48.0,68,69
-2027-01-02,Rhode Island,George Mason,home,52.0,69,68
-2027-01-02,Santa Clara,Pacific,away,66.0,77,72
-2027-01-02,Pacific,Santa Clara,home,34.0,72,77
-2027-01-02,New Mexico,UTEP,away,68.0,76,71
-2027-01-02,UTEP,New Mexico,home,32.0,71,76
+2027-01-02,Tennessee Tech,Furman,away,52.0,89,88
+2027-01-02,Furman,Tennessee Tech,home,48.0,88,89
+2027-01-02,George Mason,Rhode Island,away,51.0,69,68
+2027-01-02,Rhode Island,George Mason,home,49.0,68,69
+2027-01-02,Santa Clara,Pacific,away,66.0,77,73
+2027-01-02,Pacific,Santa Clara,home,34.0,73,77
 2027-01-02,SMU,Virginia,away,12.0,69,82
 2027-01-02,Virginia,SMU,home,88.0,82,69
-2027-01-02,Washington,Michigan,away,19.0,76,86
-2027-01-02,Michigan,Washington,home,81.0,86,76
-2027-01-02,Loyola Chicago,Richmond,away,46.0,71,73
-2027-01-02,Richmond,Loyola Chicago,home,54.0,73,71
-2027-01-02,Stanford,Louisville,away,19.0,64,74
-2027-01-02,Louisville,Stanford,home,81.0,74,64
+2027-01-02,UC Irvine,Cal St. Fullerton,away,65.0,81,77
+2027-01-02,Cal St. Fullerton,UC Irvine,home,35.0,77,81
+2027-01-02,New Mexico,UTEP,away,68.0,76,71
+2027-01-02,UTEP,New Mexico,home,32.0,71,76
+2027-01-02,Loyola Chicago,Richmond,away,47.0,73,74
+2027-01-02,Richmond,Loyola Chicago,home,53.0,74,73
 2027-01-02,South Carolina,LSU,away,13.0,70,82
 2027-01-02,LSU,South Carolina,home,87.0,82,70
-2027-01-02,Clemson,N.C. State,away,21.0,67,77
-2027-01-02,N.C. State,Clemson,home,79.0,77,67
+2027-01-02,Washington,Michigan,away,18.0,75,86
+2027-01-02,Michigan,Washington,home,82.0,86,75
+2027-01-02,Stanford,Louisville,away,18.0,63,74
+2027-01-02,Louisville,Stanford,home,82.0,74,63
+2027-01-02,Clemson,N.C. State,away,21.0,68,77
+2027-01-02,N.C. State,Clemson,home,79.0,77,68
 2027-01-02,Colorado,Oklahoma St.,away,14.0,71,83
 2027-01-02,Oklahoma St.,Colorado,home,86.0,83,71
-2027-01-02,Dayton,Davidson,away,28.0,65,72
-2027-01-02,Davidson,Dayton,home,72.0,72,65
-2027-01-02,Arkansas St.,Marshall,away,40.0,81,83
-2027-01-02,Marshall,Arkansas St.,home,60.0,83,81
+2027-01-02,Arkansas St.,Marshall,away,45.0,82,84
+2027-01-02,Marshall,Arkansas St.,home,55.0,84,82
+2027-01-02,Saint Joseph's,George Washington,away,22.0,68,77
+2027-01-02,George Washington,Saint Joseph's,home,78.0,77,68
 2027-01-02,Ohio,Bowling Green,away,48.0,83,84
 2027-01-02,Bowling Green,Ohio,home,52.0,84,83
+2027-01-02,Dayton,Davidson,away,24.0,65,73
+2027-01-02,Davidson,Dayton,home,76.0,73,65
 2027-01-02,San Diego,Saint Mary's,away,19.0,72,82
 2027-01-02,Saint Mary's,San Diego,home,81.0,82,72
-2027-01-02,Saint Joseph's,George Washington,away,21.0,67,76
-2027-01-02,George Washington,Saint Joseph's,home,79.0,76,67
-2027-01-02,California,Duke,away,7.0,65,81
-2027-01-02,Duke,California,home,93.0,81,65
 2027-01-02,Southern Illinois,Valparaiso,away,41.0,79,81
 2027-01-02,Valparaiso,Southern Illinois,home,59.0,81,79
-2027-01-02,Western Kentucky,Jacksonville St.,away,69.0,78,72
-2027-01-02,Jacksonville St.,Western Kentucky,home,31.0,72,78
-2027-01-02,Delaware,Liberty,away,34.0,70,75
-2027-01-02,Liberty,Delaware,home,66.0,75,70
-2027-01-02,Pepperdine,Portland,away,58.0,77,75
-2027-01-02,Portland,Pepperdine,home,42.0,75,77
+2027-01-02,FIU,Sam Houston St.,away,32.0,79,84
+2027-01-02,Sam Houston St.,FIU,home,68.0,84,79
+2027-01-02,Western Kentucky,Jacksonville St.,away,69.0,76,71
+2027-01-02,Jacksonville St.,Western Kentucky,home,31.0,71,76
 2027-01-02,Towson,Campbell,away,47.0,69,70
 2027-01-02,Campbell,Towson,home,53.0,70,69
-2027-01-02,Hawaii,San Jose St.,away,35.0,70,75
-2027-01-02,San Jose St.,Hawaii,home,65.0,75,70
-2027-01-02,Western Michigan,Akron,away,28.0,68,74
-2027-01-02,Akron,Western Michigan,home,72.0,74,68
-2027-01-02,CSUN,Utah Valley,away,37.0,77,81
-2027-01-02,Utah Valley,CSUN,home,63.0,81,77
-2027-01-02,Cal St. Bakersfield,Sacramento St.,away,52.0,77,76
-2027-01-02,Sacramento St.,Cal St. Bakersfield,home,48.0,76,77
+2027-01-02,Delaware,Liberty,away,34.0,71,75
+2027-01-02,Liberty,Delaware,home,66.0,75,71
+2027-01-02,Pepperdine,Portland,away,57.0,77,75
+2027-01-02,Portland,Pepperdine,home,43.0,75,77
+2027-01-02,CSUN,Utah Valley,away,38.0,77,80
+2027-01-02,Utah Valley,CSUN,home,62.0,80,77
+2027-01-02,Hawaii,San Jose St.,away,35.0,71,75
+2027-01-02,San Jose St.,Hawaii,home,65.0,75,71
+2027-01-02,California,Duke,away,6.0,64,81
+2027-01-02,Duke,California,home,94.0,81,64
+2027-01-02,Western Michigan,Akron,away,27.0,68,75
+2027-01-02,Akron,Western Michigan,home,73.0,75,68
 2027-01-02,East Tennessee St.,Samford,away,47.0,73,74
 2027-01-02,Samford,East Tennessee St.,home,53.0,74,73
-2027-01-02,Portland St.,Montana,away,55.0,70,69
-2027-01-02,Montana,Portland St.,home,45.0,69,70
-2027-01-02,Florida Gulf Coast,Little Rock,away,50.0,79,80
-2027-01-02,Little Rock,Florida Gulf Coast,home,50.0,80,79
-2027-01-02,Stony Brook,Hofstra,away,53.0,66,65
-2027-01-02,Hofstra,Stony Brook,home,47.0,65,66
-2027-01-02,Fordham,La Salle,away,68.0,77,72
-2027-01-02,La Salle,Fordham,home,32.0,72,77
+2027-01-02,Portland St.,Montana,away,55.0,71,70
+2027-01-02,Montana,Portland St.,home,45.0,70,71
+2027-01-02,Louisiana Tech,Old Dominion,away,34.0,62,67
+2027-01-02,Old Dominion,Louisiana Tech,home,66.0,67,62
+2027-01-02,Florida Gulf Coast,Little Rock,away,53.0,79,78
+2027-01-02,Little Rock,Florida Gulf Coast,home,47.0,78,79
+2027-01-02,UC San Diego,Long Beach St.,away,51.0,76,75
+2027-01-02,Long Beach St.,UC San Diego,home,49.0,75,76
+2027-01-02,Cal St. Bakersfield,Sacramento St.,away,55.0,76,75
+2027-01-02,Sacramento St.,Cal St. Bakersfield,home,45.0,75,76
 2027-01-02,Texas A&M Corpus Chris,UT Rio Grande Valley,away,47.0,70,71
 2027-01-02,UT Rio Grande Valley,Texas A&M Corpus Chris,home,53.0,71,70
-2027-01-02,UC San Diego,Long Beach St.,away,48.0,76,77
-2027-01-02,Long Beach St.,UC San Diego,home,52.0,77,76
-2027-01-02,Middle Tennessee,Kennesaw St.,away,31.0,71,76
-2027-01-02,Kennesaw St.,Middle Tennessee,home,69.0,76,71
-2027-01-02,FIU,Sam Houston St.,away,24.0,77,85
-2027-01-02,Sam Houston St.,FIU,home,76.0,85,77
-2027-01-02,Elon,William & Mary,away,31.0,77,83
-2027-01-02,William & Mary,Elon,home,69.0,83,77
+2027-01-02,Middle Tennessee,Kennesaw St.,away,31.0,69,75
+2027-01-02,Kennesaw St.,Middle Tennessee,home,69.0,75,69
+2027-01-02,Stony Brook,Hofstra,away,51.0,66,65
+2027-01-02,Hofstra,Stony Brook,home,49.0,65,66
+2027-01-02,St. Bonaventure,Saint Louis,away,18.0,71,81
+2027-01-02,Saint Louis,St. Bonaventure,home,82.0,81,71
+2027-01-02,Fordham,La Salle,away,71.0,79,72
+2027-01-02,La Salle,Fordham,home,29.0,72,79
 2027-01-02,Buffalo,Kent St.,away,32.0,67,72
 2027-01-02,Kent St.,Buffalo,home,68.0,72,67
-2027-01-02,Utah Tech,Eastern Washington,away,39.0,77,80
-2027-01-02,Eastern Washington,Utah Tech,home,61.0,80,77
-2027-01-02,Toledo,Central Michigan,away,62.0,79,75
-2027-01-02,Central Michigan,Toledo,home,38.0,75,79
-2027-01-02,UT Arlington,Stetson,away,53.0,81,80
-2027-01-02,Stetson,UT Arlington,home,47.0,80,81
-2027-01-02,Cal Poly,Cal Baptist,away,58.0,79,76
-2027-01-02,Cal Baptist,Cal Poly,home,42.0,76,79
-2027-01-02,Lamar,McNeese,away,22.0,78,86
-2027-01-02,McNeese,Lamar,home,78.0,86,78
-2027-01-02,North Florida,Tarleton St.,away,38.0,78,81
-2027-01-02,Tarleton St.,North Florida,home,62.0,81,78
-2027-01-02,Louisiana Tech,Old Dominion,away,29.0,61,67
-2027-01-02,Old Dominion,Louisiana Tech,home,71.0,67,61
-2027-01-02,Boston University,Lehigh,away,63.0,74,71
-2027-01-02,Lehigh,Boston University,home,37.0,71,74
+2027-01-02,Toledo,Central Michigan,away,61.0,78,75
+2027-01-02,Central Michigan,Toledo,home,39.0,75,78
+2027-01-02,North Florida,Tarleton St.,away,39.0,77,80
+2027-01-02,Tarleton St.,North Florida,home,61.0,80,77
+2027-01-02,Cal Poly,Cal Baptist,away,58.0,77,75
+2027-01-02,Cal Baptist,Cal Poly,home,42.0,75,77
+2027-01-02,UT Arlington,Stetson,away,48.0,79,80
+2027-01-02,Stetson,UT Arlington,home,52.0,80,79
+2027-01-02,Lamar,McNeese,away,22.0,78,87
+2027-01-02,McNeese,Lamar,home,78.0,87,78
+2027-01-02,Jacksonville,Abilene Christian,away,42.0,71,74
+2027-01-02,Abilene Christian,Jacksonville,home,58.0,74,71
+2027-01-02,Utah Tech,Eastern Washington,away,36.0,78,82
+2027-01-02,Eastern Washington,Utah Tech,home,64.0,82,78
+2027-01-02,Wofford,UNC Greensboro,away,43.0,76,78
+2027-01-02,UNC Greensboro,Wofford,home,57.0,78,76
 2027-01-02,Kansas St.,Baylor,away,10.0,68,82
 2027-01-02,Baylor,Kansas St.,home,90.0,82,68
-2027-01-02,Wofford,UNC Greensboro,away,42.0,77,79
-2027-01-02,UNC Greensboro,Wofford,home,58.0,79,77
-2027-01-02,Southern,Texas Southern,away,48.0,79,80
-2027-01-02,Texas Southern,Southern,home,52.0,80,79
-2027-01-02,Eastern Michigan,Miami OH,away,23.0,66,75
-2027-01-02,Miami OH,Eastern Michigan,home,77.0,75,66
-2027-01-02,Southern Miss,Georgia Southern,away,41.0,78,81
-2027-01-02,Georgia Southern,Southern Miss,home,59.0,81,78
-2027-01-02,Tennessee Martin,Lindenwood,away,63.0,73,69
-2027-01-02,Lindenwood,Tennessee Martin,home,37.0,69,73
-2027-01-02,Chattanooga,The Citadel,away,58.0,74,72
-2027-01-02,The Citadel,Chattanooga,home,42.0,72,74
-2027-01-02,Jacksonville,Abilene Christian,away,36.0,71,75
-2027-01-02,Abilene Christian,Jacksonville,home,64.0,75,71
+2027-01-02,North Alabama,Lipscomb,away,40.0,80,83
+2027-01-02,Lipscomb,North Alabama,home,60.0,83,80
+2027-01-02,Southern,Texas Southern,away,47.0,79,80
+2027-01-02,Texas Southern,Southern,home,53.0,80,79
+2027-01-02,Boston University,Lehigh,away,64.0,75,71
+2027-01-02,Lehigh,Boston University,home,36.0,71,75
 2027-01-02,Evansville,Northern Iowa,away,33.0,72,77
 2027-01-02,Northern Iowa,Evansville,home,67.0,77,72
-2027-01-02,Denver,San Francisco,away,28.0,64,71
-2027-01-02,San Francisco,Denver,home,72.0,71,64
+2027-01-02,Eastern Michigan,Miami OH,away,23.0,66,75
+2027-01-02,Miami OH,Eastern Michigan,home,77.0,75,66
+2027-01-02,Chattanooga,The Citadel,away,60.0,75,72
+2027-01-02,The Citadel,Chattanooga,home,40.0,72,75
 2027-01-02,Grambling St.,Prairie View A&M,away,53.0,72,71
 2027-01-02,Prairie View A&M,Grambling St.,home,47.0,71,72
-2027-01-02,Northern Arizona,Idaho St.,away,63.0,75,72
-2027-01-02,Idaho St.,Northern Arizona,home,37.0,72,75
-2027-01-02,Colgate,Lafayette,away,65.0,72,68
-2027-01-02,Lafayette,Colgate,home,35.0,68,72
-2027-01-02,North Alabama,Lipscomb,away,36.0,80,85
-2027-01-02,Lipscomb,North Alabama,home,64.0,85,80
+2027-01-02,Southern Miss,Georgia Southern,away,39.0,78,82
+2027-01-02,Georgia Southern,Southern Miss,home,61.0,82,78
+2027-01-02,Elon,William & Mary,away,26.0,76,83
+2027-01-02,William & Mary,Elon,home,74.0,83,76
+2027-01-02,Denver,San Francisco,away,28.0,64,71
+2027-01-02,San Francisco,Denver,home,72.0,71,64
 2027-01-02,Vermont,Binghamton,away,60.0,73,70
 2027-01-02,Binghamton,Vermont,home,40.0,70,73
-2027-01-02,Jackson St.,Alcorn St.,away,58.0,78,76
-2027-01-02,Alcorn St.,Jackson St.,home,42.0,76,78
-2027-01-02,St. Bonaventure,Saint Louis,away,14.0,70,82
-2027-01-02,Saint Louis,St. Bonaventure,home,86.0,82,70
-2027-01-02,UC Santa Barbara,UC Riverside,away,81.0,76,66
-2027-01-02,UC Riverside,UC Santa Barbara,home,19.0,66,76
-2027-01-02,Drexel,Hampton,away,57.0,68,65
-2027-01-02,Hampton,Drexel,home,43.0,65,68
-2027-01-02,Southern Indiana,Southeast Missouri,away,40.0,71,73
-2027-01-02,Southeast Missouri,Southern Indiana,home,60.0,73,71
-2027-01-02,Austin Peay,West Florida,away,63.0,74,70
-2027-01-02,West Florida,Austin Peay,home,37.0,70,74
-2027-01-02,Bucknell,Navy,away,52.0,66,65
-2027-01-02,Navy,Bucknell,home,48.0,65,66
-2027-01-02,Army,Loyola MD,away,50.0,66,67
-2027-01-02,Loyola MD,Army,home,50.0,67,66
-2027-01-02,Louisiana,Georgia St.,away,30.0,63,69
-2027-01-02,Georgia St.,Louisiana,home,70.0,69,63
-2027-01-02,Le Moyne,LIU,away,37.0,69,72
-2027-01-02,LIU,Le Moyne,home,63.0,72,69
-2027-01-02,East Carolina,UAB,away,29.0,72,79
-2027-01-02,UAB,East Carolina,home,71.0,79,72
+2027-01-02,Tennessee Martin,Lindenwood,away,68.0,75,69
+2027-01-02,Lindenwood,Tennessee Martin,home,32.0,69,75
+2027-01-02,Jackson St.,Alcorn St.,away,57.0,78,76
+2027-01-02,Alcorn St.,Jackson St.,home,43.0,76,78
+2027-01-02,Northern Arizona,Idaho St.,away,66.0,76,71
+2027-01-02,Idaho St.,Northern Arizona,home,34.0,71,76
+2027-01-02,Colgate,Lafayette,away,69.0,72,67
+2027-01-02,Lafayette,Colgate,home,31.0,67,72
+2027-01-02,Drexel,Hampton,away,56.0,68,66
+2027-01-02,Hampton,Drexel,home,44.0,66,68
+2027-01-02,Austin Peay,West Florida,away,60.0,73,70
+2027-01-02,West Florida,Austin Peay,home,40.0,70,73
+2027-01-02,East Carolina,UAB,away,29.0,73,79
+2027-01-02,UAB,East Carolina,home,71.0,79,73
+2027-01-02,Army,Loyola MD,away,53.0,67,66
+2027-01-02,Loyola MD,Army,home,47.0,66,67
+2027-01-02,UC Santa Barbara,UC Riverside,away,81.0,74,64
+2027-01-02,UC Riverside,UC Santa Barbara,home,19.0,64,74
+2027-01-02,Bucknell,Navy,away,48.0,64,65
+2027-01-02,Navy,Bucknell,home,52.0,65,64
+2027-01-02,Le Moyne,LIU,away,37.0,68,72
+2027-01-02,LIU,Le Moyne,home,63.0,72,68
 2027-01-02,Grand Canyon,UC Davis,away,90.0,82,68
 2027-01-02,UC Davis,Grand Canyon,home,10.0,68,82
-2027-01-02,Georgia Tech,Syracuse,away,10.0,69,83
-2027-01-02,Syracuse,Georgia Tech,home,90.0,83,69
-2027-01-02,SIUE,Western Illinois,away,60.0,63,61
-2027-01-02,Western Illinois,SIUE,home,40.0,61,63
-2027-01-02,NJIT,UMBC,away,37.0,67,71
-2027-01-02,UMBC,NJIT,home,63.0,71,67
+2027-01-02,Southern Indiana,Southeast Missouri,away,35.0,70,75
+2027-01-02,Southeast Missouri,Southern Indiana,home,65.0,75,70
+2027-01-02,Louisiana,Georgia St.,away,27.0,63,70
+2027-01-02,Georgia St.,Louisiana,home,73.0,70,63
 2027-01-02,Delaware St.,Coppin St.,away,39.0,64,67
 2027-01-02,Coppin St.,Delaware St.,home,61.0,67,64
+2027-01-02,SIUE,Western Illinois,away,62.0,64,60
+2027-01-02,Western Illinois,SIUE,home,38.0,60,64
+2027-01-02,NJIT,UMBC,away,37.0,67,71
+2027-01-02,UMBC,NJIT,home,63.0,71,67
+2027-01-02,South Alabama,Appalachian St.,away,26.0,63,70
+2027-01-02,Appalachian St.,South Alabama,home,74.0,70,63
+2027-01-02,Georgia Tech,Syracuse,away,10.0,69,83
+2027-01-02,Syracuse,Georgia Tech,home,90.0,83,69
 2027-01-02,Mercyhurst,New Haven,away,60.0,64,61
 2027-01-02,New Haven,Mercyhurst,home,40.0,61,64
-2027-01-02,Northeastern,UNC Wilmington,away,17.0,75,86
-2027-01-02,UNC Wilmington,Northeastern,home,83.0,86,75
+2027-01-02,Nicholls,East Texas A&M,away,32.0,71,76
+2027-01-02,East Texas A&M,Nicholls,home,68.0,76,71
 2027-01-02,Mississippi Valley St.,Alabama St.,away,34.0,68,73
 2027-01-02,Alabama St.,Mississippi Valley St.,home,66.0,73,68
-2027-01-02,Nicholls,East Texas A&M,away,31.0,71,76
-2027-01-02,East Texas A&M,Nicholls,home,69.0,76,71
 2027-01-02,VMI,Western Carolina,away,27.0,69,76
 2027-01-02,Western Carolina,VMI,home,73.0,76,69
 2027-01-02,Central Connecticut,Chicago St.,away,35.0,61,65
 2027-01-02,Chicago St.,Central Connecticut,home,65.0,65,61
 2027-01-02,Loyola Marymount,Seattle,away,14.0,64,76
 2027-01-02,Seattle,Loyola Marymount,home,86.0,76,64
-2027-01-02,New Hampshire,UMass Lowell,away,30.0,64,70
-2027-01-02,UMass Lowell,New Hampshire,home,70.0,70,64
+2027-01-02,Louisiana Monroe,Coastal Carolina,away,27.0,69,75
+2027-01-02,Coastal Carolina,Louisiana Monroe,home,73.0,75,69
+2027-01-02,West Georgia,Bellarmine,away,28.0,70,77
+2027-01-02,Bellarmine,West Georgia,home,72.0,77,70
+2027-01-02,New Hampshire,UMass Lowell,away,29.0,64,70
+2027-01-02,UMass Lowell,New Hampshire,home,71.0,70,64
 2027-01-02,Wagner,Stonehill,away,32.0,60,65
 2027-01-02,Stonehill,Wagner,home,68.0,65,60
 2027-01-02,North Carolina Central,Norfolk St.,away,30.0,69,75
 2027-01-02,Norfolk St.,North Carolina Central,home,70.0,75,69
-2027-01-02,Duquesne,VCU,away,11.0,66,80
-2027-01-02,VCU,Duquesne,home,89.0,80,66
-2027-01-02,Eastern Kentucky,Queens,away,21.0,77,86
-2027-01-02,Queens,Eastern Kentucky,home,79.0,86,77
-2027-01-02,West Georgia,Bellarmine,away,25.0,70,78
-2027-01-02,Bellarmine,West Georgia,home,75.0,78,70
-2027-01-02,South Alabama,Appalachian St.,away,22.0,61,70
-2027-01-02,Appalachian St.,South Alabama,home,78.0,70,61
-2027-01-02,Southeastern Louisiana,Stephen F. Austin,away,20.0,69,79
-2027-01-02,Stephen F. Austin,Southeastern Louisiana,home,80.0,79,69
-2027-01-02,Southern Utah,Idaho,away,23.0,70,78
-2027-01-02,Idaho,Southern Utah,home,77.0,78,70
-2027-01-02,Maryland Eastern Shore,Morgan St.,away,29.0,63,69
-2027-01-02,Morgan St.,Maryland Eastern Shore,home,71.0,69,63
-2027-01-02,Louisiana Monroe,Coastal Carolina,away,23.0,67,76
-2027-01-02,Coastal Carolina,Louisiana Monroe,home,77.0,76,67
-2027-01-02,Ball St.,Massachusetts,away,21.0,64,73
-2027-01-02,Massachusetts,Ball St.,home,79.0,73,64
+2027-01-02,Northeastern,UNC Wilmington,away,15.0,75,87
+2027-01-02,UNC Wilmington,Northeastern,home,85.0,87,75
+2027-01-02,Troy,James Madison,away,17.0,67,78
+2027-01-02,James Madison,Troy,home,83.0,78,67
+2027-01-02,Maryland Eastern Shore,Morgan St.,away,30.0,63,69
+2027-01-02,Morgan St.,Maryland Eastern Shore,home,70.0,69,63
+2027-01-02,Ball St.,Massachusetts,away,23.0,64,73
+2027-01-02,Massachusetts,Ball St.,home,77.0,73,64
+2027-01-02,Southeastern Louisiana,Stephen F. Austin,away,20.0,70,79
+2027-01-02,Stephen F. Austin,Southeastern Louisiana,home,80.0,79,70
+2027-01-02,Eastern Kentucky,Queens,away,19.0,76,86
+2027-01-02,Queens,Eastern Kentucky,home,81.0,86,76
+2027-01-02,North Carolina A&T,Charleston,away,18.0,73,83
+2027-01-02,Charleston,North Carolina A&T,home,82.0,83,73
 2027-01-02,Maine,Bryant,away,27.0,62,69
 2027-01-02,Bryant,Maine,home,73.0,69,62
-2027-01-02,UTSA,Temple,away,17.0,73,84
-2027-01-02,Temple,UTSA,home,83.0,84,73
-2027-01-02,Utah,UCF,away,9.0,67,82
-2027-01-02,UCF,Utah,home,91.0,82,67
-2027-01-02,North Carolina A&T,Charleston,away,17.0,72,83
-2027-01-02,Charleston,North Carolina A&T,home,83.0,83,72
+2027-01-02,Duquesne,VCU,away,10.0,66,80
+2027-01-02,VCU,Duquesne,home,90.0,80,66
+2027-01-02,Southern Utah,Idaho,away,20.0,71,80
+2027-01-02,Idaho,Southern Utah,home,80.0,80,71
+2027-01-02,UTSA,Temple,away,17.0,72,83
+2027-01-02,Temple,UTSA,home,83.0,83,72
 2027-01-02,LSU New Orleans,Northwestern St.,away,20.0,67,76
 2027-01-02,Northwestern St.,LSU New Orleans,home,80.0,76,67
-2027-01-02,Northern Colorado,Montana St.,away,15.0,68,80
-2027-01-02,Montana St.,Northern Colorado,home,85.0,80,68
-2027-01-02,Troy,James Madison,away,15.0,65,77
-2027-01-02,James Madison,Troy,home,85.0,77,65
+2027-01-02,Utah,UCF,away,9.0,67,82
+2027-01-02,UCF,Utah,home,91.0,82,67
+2027-01-02,Missouri St.,New Mexico St.,away,20.0,60,70
+2027-01-02,New Mexico St.,Missouri St.,home,80.0,70,60
+2027-01-02,Northern Colorado,Montana St.,away,14.0,69,81
+2027-01-02,Montana St.,Northern Colorado,home,86.0,81,69
 2027-01-02,Incarnate Word,Houston Christian,away,17.0,68,78
 2027-01-02,Houston Christian,Incarnate Word,home,83.0,78,68
-2027-01-02,Tennessee St.,Eastern Illinois,away,85.0,78,66
-2027-01-02,Eastern Illinois,Tennessee St.,home,15.0,66,78
-2027-01-02,South Carolina St.,Howard,away,15.0,64,75
-2027-01-02,Howard,South Carolina St.,home,85.0,75,64
 2027-01-02,Indiana St.,Illinois St.,away,10.0,64,79
 2027-01-02,Illinois St.,Indiana St.,home,90.0,79,64
-2027-01-02,Missouri St.,New Mexico St.,away,15.0,59,71
-2027-01-02,New Mexico St.,Missouri St.,home,85.0,71,59
-2027-01-02,North Dakota,UNLV,away,8.0,71,86
-2027-01-02,UNLV,North Dakota,home,92.0,86,71
-2027-01-02,Holy Cross,American,away,11.0,63,77
-2027-01-02,American,Holy Cross,home,89.0,77,63
-2027-01-02,Arkansas Pine Bluff,Alabama A&M,away,11.0,65,79
-2027-01-02,Alabama A&M,Arkansas Pine Bluff,home,89.0,79,65
+2027-01-02,South Carolina St.,Howard,away,15.0,64,75
+2027-01-02,Howard,South Carolina St.,home,85.0,75,64
+2027-01-02,North Dakota,UNLV,away,8.0,71,87
+2027-01-02,UNLV,North Dakota,home,92.0,87,71
+2027-01-02,Tennessee St.,Eastern Illinois,away,90.0,80,66
+2027-01-02,Eastern Illinois,Tennessee St.,home,10.0,66,80
+2027-01-02,Arkansas Pine Bluff,Alabama A&M,away,10.0,64,79
+2027-01-02,Alabama A&M,Arkansas Pine Bluff,home,90.0,79,64
 2027-01-02,Bethune Cookman,Florida A&M,away,92.0,80,64
 2027-01-02,Florida A&M,Bethune Cookman,home,8.0,64,80
-2027-01-03,Connecticut,Creighton,away,54.0,75,74
-2027-01-03,Creighton,Connecticut,home,46.0,74,75
-2027-01-03,Memphis,South Florida,away,59.0,86,84
-2027-01-03,South Florida,Memphis,home,41.0,84,86
-2027-01-03,Villanova,Georgetown,away,56.0,77,76
-2027-01-03,Georgetown,Villanova,home,44.0,76,77
-2027-01-03,St. John's,Butler,away,77.0,83,75
-2027-01-03,Butler,St. John's,home,23.0,75,83
-2027-01-03,Wichita St.,Charlotte,away,55.0,76,75
-2027-01-03,Charlotte,Wichita St.,home,45.0,75,76
+2027-01-02,Holy Cross,American,away,8.0,62,78
+2027-01-02,American,Holy Cross,home,92.0,78,62
+2027-01-03,Connecticut,Creighton,away,54.0,76,75
+2027-01-03,Creighton,Connecticut,home,46.0,75,76
+2027-01-03,Memphis,South Florida,away,56.0,87,85
+2027-01-03,South Florida,Memphis,home,44.0,85,87
+2027-01-03,Villanova,Georgetown,away,56.0,78,76
+2027-01-03,Georgetown,Villanova,home,44.0,76,78
+2027-01-03,St. John's,Butler,away,73.0,82,75
+2027-01-03,Butler,St. John's,home,27.0,75,82
+2027-01-03,Wichita St.,Charlotte,away,54.0,77,76
+2027-01-03,Charlotte,Wichita St.,home,46.0,76,77
 2027-01-03,Minnesota,Northwestern,away,77.0,72,64
 2027-01-03,Northwestern,Minnesota,home,23.0,64,72
 2027-01-03,Washington St.,Fresno St.,away,53.0,74,73
 2027-01-03,Fresno St.,Washington St.,home,47.0,73,74
-2027-01-03,Rice,Tulane,away,47.0,76,77
-2027-01-03,Tulane,Rice,home,53.0,77,76
-2027-01-03,Presbyterian,Longwood,away,46.0,78,79
-2027-01-03,Longwood,Presbyterian,home,54.0,79,78
-2027-01-03,Youngstown St.,IU Indy,away,44.0,77,79
-2027-01-03,IU Indy,Youngstown St.,home,56.0,79,77
-2027-01-03,Winthrop,UNC Asheville,away,49.0,80,81
-2027-01-03,UNC Asheville,Winthrop,home,51.0,81,80
-2027-01-03,Milwaukee,Oakland,away,39.0,77,80
-2027-01-03,Oakland,Milwaukee,home,61.0,80,77
+2027-01-03,Rice,Tulane,away,46.0,75,76
+2027-01-03,Tulane,Rice,home,54.0,76,75
+2027-01-03,Presbyterian,Longwood,away,45.0,78,80
+2027-01-03,Longwood,Presbyterian,home,55.0,80,78
+2027-01-03,Youngstown St.,IU Indy,away,42.0,77,80
+2027-01-03,IU Indy,Youngstown St.,home,58.0,80,77
+2027-01-03,Winthrop,UNC Asheville,away,50.0,80,81
+2027-01-03,UNC Asheville,Winthrop,home,50.0,81,80
+2027-01-03,Milwaukee,Oakland,away,36.0,76,80
+2027-01-03,Oakland,Milwaukee,home,64.0,80,76
+2027-01-03,Florida Atlantic,Tulsa,away,17.0,71,82
+2027-01-03,Tulsa,Florida Atlantic,home,83.0,82,71
 2027-01-03,Fairfield,Iona,away,39.0,64,67
 2027-01-03,Iona,Fairfield,home,61.0,67,64
 2027-01-03,Charleston Southern,Radford,away,36.0,71,75
 2027-01-03,Radford,Charleston Southern,home,64.0,75,71
-2027-01-03,Manhattan,Mount St. Mary's,away,59.0,72,70
-2027-01-03,Mount St. Mary's,Manhattan,home,41.0,70,72
-2027-01-03,Green Bay,Detroit Mercy,away,67.0,78,73
-2027-01-03,Detroit Mercy,Green Bay,home,33.0,73,78
-2027-01-03,Florida Atlantic,Tulsa,away,15.0,70,81
-2027-01-03,Tulsa,Florida Atlantic,home,85.0,81,70
-2027-01-03,Niagara,Marist,away,36.0,67,71
-2027-01-03,Marist,Niagara,home,64.0,71,67
-2027-01-03,Cleveland St.,Northern Kentucky,away,29.0,70,77
-2027-01-03,Northern Kentucky,Cleveland St.,home,71.0,77,70
-2027-01-03,Northern Illinois,Robert Morris,away,74.0,72,65
-2027-01-03,Robert Morris,Northern Illinois,home,26.0,65,72
+2027-01-03,Manhattan,Mount St. Mary's,away,59.0,72,69
+2027-01-03,Mount St. Mary's,Manhattan,home,41.0,69,72
+2027-01-03,Green Bay,Detroit Mercy,away,66.0,78,73
+2027-01-03,Detroit Mercy,Green Bay,home,34.0,73,78
+2027-01-03,Niagara,Marist,away,35.0,67,71
+2027-01-03,Marist,Niagara,home,65.0,71,67
+2027-01-03,Northern Illinois,Robert Morris,away,72.0,71,65
+2027-01-03,Robert Morris,Northern Illinois,home,28.0,65,71
+2027-01-03,Cleveland St.,Northern Kentucky,away,26.0,71,78
+2027-01-03,Northern Kentucky,Cleveland St.,home,74.0,78,71
 2027-01-03,Quinnipiac,Merrimack,away,25.0,63,71
 2027-01-03,Merrimack,Quinnipiac,home,75.0,71,63
+2027-01-03,Rider,Saint Peter's,away,30.0,61,67
+2027-01-03,Saint Peter's,Rider,home,70.0,67,61
 2027-01-03,Canisius,Sacred Heart,away,25.0,74,81
 2027-01-03,Sacred Heart,Canisius,home,75.0,81,74
-2027-01-03,Rider,Saint Peter's,away,29.0,61,67
-2027-01-03,Saint Peter's,Rider,home,71.0,67,61
-2027-01-03,Purdue Fort Wayne,Wright St.,away,8.0,65,81
-2027-01-03,Wright St.,Purdue Fort Wayne,home,92.0,81,65
+2027-01-03,Purdue Fort Wayne,Wright St.,away,5.0,64,83
+2027-01-03,Wright St.,Purdue Fort Wayne,home,95.0,83,64
 2027-01-03,USC Upstate,High Point,away,1.0,60,86
 2027-01-03,High Point,USC Upstate,home,99.0,86,60
-2027-01-04,Penn,Princeton,away,48.0,76,77
-2027-01-04,Princeton,Penn,home,52.0,77,76
-2027-01-04,Houston Christian,Texas A&M Corpus Chris,away,43.0,75,77
-2027-01-04,Texas A&M Corpus Chris,Houston Christian,home,57.0,77,75
+2027-01-04,Penn,Princeton,away,48.0,77,78
+2027-01-04,Princeton,Penn,home,52.0,78,77
+2027-01-04,Houston Christian,Texas A&M Corpus Chris,away,44.0,75,77
+2027-01-04,Texas A&M Corpus Chris,Houston Christian,home,56.0,77,75
 2027-01-04,Stephen F. Austin,McNeese,away,26.0,72,79
 2027-01-04,McNeese,Stephen F. Austin,home,74.0,79,72
 2027-01-04,Harvard,Dartmouth,away,55.0,69,68
 2027-01-04,Dartmouth,Harvard,home,45.0,68,69
 2027-01-04,Southern,Prairie View A&M,away,47.0,76,77
 2027-01-04,Prairie View A&M,Southern,home,53.0,77,76
-2027-01-04,Grambling St.,Texas Southern,away,55.0,74,73
-2027-01-04,Texas Southern,Grambling St.,home,45.0,73,74
-2027-01-04,Fairleigh Dickinson,Stonehill,away,48.0,67,68
-2027-01-04,Stonehill,Fairleigh Dickinson,home,52.0,68,67
-2027-01-04,UT Rio Grande Valley,Incarnate Word,away,62.0,69,66
-2027-01-04,Incarnate Word,UT Rio Grande Valley,home,38.0,66,69
+2027-01-04,Grambling St.,Texas Southern,away,54.0,74,73
+2027-01-04,Texas Southern,Grambling St.,home,46.0,73,74
+2027-01-04,Fairleigh Dickinson,Stonehill,away,49.0,67,68
+2027-01-04,Stonehill,Fairleigh Dickinson,home,51.0,68,67
+2027-01-04,UT Rio Grande Valley,Incarnate Word,away,61.0,69,66
+2027-01-04,Incarnate Word,UT Rio Grande Valley,home,39.0,66,69
 2027-01-04,Mercyhurst,Le Moyne,away,44.0,67,69
 2027-01-04,Le Moyne,Mercyhurst,home,56.0,69,67
-2027-01-04,LSU New Orleans,East Texas A&M,away,36.0,75,79
-2027-01-04,East Texas A&M,LSU New Orleans,home,64.0,79,75
+2027-01-04,LSU New Orleans,East Texas A&M,away,36.0,76,80
+2027-01-04,East Texas A&M,LSU New Orleans,home,64.0,80,76
 2027-01-04,Wagner,Central Connecticut,away,46.0,60,62
 2027-01-04,Central Connecticut,Wagner,home,54.0,62,60
 2027-01-04,LIU,New Haven,away,63.0,67,63
 2027-01-04,New Haven,LIU,home,37.0,63,67
-2027-01-04,Northwestern St.,Nicholls,away,70.0,71,65
-2027-01-04,Nicholls,Northwestern St.,home,30.0,65,71
-2027-01-04,Brown,Yale,away,29.0,63,69
-2027-01-04,Yale,Brown,home,71.0,69,63
+2027-01-04,Northwestern St.,Nicholls,away,69.0,71,65
+2027-01-04,Nicholls,Northwestern St.,home,31.0,65,71
+2027-01-04,Brown,Yale,away,28.0,62,69
+2027-01-04,Yale,Brown,home,72.0,69,62
 2027-01-04,Southeastern Louisiana,Lamar,away,21.0,76,85
 2027-01-04,Lamar,Southeastern Louisiana,home,79.0,85,76
-2027-01-04,Mississippi Valley St.,Alabama A&M,away,28.0,66,72
-2027-01-04,Alabama A&M,Mississippi Valley St.,home,72.0,72,66
+2027-01-04,Mississippi Valley St.,Alabama A&M,away,28.0,66,73
+2027-01-04,Alabama A&M,Mississippi Valley St.,home,72.0,73,66
 2027-01-04,Murray St.,Bradley,away,95.0,82,63
 2027-01-04,Bradley,Murray St.,home,5.0,63,82
-2027-01-04,Arkansas Pine Bluff,Alabama St.,away,15.0,67,79
-2027-01-04,Alabama St.,Arkansas Pine Bluff,home,85.0,79,67
-2027-01-05,LSU,Alabama,away,53.0,87,86
-2027-01-05,Alabama,LSU,home,47.0,86,87
+2027-01-04,Arkansas Pine Bluff,Alabama St.,away,14.0,67,79
+2027-01-04,Alabama St.,Arkansas Pine Bluff,home,86.0,79,67
+2027-01-05,LSU,Alabama,away,54.0,87,86
+2027-01-05,Alabama,LSU,home,46.0,86,87
 2027-01-05,Mississippi,Kentucky,away,60.0,74,71
 2027-01-05,Kentucky,Mississippi,home,40.0,71,74
+2027-01-05,UCLA,Rutgers,away,60.0,79,76
+2027-01-05,Rutgers,UCLA,home,40.0,76,79
 2027-01-05,Texas A&M,Missouri,away,57.0,84,82
 2027-01-05,Missouri,Texas A&M,home,43.0,82,84
-2027-01-05,UCLA,Rutgers,away,61.0,79,76
-2027-01-05,Rutgers,UCLA,home,39.0,76,79
-2027-01-05,Texas,Georgia,away,69.0,80,74
-2027-01-05,Georgia,Texas,home,31.0,74,80
+2027-01-05,Texas,Georgia,away,68.0,79,74
+2027-01-05,Georgia,Texas,home,32.0,74,79
+2027-01-05,Duke,Syracuse,away,76.0,75,67
+2027-01-05,Syracuse,Duke,home,24.0,67,75
 2027-01-05,Oklahoma St.,West Virginia,away,26.0,72,79
 2027-01-05,West Virginia,Oklahoma St.,home,74.0,79,72
-2027-01-05,Duke,Syracuse,away,76.0,76,68
-2027-01-05,Syracuse,Duke,home,24.0,68,76
-2027-01-05,Iowa St.,Colorado,away,71.0,72,66
-2027-01-05,Colorado,Iowa St.,home,29.0,66,72
-2027-01-05,USC,Maryland,away,70.0,77,71
-2027-01-05,Maryland,USC,home,30.0,71,77
-2027-01-05,Wake Forest,SMU,away,37.0,76,80
-2027-01-05,SMU,Wake Forest,home,63.0,80,76
-2027-01-05,Michigan,Nebraska,away,21.0,77,86
-2027-01-05,Nebraska,Michigan,home,79.0,86,77
-2027-01-05,Nevada,New Mexico,away,38.0,75,78
-2027-01-05,New Mexico,Nevada,home,62.0,78,75
-2027-01-05,Arizona St.,TCU,away,26.0,70,77
-2027-01-05,TCU,Arizona St.,home,74.0,77,70
-2027-01-05,North Carolina,Louisville,away,23.0,73,81
-2027-01-05,Louisville,North Carolina,home,77.0,81,73
-2027-01-05,Providence,Marquette,away,18.0,61,71
-2027-01-05,Marquette,Providence,home,82.0,71,61
+2027-01-05,Iowa St.,Colorado,away,71.0,73,67
+2027-01-05,Colorado,Iowa St.,home,29.0,67,73
+2027-01-05,USC,Maryland,away,69.0,77,72
+2027-01-05,Maryland,USC,home,31.0,72,77
+2027-01-05,Wake Forest,SMU,away,36.0,76,80
+2027-01-05,SMU,Wake Forest,home,64.0,80,76
+2027-01-05,Michigan,Nebraska,away,21.0,76,86
+2027-01-05,Nebraska,Michigan,home,79.0,86,76
+2027-01-05,Nevada,New Mexico,away,38.0,75,79
+2027-01-05,New Mexico,Nevada,home,62.0,79,75
+2027-01-05,Arizona St.,TCU,away,27.0,70,77
+2027-01-05,TCU,Arizona St.,home,73.0,77,70
+2027-01-05,North Carolina,Louisville,away,24.0,73,81
+2027-01-05,Louisville,North Carolina,home,76.0,81,73
+2027-01-05,Providence,Marquette,away,23.0,63,71
+2027-01-05,Marquette,Providence,home,77.0,71,63
 2027-01-05,Clemson,Boston College,away,38.0,63,67
 2027-01-05,Boston College,Clemson,home,62.0,67,63
-2027-01-05,Akron,Ohio,away,54.0,79,77
-2027-01-05,Ohio,Akron,home,46.0,77,79
+2027-01-05,Purdue,Illinois,away,7.0,76,92
+2027-01-05,Illinois,Purdue,home,93.0,92,76
+2027-01-05,Akron,Ohio,away,56.0,79,78
+2027-01-05,Ohio,Akron,home,44.0,78,79
 2027-01-05,Wyoming,UTEP,away,57.0,70,68
 2027-01-05,UTEP,Wyoming,home,43.0,68,70
-2027-01-05,Purdue,Illinois,away,6.0,75,92
-2027-01-05,Illinois,Purdue,home,94.0,92,75
-2027-01-05,Miami OH,Toledo,away,62.0,79,76
-2027-01-05,Toledo,Miami OH,home,38.0,76,79
+2027-01-05,Miami OH,Toledo,away,63.0,79,75
+2027-01-05,Toledo,Miami OH,home,37.0,75,79
 2027-01-05,Houston,Kansas St.,away,93.0,81,65
 2027-01-05,Kansas St.,Houston,home,7.0,65,81
 2027-01-05,Southern Illinois,Illinois Chicago,away,36.0,72,76
 2027-01-05,Illinois Chicago,Southern Illinois,home,64.0,76,72
-2027-01-05,Valparaiso,Northern Iowa,away,46.0,76,77
-2027-01-05,Northern Iowa,Valparaiso,home,54.0,77,76
-2027-01-05,Hawaii,UC Davis,away,53.0,70,69
-2027-01-05,UC Davis,Hawaii,home,47.0,69,70
+2027-01-05,Valparaiso,Northern Iowa,away,46.0,76,78
+2027-01-05,Northern Iowa,Valparaiso,home,54.0,78,76
+2027-01-05,Hawaii,UC Davis,away,52.0,71,70
+2027-01-05,UC Davis,Hawaii,home,48.0,70,71
 2027-01-05,UNLV,Grand Canyon,away,13.0,73,85
 2027-01-05,Grand Canyon,UNLV,home,87.0,85,73
 2027-01-05,San Jose St.,Air Force,away,65.0,88,84
 2027-01-05,Air Force,San Jose St.,home,35.0,84,88
-2027-01-05,Massachusetts,Buffalo,away,43.0,69,71
-2027-01-05,Buffalo,Massachusetts,home,57.0,71,69
-2027-01-05,Washington,Michigan St.,away,8.0,67,82
-2027-01-05,Michigan St.,Washington,home,92.0,82,67
-2027-01-05,Cornell,Columbia,away,36.0,77,81
-2027-01-05,Columbia,Cornell,home,64.0,81,77
-2027-01-05,Eastern Michigan,Western Michigan,away,36.0,65,69
-2027-01-05,Western Michigan,Eastern Michigan,home,64.0,69,65
+2027-01-05,Massachusetts,Buffalo,away,42.0,69,72
+2027-01-05,Buffalo,Massachusetts,home,58.0,72,69
 2027-01-05,Belmont,Drake,away,38.0,67,70
 2027-01-05,Drake,Belmont,home,62.0,70,67
+2027-01-05,Washington,Michigan St.,away,8.0,66,82
+2027-01-05,Michigan St.,Washington,home,92.0,82,66
+2027-01-05,Eastern Michigan,Western Michigan,away,36.0,65,69
+2027-01-05,Western Michigan,Eastern Michigan,home,64.0,69,65
+2027-01-05,Cornell,Columbia,away,35.0,78,82
+2027-01-05,Columbia,Cornell,home,65.0,82,78
 2027-01-05,Bowling Green,Central Michigan,away,60.0,81,78
 2027-01-05,Central Michigan,Bowling Green,home,40.0,78,81
-2027-01-05,Miami FL,Georgia Tech,away,94.0,88,71
-2027-01-05,Georgia Tech,Miami FL,home,6.0,71,88
-2027-01-05,UAB,Temple,away,30.0,75,81
-2027-01-05,Temple,UAB,home,70.0,81,75
-2027-01-05,UT Arlington,Florida Gulf Coast,away,33.0,76,81
-2027-01-05,Florida Gulf Coast,UT Arlington,home,67.0,81,76
-2027-01-05,Kent St.,Ball St.,away,69.0,71,65
-2027-01-05,Ball St.,Kent St.,home,31.0,65,71
+2027-01-05,Miami FL,Georgia Tech,away,94.0,88,70
+2027-01-05,Georgia Tech,Miami FL,home,6.0,70,88
+2027-01-05,UAB,Temple,away,29.0,74,80
+2027-01-05,Temple,UAB,home,71.0,80,74
+2027-01-05,Kent St.,Ball St.,away,68.0,71,65
+2027-01-05,Ball St.,Kent St.,home,32.0,65,71
 2027-01-05,Indiana St.,Evansville,away,32.0,70,75
 2027-01-05,Evansville,Indiana St.,home,68.0,75,70
+2027-01-05,UT Arlington,Florida Gulf Coast,away,28.0,74,81
+2027-01-05,Florida Gulf Coast,UT Arlington,home,72.0,81,74
+2027-01-06,Cincinnati,BYU,away,33.0,76,80
+2027-01-06,BYU,Cincinnati,home,67.0,80,76
+2027-01-06,Creighton,Seton Hall,away,53.0,73,72
+2027-01-06,Seton Hall,Creighton,home,47.0,72,73
+2027-01-06,Pittsburgh,N.C. State,away,41.0,76,78
+2027-01-06,N.C. State,Pittsburgh,home,59.0,78,76
+2027-01-06,Arkansas,South Carolina,away,57.0,74,72
+2027-01-06,South Carolina,Arkansas,home,43.0,72,74
+2027-01-06,Virginia Tech,Notre Dame,away,41.0,75,77
+2027-01-06,Notre Dame,Virginia Tech,home,59.0,77,75
+2027-01-06,San Diego St.,Oregon St.,away,60.0,83,80
+2027-01-06,Oregon St.,San Diego St.,home,40.0,80,83
+2027-01-06,Baylor,Texas Tech,away,32.0,66,71
+2027-01-06,Texas Tech,Baylor,home,68.0,71,66
+2027-01-06,Florida St.,California,away,49.0,77,78
+2027-01-06,California,Florida St.,home,51.0,78,77
+2027-01-06,Tennessee,Auburn,away,29.0,68,74
+2027-01-06,Auburn,Tennessee,home,71.0,74,68
+2027-01-06,Villanova,Xavier,away,40.0,72,75
+2027-01-06,Xavier,Villanova,home,60.0,75,72
+2027-01-06,Indiana,Oregon,away,77.0,85,77
+2027-01-06,Oregon,Indiana,home,23.0,77,85
+2027-01-06,Davidson,VCU,away,38.0,69,73
+2027-01-06,VCU,Davidson,home,62.0,73,69
+2027-01-06,Texas St.,Colorado St.,away,51.0,75,74
+2027-01-06,Colorado St.,Texas St.,home,49.0,74,75
+2027-01-06,Virginia,Stanford,away,79.0,72,63
+2027-01-06,Stanford,Virginia,home,21.0,63,72
+2027-01-06,Wisconsin,Iowa,away,29.0,63,69
+2027-01-06,Iowa,Wisconsin,home,71.0,69,63
+2027-01-06,DePaul,Connecticut,away,19.0,62,72
+2027-01-06,Connecticut,DePaul,home,81.0,72,62
+2027-01-06,Saint Louis,Richmond,away,63.0,84,81
+2027-01-06,Richmond,Saint Louis,home,37.0,81,84
+2027-01-06,Loyola Chicago,Dayton,away,41.0,67,70
+2027-01-06,Dayton,Loyola Chicago,home,59.0,70,67
+2027-01-06,Saint Joseph's,St. Bonaventure,away,44.0,68,70
+2027-01-06,St. Bonaventure,Saint Joseph's,home,56.0,70,68
+2027-01-06,Fordham,George Mason,away,32.0,68,73
+2027-01-06,George Mason,Fordham,home,68.0,73,68
+2027-01-06,Mississippi St.,Vanderbilt,away,9.0,68,83
+2027-01-06,Vanderbilt,Mississippi St.,home,91.0,83,68
+2027-01-06,UCF,Arizona,away,9.0,74,89
+2027-01-06,Arizona,UCF,home,91.0,89,74
+2027-01-06,Georgetown,St. John's,away,12.0,75,89
+2027-01-06,St. John's,Georgetown,home,88.0,89,75
+2027-01-06,San Diego,Loyola Marymount,away,59.0,72,69
+2027-01-06,Loyola Marymount,San Diego,home,41.0,69,72
+2027-01-06,Boise St.,Utah St.,away,9.0,75,90
+2027-01-06,Utah St.,Boise St.,home,91.0,90,75
+2027-01-06,Rhode Island,Duquesne,away,57.0,71,69
+2027-01-06,Duquesne,Rhode Island,home,43.0,69,71
+2027-01-06,Gonzaga,Washington St.,away,88.0,80,67
+2027-01-06,Washington St.,Gonzaga,home,12.0,67,80
+2027-01-06,Oklahoma,Florida,away,9.0,64,79
+2027-01-06,Florida,Oklahoma,home,91.0,79,64
+2027-01-06,Penn St.,Minnesota,away,15.0,64,76
+2027-01-06,Minnesota,Penn St.,home,85.0,76,64
+2027-01-06,Florida Atlantic,North Texas,away,34.0,72,77
+2027-01-06,North Texas,Florida Atlantic,home,66.0,77,72
+2027-01-06,Pacific,Portland,away,59.0,72,69
+2027-01-06,Portland,Pacific,home,41.0,69,72
+2027-01-06,Central Arkansas,Tarleton St.,away,60.0,76,73
+2027-01-06,Tarleton St.,Central Arkansas,home,40.0,73,76
+2027-01-06,American,Colgate,away,38.0,67,71
+2027-01-06,Colgate,American,home,62.0,71,67
+2027-01-06,Georgia St.,Troy,away,54.0,73,72
+2027-01-06,Troy,Georgia St.,home,46.0,72,73
+2027-01-06,Saint Mary's,Denver,away,82.0,83,72
+2027-01-06,Denver,Saint Mary's,home,18.0,72,83
+2027-01-06,Longwood,Winthrop,away,50.0,88,87
+2027-01-06,Winthrop,Longwood,home,50.0,87,88
+2027-01-06,Western Carolina,Mercer,away,38.0,75,78
+2027-01-06,Mercer,Western Carolina,home,62.0,78,75
+2027-01-06,Pepperdine,Seattle,away,19.0,68,78
+2027-01-06,Seattle,Pepperdine,home,81.0,78,68
+2027-01-06,Oakland,Youngstown St.,away,37.0,75,79
+2027-01-06,Youngstown St.,Oakland,home,63.0,79,75
+2027-01-06,North Alabama,West Georgia,away,50.0,79,80
+2027-01-06,West Georgia,North Alabama,home,50.0,80,79
+2027-01-06,Little Rock,Abilene Christian,away,37.0,76,80
+2027-01-06,Abilene Christian,Little Rock,home,63.0,80,76
+2027-01-06,Wofford,The Citadel,away,51.0,75,74
+2027-01-06,The Citadel,Wofford,home,49.0,74,75
+2027-01-06,Samford,Furman,away,24.0,74,82
+2027-01-06,Furman,Samford,home,76.0,82,74
+2027-01-06,Lehigh,Army,away,53.0,71,70
+2027-01-06,Army,Lehigh,home,47.0,70,71
+2027-01-06,High Point,Presbyterian,away,85.0,82,70
+2027-01-06,Presbyterian,High Point,home,15.0,70,82
+2027-01-06,Northwestern,Ohio St.,away,10.0,68,83
+2027-01-06,Ohio St.,Northwestern,home,90.0,83,68
+2027-01-06,Eastern Kentucky,Austin Peay,away,35.0,70,74
+2027-01-06,Austin Peay,Eastern Kentucky,home,65.0,74,70
+2027-01-06,George Washington,La Salle,away,85.0,82,70
+2027-01-06,La Salle,George Washington,home,15.0,70,82
+2027-01-06,Navy,Holy Cross,away,56.0,67,66
+2027-01-06,Holy Cross,Navy,home,44.0,66,67
+2027-01-06,Kansas,Utah,away,97.0,86,65
+2027-01-06,Utah,Kansas,home,3.0,65,86
+2027-01-06,Detroit Mercy,Robert Morris,away,35.0,68,73
+2027-01-06,Robert Morris,Detroit Mercy,home,65.0,73,68
+2027-01-06,Radford,USC Upstate,away,68.0,72,67
+2027-01-06,USC Upstate,Radford,home,32.0,67,72
+2027-01-06,Rice,Memphis,away,10.0,71,86
+2027-01-06,Memphis,Rice,home,90.0,86,71
+2027-01-06,Gardner Webb,Charleston Southern,away,27.0,70,77
+2027-01-06,Charleston Southern,Gardner Webb,home,73.0,77,70
+2027-01-06,Loyola MD,Lafayette,away,26.0,65,72
+2027-01-06,Lafayette,Loyola MD,home,74.0,72,65
+2027-01-06,IU Indy,Wright St.,away,13.0,72,85
+2027-01-06,Wright St.,IU Indy,home,87.0,85,72
+2027-01-06,Bucknell,Boston University,away,17.0,64,74
+2027-01-06,Boston University,Bucknell,home,83.0,74,64
+2027-01-07,Charlotte,South Florida,away,36.0,78,82
+2027-01-07,South Florida,Charlotte,home,64.0,82,78
+2027-01-07,Liberty,FIU,away,46.0,79,80
+2027-01-07,FIU,Liberty,home,54.0,80,79
+2027-01-07,James Madison,Louisiana Tech,away,52.0,69,68
+2027-01-07,Louisiana Tech,James Madison,home,48.0,68,69
+2027-01-07,Sam Houston St.,Middle Tennessee,away,48.0,74,75
+2027-01-07,Middle Tennessee,Sam Houston St.,home,52.0,75,74
+2027-01-07,Appalachian St.,Arkansas St.,away,35.0,75,80
+2027-01-07,Arkansas St.,Appalachian St.,home,65.0,80,75
+2027-01-07,Utah Valley,UC San Diego,away,49.0,77,78
+2027-01-07,UC San Diego,Utah Valley,home,51.0,78,77
+2027-01-07,William & Mary,Northeastern,away,59.0,85,83
+2027-01-07,Northeastern,William & Mary,home,41.0,83,85
+2027-01-07,Northern Arizona,Eastern Washington,away,49.0,75,76
+2027-01-07,Eastern Washington,Northern Arizona,home,51.0,76,75
+2027-01-07,San Francisco,Santa Clara,away,20.0,69,79
+2027-01-07,Santa Clara,San Francisco,home,80.0,79,69
+2027-01-07,Cal St. Fullerton,UC Santa Barbara,away,22.0,72,81
+2027-01-07,UC Santa Barbara,Cal St. Fullerton,home,78.0,81,72
+2027-01-07,Portland St.,Utah Tech,away,60.0,81,78
+2027-01-07,Utah Tech,Portland St.,home,40.0,78,81
+2027-01-07,South Dakota St.,Kansas City,away,51.0,76,75
+2027-01-07,Kansas City,South Dakota St.,home,49.0,75,76
+2027-01-07,Charleston,Drexel,away,63.0,80,76
+2027-01-07,Drexel,Charleston,home,37.0,76,80
+2027-01-07,Tulane,East Carolina,away,56.0,77,75
+2027-01-07,East Carolina,Tulane,home,44.0,75,77
+2027-01-07,Old Dominion,Louisiana,away,63.0,65,61
+2027-01-07,Louisiana,Old Dominion,home,37.0,61,65
+2027-01-07,Elon,Campbell,away,34.0,73,78
+2027-01-07,Campbell,Elon,home,66.0,78,73
+2027-01-07,Coastal Carolina,Southern Miss,away,54.0,76,75
+2027-01-07,Southern Miss,Coastal Carolina,home,46.0,75,76
+2027-01-07,Northern Colorado,Southern Utah,away,51.0,78,77
+2027-01-07,Southern Utah,Northern Colorado,home,49.0,77,78
+2027-01-07,Bellarmine,North Florida,away,37.0,74,78
+2027-01-07,North Florida,Bellarmine,home,63.0,78,74
+2027-01-07,Long Beach St.,Cal Poly,away,32.0,73,79
+2027-01-07,Cal Poly,Long Beach St.,home,68.0,79,73
+2027-01-07,Montana,Weber St.,away,60.0,75,73
+2027-01-07,Weber St.,Montana,home,40.0,73,75
+2027-01-07,Delaware,Missouri St.,away,67.0,71,66
+2027-01-07,Missouri St.,Delaware,home,33.0,66,71
+2027-01-07,Lindenwood,Southern Indiana,away,47.0,69,70
+2027-01-07,Southern Indiana,Lindenwood,home,53.0,70,69
+2027-01-07,Northern Kentucky,Green Bay,away,36.0,71,75
+2027-01-07,Green Bay,Northern Kentucky,home,64.0,75,71
+2027-01-07,UMass Lowell,Vermont,away,35.0,69,73
+2027-01-07,Vermont,UMass Lowell,home,65.0,73,69
+2027-01-07,UNC Wilmington,North Carolina A&T,away,77.0,79,71
+2027-01-07,North Carolina A&T,UNC Wilmington,home,23.0,71,79
+2027-01-07,UNC Greensboro,Chattanooga,away,33.0,73,79
+2027-01-07,Chattanooga,UNC Greensboro,home,67.0,79,73
+2027-01-07,Georgia Southern,South Alabama,away,35.0,73,77
+2027-01-07,South Alabama,Georgia Southern,home,65.0,77,73
+2027-01-07,Lipscomb,Jacksonville,away,31.0,75,80
+2027-01-07,Jacksonville,Lipscomb,home,69.0,80,75
+2027-01-07,North Dakota,Nebraska Omaha,away,35.0,71,76
+2027-01-07,Nebraska Omaha,North Dakota,home,65.0,76,71
+2027-01-07,Hofstra,Towson,away,28.0,60,67
+2027-01-07,Towson,Hofstra,home,72.0,67,60
+2027-01-07,South Dakota,Oral Roberts,away,29.0,72,78
+2027-01-07,Oral Roberts,South Dakota,home,71.0,78,72
+2027-01-07,Marshall,Louisiana Monroe,away,72.0,77,71
+2027-01-07,Louisiana Monroe,Marshall,home,28.0,71,77
+2027-01-07,Bryant,Albany,away,59.0,71,69
+2027-01-07,Albany,Bryant,home,41.0,69,71
+2027-01-07,UC Riverside,Cal St. Bakersfield,away,27.0,70,77
+2027-01-07,Cal St. Bakersfield,UC Riverside,home,73.0,77,70
+2027-01-07,NJIT,Maine,away,41.0,65,68
+2027-01-07,Maine,NJIT,home,59.0,68,65
+2027-01-07,North Dakota St.,St. Thomas,away,22.0,76,85
+2027-01-07,St. Thomas,North Dakota St.,home,78.0,85,76
+2027-01-07,New Mexico St.,Western Kentucky,away,17.0,65,76
+2027-01-07,Western Kentucky,New Mexico St.,home,83.0,76,65
+2027-01-07,UMBC,New Hampshire,away,35.0,65,69
+2027-01-07,New Hampshire,UMBC,home,65.0,69,65
+2027-01-07,Montana St.,Idaho St.,away,79.0,77,67
+2027-01-07,Idaho St.,Montana St.,home,21.0,67,77
+2027-01-07,Purdue Fort Wayne,Milwaukee,away,27.0,71,78
+2027-01-07,Milwaukee,Purdue Fort Wayne,home,73.0,78,71
+2027-01-07,Tulsa,UTSA,away,86.0,81,69
+2027-01-07,UTSA,Tulsa,home,14.0,69,81
+2027-01-07,Hampton,Monmouth,away,27.0,61,68
+2027-01-07,Monmouth,Hampton,home,73.0,68,61
+2027-01-07,Cal Baptist,CSUN,away,19.0,72,82
+2027-01-07,CSUN,Cal Baptist,home,81.0,82,72
+2027-01-07,Southeast Missouri,Tennessee Martin,away,19.0,70,79
+2027-01-07,Tennessee Martin,Southeast Missouri,home,81.0,79,70
+2027-01-07,Eastern Illinois,Morehead St.,away,18.0,66,76
+2027-01-07,Morehead St.,Eastern Illinois,home,82.0,76,66
+2027-01-07,Sacramento St.,UC Irvine,away,8.0,66,82
+2027-01-07,UC Irvine,Sacramento St.,home,92.0,82,66
+2027-01-07,Cleveland St.,Northern Illinois,away,14.0,68,80
+2027-01-07,Northern Illinois,Cleveland St.,home,86.0,80,68
+2027-01-07,VMI,Tennessee Tech,away,8.0,76,92
+2027-01-07,Tennessee Tech,VMI,home,92.0,92,76
+2027-01-07,Western Illinois,Tennessee St.,away,7.0,60,77
+2027-01-07,Tennessee St.,Western Illinois,home,93.0,77,60
