@@ -47678,5 +47678,25 @@
       }
     ],
     "last_update": "2027-01-01T09:26:51Z"
+  },
+  "306adbec2cbf01e7840bccf442acfb2d": {
+    "id": "306adbec2cbf01e7840bccf442acfb2d",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2027-01-01T19:00:00Z",
+    "completed": true,
+    "home_team": "South Carolina Upstate Spartans",
+    "away_team": "UNC Asheville Bulldogs",
+    "scores": [
+      {
+        "name": "South Carolina Upstate Spartans",
+        "score": "76"
+      },
+      {
+        "name": "UNC Asheville Bulldogs",
+        "score": "68"
+      }
+    ],
+    "last_update": "2027-01-01T20:51:43Z"
   }
 }
