@@ -63,6 +63,9 @@ jobs:
           if-no-files-found: ignore
           retention-days: 3
 
+      - name: Audit rollover closing snapshots (before grading)
+        run: python src/utils/repair_rollover_snapshots.py
+
       - name: Grade completed games (before filtering)
         run: uv run src/scrapers/grade_bets.py
         env:

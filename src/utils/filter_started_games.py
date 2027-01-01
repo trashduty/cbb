@@ -19,6 +19,7 @@ from datetime import datetime, timedelta
 import pytz
 import os
 import sys
+from game_time import row_game_time
 
 # Get current Eastern Time
 et = pytz.timezone('US/Eastern')
@@ -43,32 +44,8 @@ df = pd.read_csv(output_file)
 initial_row_count = len(df)
 print(f"Initial row count: {initial_row_count}")
 
-# Function to parse game time from format "Nov 03 07:00PM ET"
-def parse_game_time(time_str):
-    """
-    Parse game time from format "Nov 03 07:00PM ET" to datetime object
-    """
-    if pd.isna(time_str) or time_str == '':
-        return None
-
-    try:
-        # Remove the " ET" suffix
-        time_str_clean = time_str.replace(' ET', '').strip()
-
-        # Parse the datetime (assume current year)
-        current_year = now_et.year
-        dt = datetime.strptime(f"{current_year} {time_str_clean}", "%Y %b %d %I:%M%p")
-
-        # Localize to Eastern Time
-        dt_et = et.localize(dt)
-
-        return dt_et
-    except Exception as e:
-        print(f"Warning: Could not parse time '{time_str}': {e}")
-        return None
-
-# Parse game times
-df['parsed_time'] = df['Game Time'].apply(parse_game_time)
+# Prefer a complete UTC kickoff timestamp; retain legacy CSV compatibility.
+df['parsed_time'] = pd.to_datetime([row_game_time(row, now=now_et) for _, row in df.iterrows()], utc=True)
 
 # Filter: Keep games that:
 # 1. Have no game time (missing odds data - keep these for reference)
@@ -77,16 +54,6 @@ df['parsed_time'] = df['Game Time'].apply(parse_game_time)
 
 buffer_minutes = 15
 cutoff_time = now_et - timedelta(minutes=buffer_minutes)
-
-def should_keep_row(row):
-    """Determine if a row should be kept"""
-    # Keep rows with no game time (missing odds data)
-    if pd.isna(row['parsed_time']):
-        return True
-
-    # Keep if game hasn't started yet or started within buffer period
-    return row['parsed_time'] >= cutoff_time
-
 
 def capture_game_snapshot(games_to_remove_df):
     """
@@ -102,14 +69,10 @@ def capture_game_snapshot(games_to_remove_df):
     snapshot_data = []
 
     for _, row in games_to_remove_df.iterrows():
-        # Parse game date from Game Time
+        # Use the same parsed instant as the started-game filter.
         game_time = row.get('Game Time', '')
-        try:
-            # Extract date from "Nov 03 07:00PM ET" format
-            time_clean = game_time.replace(' ET', '').strip() if pd.notna(game_time) else ''
-            game_date = datetime.strptime(f"{now_et.year} {time_clean}", "%Y %b %d %I:%M%p").strftime('%Y-%m-%d') if time_clean else ''
-        except:
-            game_date = now_et.strftime('%Y-%m-%d')
+        parsed_time = row['parsed_time']
+        game_date = parsed_time.astimezone(et).date().isoformat()
 
         snapshot = {
             # Game identifiers
@@ -201,7 +164,7 @@ def capture_game_snapshot(games_to_remove_df):
         print(f"  - Created {game_snapshots_file} with {len(snapshot_df)} game snapshots")
 
 
-df['keep'] = df.apply(should_keep_row, axis=1)
+df['keep'] = df['parsed_time'].isna() | (df['parsed_time'] >= cutoff_time)
 
 # Capture snapshots for games being removed BEFORE filtering
 games_to_remove = df[~df['keep']]
@@ -247,10 +210,8 @@ def filter_mm_file(filepath):
     if not os.path.exists(filepath):
         return
     mm_df = pd.read_csv(filepath)
-    mm_df['parsed_time'] = mm_df['Game Time'].apply(parse_game_time)
-    mm_df['keep'] = mm_df['parsed_time'].apply(
-        lambda t: True if pd.isna(t) else t >= cutoff_time
-    )
+    mm_df['parsed_time'] = pd.to_datetime([row_game_time(row, now=now_et) for _, row in mm_df.iterrows()], utc=True)
+    mm_df['keep'] = mm_df['parsed_time'].isna() | (mm_df['parsed_time'] >= cutoff_time)
     removed = (~mm_df['keep']).sum()
     mm_df = mm_df[mm_df['keep']].drop(columns=['parsed_time', 'keep'])
     mm_df.to_csv(filepath, index=False)

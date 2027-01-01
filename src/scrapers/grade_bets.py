@@ -720,6 +720,17 @@ def match_games(scores, predictions_df):
             (predictions_df['Away Team Normalized'] == away_norm)
         )
 
+        # Closing snapshots store Eastern game dates. Match the score's ET
+        # date as well as teams, so a prior-season matchup cannot be graded.
+        if 'game_date' in predictions_df.columns:
+            score_date_et = datetime.fromisoformat(
+                score_game['commence_time'].replace('Z', '+00:00')
+            ).astimezone(pytz.timezone('US/Eastern')).date().isoformat()
+            date_mask = predictions_df['game_date'].astype(str).eq(score_date_et)
+            mask &= date_mask
+        else:
+            date_mask = True
+
         matches = predictions_df[mask]
 
         # If no match, try swapped home/away (ESPN might have different designation)
@@ -728,7 +739,7 @@ def match_games(scores, predictions_df):
                 (predictions_df['Home Team Normalized'] == away_norm) &
                 (predictions_df['Away Team Normalized'] == home_norm)
             )
-            matches = predictions_df[mask_swapped]
+            matches = predictions_df[mask_swapped & date_mask]
 
             # If we found a match with swapped teams, we need to swap the scores too
             if len(matches) > 0:

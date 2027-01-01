@@ -337,6 +337,7 @@ td.cbb-team-name{text-align:left}
     <p><a href="#btb-cbb">Back To The Table ↑</a></p>
   </section>
 
+  <script src="game-time.js"></script>
   <script>
   (() => {
     'use strict';
@@ -410,23 +411,6 @@ td.cbb-team-name{text-align:left}
       return {fields,rows};
     }
 
-    function kickoff(value,now=Date.now()) {
-      if(!value)return null;
-      const text=String(value).trim();
-      if(/^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:?\d{2})$/i.test(text)){const parsed=Date.parse(text);return Number.isFinite(parsed)?parsed:null;}
-      const m=text.match(/^(?:([0-9]{4})\s+)?([A-Za-z]{3})\s+(\d{1,2})\s+(\d{1,2}):(\d{2})\s*(AM|PM)\s*(?:ET|EST|EDT)?$/i);
-      if(!m)return null;
-      const month=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].indexOf(m[2].toLowerCase())+1;
-      if(!month||+m[3]<1||+m[3]>31||+m[4]<1||+m[4]>12||+m[5]>59)return null;
-      const current=eastParts(now);let year=m[1]?+m[1]:current.year;
-      if(!m[1]){if(month-current.month>6)year--;else if(current.month-month>6)year++;}
-      const hour=(+m[4]%12)+(m[6].toUpperCase()==='PM'?12:0);
-      const wall=Date.UTC(year,month-1,+m[3],hour,+m[5]);let stamp=wall;
-      // Resolve the Eastern offset for the actual game date, including DST.
-      for(let i=0;i<3;i++){const p=eastParts(stamp);const observed=Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute);stamp+=wall-observed;}
-      const p=eastParts(stamp);
-      return p.year===year&&p.month===month&&p.day===+m[3]&&p.hour===hour&&p.minute===+m[5]?stamp:null;
-    }
     function format(value,type){
       if(type==='text'||type==='time')return value||'—';
       const n=numeric(value);if(n===null)return '—';
@@ -667,7 +651,7 @@ td.cbb-team-name{text-align:left}
         parsed.fields.push('Spread Consensus','Moneyline Consensus','Total Consensus');
         for(const row of parsed.rows)for(const market of ['Spread','Moneyline','Over','Under'])row['Best '+market+' Quote']=bestBookText(row,market);
         parsed.fields.push('Best Spread Quote','Best Moneyline Quote','Best Over Quote','Best Under Quote');
-        state.rows=[...new Map(parsed.rows.filter(r=>r.Game&&r.Team&&hasModelOutput(r)).map(r=>[JSON.stringify([r.Game,r.Team,r['Game Time']]),{...r,_kickoff:kickoff(r['Game Time'],now)}])).values()];
+        state.rows=[...new Map(parsed.rows.filter(r=>r.Game&&r.Team&&hasModelOutput(r)).map(r=>[JSON.stringify([r.Game,r.Team,r['Game Time']]),{...r,_kickoff:parseCbbGameTime(r['Game Time'],r['Game Time UTC'],now)?.getTime() ?? null}])).values()];
         state.fields=parsed.fields;state.loaded=true;state.lastSuccess=new Date();prepareFilters();renderTable();
         const status=$('[data-label=status]');status.dataset.error='false';status.textContent='Checked '+state.lastSuccess.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+' · Refreshes every minute';
       }catch(error){

@@ -610,11 +610,14 @@ def get_combined_odds():
     combined_df['Game Time'] = combined_df['Game Time'].apply(convert_game_time)
     logger.info(f"\n[cyan]Sample Game Times after datetime conversion:[/cyan]\n{combined_df['Game Time'].head()}")
     
+    # Preserve the true instant separately from the existing yearless display.
+    combined_df['Game Time UTC'] = pd.to_datetime(combined_df['Game Time'], utc=True).dt.strftime('%Y-%m-%dT%H:%M:%SZ')
+
     # Format the Game Time column to Month Abbr, Day Time (ET)
     combined_df['Game Time'] = combined_df['Game Time'].dt.strftime('%b %d %I:%M%p ET')
     logger.info(f"\n[cyan]Sample Game Times after formatting:[/cyan]\n{combined_df['Game Time'].head()}")
     
-    combined_df = combined_df.sort_values('Game Time', ascending=True)
+    combined_df = combined_df.sort_values('Game Time UTC', ascending=True)
 
     return combined_df
 
@@ -1002,11 +1005,11 @@ def process_final_dataframe(final_df):
     final_df['under_consensus_flag'] = final_df.apply(calculate_under_consensus, axis=1)
     logger.info(f"[green]✓[/green] Consensus flags calculated")
 
-    final_df = final_df.sort_values('Game Time', ascending=True)
+    final_df = final_df.sort_values('Game Time UTC', ascending=True)
     
     # Define final column order
     column_order = [
-        'Game', 'Game Time', 'Opening Odds Time', 'Team',
+        'Game', 'Game Time', 'Game Time UTC', 'Opening Odds Time', 'Team',
         # Spread framework columns
         'total_category', 'market_spread', 'Consensus Spread', 'model_spread', 'Predicted Outcome', 'Spread Cover Probability',
         'Opening Spread', 'Edge For Covering Spread', 'Opening Spread Edge', 'Spread Std. Dev.', 'spread_barttorvik',

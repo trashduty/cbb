@@ -18,6 +18,7 @@ import os
 import sys
 import requests
 from datetime import datetime, timezone, timedelta
+from game_time import parse_game_time
 
 # Define paths
 script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -71,24 +72,6 @@ def create_total_game_id(row, edge_type):
     """Create a unique identifier for totals (game-level, not team-specific)."""
     return f"{row['Game']}|{edge_type}"
 
-def parse_game_time(game_time_str):
-    """Parse game time string to datetime object."""
-    try:
-        # Format: \"Dec 10 07:00PM ET\"
-        # Parse without year, then add current year
-        dt = datetime.strptime(game_time_str.  replace(" ET", ""), "%b %d %I:%M%p")
-        current_year = datetime.now().year
-        dt = dt.replace(year=current_year)
-        
-        # Convert to UTC (ET is UTC-5, but accounting for DST would require more logic)
-        # For simplicity, assuming EST (UTC-5)
-        dt_utc = dt + timedelta(hours=5)
-        
-        return dt_utc
-    except Exception as e:
-        print(f"Warning: Could not parse game time '{game_time_str}': {e}")
-        return None
-
 def format_opening_time(opening_time_str):
     """Convert opening odds time from UTC to ET and format it."""
     if pd.isna(opening_time_str) or opening_time_str == "N/A":
@@ -102,13 +85,13 @@ def format_opening_time(opening_time_str):
     except Exception as e: 
         return opening_time_str
 
-def is_game_far_enough(game_time_str):
-    """Check if game is more than 6 hours away."""
-    game_time = parse_game_time(game_time_str)
+def is_game_far_enough(game_time_str, utc_time=None):
+    """Check if game is at least HOURS_BEFORE_GAME away."""
+    game_time = parse_game_time(game_time_str, utc_time)
     if game_time is None:  
         return False
     
-    now = datetime.now(timezone.utc).replace(tzinfo=None)
+    now = datetime.now(timezone.utc)
     time_until_game = game_time - now
     
     hours_until_game = time_until_game.total_seconds() / 3600
@@ -300,7 +283,7 @@ def check_edges():
     # Check each row for qualifying edges
     for idx, row in df.iterrows():
         # Check if game is far enough away
-        if not is_game_far_enough(row['Game Time']):
+        if not is_game_far_enough(row['Game Time'], row.get('Game Time UTC')):
             continue
         
         # Check Moneyline Edge

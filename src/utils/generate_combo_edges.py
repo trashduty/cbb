@@ -25,6 +25,7 @@ import sys
 from datetime import datetime, timedelta
 from statistics import median
 import pytz
+from game_time import row_game_time
 
 # Define file paths
 script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -367,7 +368,7 @@ df = preserve_opening_edges(df)
 # 6. OUTPUT — same column order as CBB_Output.csv
 # ============================================================
 column_order = [
-    'Game', 'Game Time', 'Opening Odds Time', 'Team',
+    'Game', 'Game Time', 'Game Time UTC', 'Opening Odds Time', 'Team',
     # Spread framework columns
     'total_category', 'market_spread', 'Consensus Spread', 'model_spread', 'Predicted Outcome', 'Spread Cover Probability',
     'Opening Spread', 'Edge For Covering Spread', 'Opening Spread Edge', 'spread_barttorvik',
@@ -397,18 +398,7 @@ now_et = datetime.now(et)
 buffer_minutes = 15
 cutoff_time = now_et - timedelta(minutes=buffer_minutes)
 
-def parse_game_time(time_str):
-    """Parse game time from format 'Nov 03 07:00PM ET' to datetime object."""
-    if pd.isna(time_str) or time_str == '':
-        return None
-    try:
-        time_str_clean = time_str.replace(' ET', '').strip()
-        dt = datetime.strptime(f"{now_et.year} {time_str_clean}", "%Y %b %d %I:%M%p")
-        return et.localize(dt)
-    except Exception:
-        return None
-
-df['parsed_time'] = df['Game Time'].apply(parse_game_time)
+df['parsed_time'] = pd.to_datetime([row_game_time(row, now=now_et) for _, row in df.iterrows()], utc=True)
 df['keep'] = df['parsed_time'].apply(lambda t: True if pd.isna(t) else t >= cutoff_time)
 
 games_removed = (~df['keep']).sum()

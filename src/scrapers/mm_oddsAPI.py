@@ -331,7 +331,7 @@ def process_mm_dataframe(df):
 
     # ── Final column order ────────────────────────────────────────────────────
     column_order = [
-        'Game', 'Game Time', 'Opening Odds Time', 'Team',
+        'Game', 'Game Time', 'Game Time UTC', 'Opening Odds Time', 'Team',
         'total_category', 'market_spread', 'model_spread', 'Predicted Outcome',
         'Spread Cover Probability',
         'Opening Spread', 'Edge For Covering Spread', 'Opening Spread Edge',
