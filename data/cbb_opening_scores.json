@@ -47697,7 +47697,7 @@
         "score": "68"
       }
     ],
-    "last_update": "2027-01-01T22:51:33Z"
+    "last_update": "2027-01-01T23:22:41Z"
   },
   "7368957faaec1b4bf8524ebfb168a02f": {
     "id": "7368957faaec1b4bf8524ebfb168a02f",
@@ -47717,7 +47717,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2027-01-01T22:51:33Z"
+    "last_update": "2027-01-01T23:22:41Z"
   },
   "7d65fa032a7a74195bb104295a1f07c5": {
     "id": "7d65fa032a7a74195bb104295a1f07c5",
@@ -47737,7 +47737,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2027-01-01T22:51:33Z"
+    "last_update": "2027-01-01T23:22:41Z"
   },
   "8ac5a8398bd1a495f71ebd50357ecf93": {
     "id": "8ac5a8398bd1a495f71ebd50357ecf93",
@@ -47757,7 +47757,7 @@
         "score": "72"
       }
     ],
-    "last_update": "2027-01-01T22:51:33Z"
+    "last_update": "2027-01-01T23:22:41Z"
   },
   "f46cf046471187472bcfddb6cfd70b0b": {
     "id": "f46cf046471187472bcfddb6cfd70b0b",
@@ -47777,7 +47777,7 @@
         "score": "60"
       }
     ],
-    "last_update": "2027-01-01T22:51:33Z"
+    "last_update": "2027-01-01T23:22:41Z"
   },
   "8c4029dc5c2b1627434fddf5d274ec73": {
     "id": "8c4029dc5c2b1627434fddf5d274ec73",
@@ -47797,7 +47797,7 @@
         "score": "54"
       }
     ],
-    "last_update": "2027-01-01T22:51:33Z"
+    "last_update": "2027-01-01T23:22:41Z"
   },
   "706ddd597f8bd6c7e362ef0d510b126f": {
     "id": "706ddd597f8bd6c7e362ef0d510b126f",
@@ -47817,6 +47817,46 @@
         "score": "71"
       }
     ],
-    "last_update": "2027-01-01T22:51:33Z"
+    "last_update": "2027-01-01T23:22:41Z"
+  },
+  "68af42c668fabc145b027991b4bf6b3b": {
+    "id": "68af42c668fabc145b027991b4bf6b3b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2027-01-01T21:01:09Z",
+    "completed": true,
+    "home_team": "Radford Highlanders",
+    "away_team": "Presbyterian Blue Hose",
+    "scores": [
+      {
+        "name": "Radford Highlanders",
+        "score": "77"
+      },
+      {
+        "name": "Presbyterian Blue Hose",
+        "score": "69"
+      }
+    ],
+    "last_update": "2027-01-01T23:22:41Z"
+  },
+  "9eb85c17dc63339be5ac93ef340d328c": {
+    "id": "9eb85c17dc63339be5ac93ef340d328c",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2027-01-01T21:03:23Z",
+    "completed": true,
+    "home_team": "Murray St Racers",
+    "away_team": "Drake Bulldogs",
+    "scores": [
+      {
+        "name": "Murray St Racers",
+        "score": "88"
+      },
+      {
+        "name": "Drake Bulldogs",
+        "score": "67"
+      }
+    ],
+    "last_update": "2027-01-01T23:22:41Z"
   }
 }
