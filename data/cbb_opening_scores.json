@@ -47697,6 +47697,106 @@
         "score": "68"
       }
     ],
-    "last_update": "2027-01-01T20:51:43Z"
+    "last_update": "2027-01-01T21:22:44Z"
+  },
+  "7368957faaec1b4bf8524ebfb168a02f": {
+    "id": "7368957faaec1b4bf8524ebfb168a02f",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2027-01-01T19:00:00Z",
+    "completed": true,
+    "home_team": "Winthrop Eagles",
+    "away_team": "Gardner-Webb Bulldogs",
+    "scores": [
+      {
+        "name": "Winthrop Eagles",
+        "score": "90"
+      },
+      {
+        "name": "Gardner-Webb Bulldogs",
+        "score": "72"
+      }
+    ],
+    "last_update": "2027-01-01T21:22:44Z"
+  },
+  "7d65fa032a7a74195bb104295a1f07c5": {
+    "id": "7d65fa032a7a74195bb104295a1f07c5",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2027-01-01T19:00:00Z",
+    "completed": true,
+    "home_team": "Manhattan Jaspers",
+    "away_team": "Merrimack Warriors",
+    "scores": [
+      {
+        "name": "Manhattan Jaspers",
+        "score": "68"
+      },
+      {
+        "name": "Merrimack Warriors",
+        "score": "72"
+      }
+    ],
+    "last_update": "2027-01-01T21:22:44Z"
+  },
+  "8ac5a8398bd1a495f71ebd50357ecf93": {
+    "id": "8ac5a8398bd1a495f71ebd50357ecf93",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2027-01-01T19:00:00Z",
+    "completed": true,
+    "home_team": "Sacred Heart Pioneers",
+    "away_team": "Niagara Purple Eagles",
+    "scores": [
+      {
+        "name": "Sacred Heart Pioneers",
+        "score": "89"
+      },
+      {
+        "name": "Niagara Purple Eagles",
+        "score": "72"
+      }
+    ],
+    "last_update": "2027-01-01T21:22:44Z"
+  },
+  "f46cf046471187472bcfddb6cfd70b0b": {
+    "id": "f46cf046471187472bcfddb6cfd70b0b",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2027-01-01T19:00:00Z",
+    "completed": true,
+    "home_team": "Quinnipiac Bobcats",
+    "away_team": "Saint Peter's Peacocks",
+    "scores": [
+      {
+        "name": "Quinnipiac Bobcats",
+        "score": "61"
+      },
+      {
+        "name": "Saint Peter's Peacocks",
+        "score": "60"
+      }
+    ],
+    "last_update": "2027-01-01T21:22:44Z"
+  },
+  "8c4029dc5c2b1627434fddf5d274ec73": {
+    "id": "8c4029dc5c2b1627434fddf5d274ec73",
+    "sport_key": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "commence_time": "2027-01-01T19:02:28Z",
+    "completed": true,
+    "home_team": "Marist Red Foxes",
+    "away_team": "Canisius Golden Griffins",
+    "scores": [
+      {
+        "name": "Marist Red Foxes",
+        "score": "82"
+      },
+      {
+        "name": "Canisius Golden Griffins",
+        "score": "54"
+      }
+    ],
+    "last_update": "2027-01-01T21:22:44Z"
   }
 }
