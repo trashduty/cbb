@@ -1,6 +1,6 @@
 # CBB Model Record
 
-**Last Updated:** December 31, 2026 at 11:33 PM ET
+**Last Updated:** January 01, 2027 at 12:04 AM ET
 
 **Season Record Period:** 2025-11-04 to 2027-01-01
 
